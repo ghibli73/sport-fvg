@@ -145,3 +145,64 @@ le condizioni di lnd.it vietano scraping e banche dati senza permesso scritto e 
 friuliveneziagiulia.lnd.it e gare.lnd.it. Sospesi: il job di `aggiorna-calcio.yml` (`if: false`) e, nel giro rapido, i passi
 "Comunicati LND nuovi?" e "Calcio (Quadro gare LND)" (`if: false && …`). I gironi restano visibili con il campo `sospeso`
 (banner in app). Riattivare solo dopo una conferma scritta della LND o con una fonte che consenta il riuso.
+
+## Fonti libere, in differita (dalla 1.21.0, 29/11/2026)
+Richiesta dell'utente: "trova per il calcio eventuali risultati leggibili senza diritti da fonti in differita e sposta tutto
+questo sport fuori dal primo piano". Ricerca del 29/11/2026 (pagine lette dai runner GitHub con la Sonda, modi `wiki=` e
+`wikitesto=`; dalla sessione it.wikipedia.org è bloccato dal proxy):
+- **Wikipedia in italiano — adottata.** Testo con licenza CC BY-SA 4.0 (verificata con `meta=siteinfo&siprop=rightsinfo`).
+  Lettura con l'API MediaWiki (`/w/api.php`, `prop=revisions`, `maxlag=5`), User-Agent descrittivo con indirizzo del
+  repository, una richiesta per pagina al giorno. Nota: il robots.txt di Wikipedia esclude `/w/` per i crawler generici
+  ("friendly, low-speed bots are welcome viewing article pages"), ma le regole Wikimedia per l'API (API:Etiquette,
+  User-Agent policy) ammettono i client con User-Agent identificabile e poche richieste seriali: è il caso nostro.
+  Pagine 2026/27 utili:
+  - "Serie A 2026-2027": calendario per giornate con date, ore delle partite future e risultati; aggiornata il giorno
+    stesso (ultima modifica 29/11). Girone `calcio-naz-serie-a` (Udinese 030129-1). 380 partite, 124 risultati al 29/11,
+    tutti uguali a quelli letti prima dalla Lega (38/38 partite dell'Udinese).
+  - "Serie D 2026-2027 (gironi A-B-C)", sezione "Girone C": calendario andata/ritorno con date e risultati, senza ore;
+    ritardo di circa una settimana (ultima modifica 23/11, 13 giornate). Girone `calcio-naz-serie-d-girone-c`
+    (Triestina, Cjarlins Muzane, Brian Lignano, LME). Risultati delle squadre FVG uguali a quelli di prima (124/124).
+  - "Eccellenza Friuli-Venezia Giulia 2026-2027": solo tabellone a doppia entrata (risultati senza date) aggiornato al
+    22/11 e classifica al 15/11. Al 29/11 **non sostituisce** il girone LND: la pagina non ha 2 risultati che l'app ha già
+    (Kras-Juventina 2-2 e Fontanafredda-Kras 1-5: nella pagina sembrano messi in caselle sbagliate). Lo script ritenta
+    ogni giorno: quando la pagina sarà completa e coerente il girone `calcio-eccellenza-a` tornerà aggiornato.
+  - Nessuna pagina per Promozione, Prima, Seconda, Terza Categoria FVG, giovanili; "Serie C 2026-2027 (calcio
+    femminile)" girone B (Alto Livenza Academy, Caneva) ha solo il tabellone senza date e nessun girone nell'app: non usata.
+  - La classifica dell'Eccellenza cita tuttocampo come fonte: il dato su Wikipedia resta CC BY-SA, ma non si legge mai
+    tuttocampo direttamente.
+- **Wikidata (CC0) — scartata**: esiste l'elemento della stagione (Q141285496 "2026–27 Serie D") ma senza partite né
+  risultati.
+- **openfootball/football.json (pubblico dominio) — scartata per ora**: c'è `2026-27/it.1.json` (Serie A), ma l'ultimo
+  risultato è del 20/09/2026 (5ª giornata): dieci settimane di ritardo; nessuna serie minore.
+- Escluse per termini restrittivi (non provate): tuttocampo, transfermarkt, flashscore, soccerway, diretta, sofascore,
+  oltre a Lega Serie A, betexplorer e lnd.it già escluse (nazionali.md, "Fonti escluse").
+
+### Come funziona (scripts/calcio_libero.py, config/calcio_libero.json)
+- `tipo: "calendario"` (Serie A, Serie D C): girone costruito tutto dalla pagina; classifica calcolata (3-1-0, poi
+  differenza reti e gol fatti, come calcio.py), confrontata con quella della pagina solo nel log.
+- `tipo: "tabellone"` (Eccellenza): i risultati vanno sul calendario del girone già presente (LND sospeso, stesse
+  squadre per id). Sostituisce il girone solo se la pagina ha tutti i risultati già pubblicati e uguali e nessun
+  risultato su partite che nel calendario sono future; allora toglie `sospeso` e mette la nota "risultati da Wikipedia
+  (CC BY-SA 4.0); giornate, date e campi dal calendario ufficiale già pubblicato, non più aggiornato".
+- Campi nuovi del girone: `auto: "libero"`, `differita: true`, `fonte` (URL della pagina), `fonte_titolo`, `fonte_rev`
+  (data dell'ultima modifica), `fonte_autori` (cronologia), `licenza` `{nome, url}`, `nota`.
+- Controlli: numero di squadre, partite totali n·(n-1), ogni squadra al più una volta per giornata, ogni coppia
+  casa-ospite una volta, nessuna partita senza data, nessun risultato futuro, mai meno risultati di quelli pubblicati;
+  un girone che non li supera non viene scritto (mai inventare, nessuna correzione a mano).
+- Workflow `aggiorna-calcio-libero.yml`: ogni giorno alle 5:47 UTC + workflow_dispatch (`opzioni`, `silenzioso`);
+  sulle PR che toccano script o configurazione gira con `--prova`. Salva con `salva_dati.sh` (sport "calcio").
+- Prove senza rete: `--da-file DIR` (file `<titolo con _>.txt`, prima riga la data di modifica). Dalla Sonda:
+  `calciolibero` (esegue lo script con `--prova` e i controlli).
+- Attribuzione: pagina del girone ("Fonte: Wikipedia, «titolo» (autori), licenza CC BY-SA 4.0; dati riorganizzati da
+  Zuìn" e riquadro "In differita"), immagine condivisa, widget (`fonte`/`licenza` nei file data/widget), Info e
+  note-legali.html. I dati derivati sono ridistribuiti con la stessa licenza.
+- Nuove squadre o pagine: aggiungere il girone a config/calcio_libero.json con gli alias (nome nella pagina -> id).
+
+### Calcio fuori dal primo piano (app 1.21.0)
+Ordine unico degli sport: Pallavolo, Basket, poi gli altri per numero di società, in fondo Calcio e Calcio a 5
+(`SPPOP`/`SPULT` in index.html); colori degli sport invariati. In Partite le tessere grandi sono Pallavolo e Basket, il
+Calcio è l'ultimo pulsante di "Altri sport". Gironi `sospeso` fuori da "Questo weekend" (anche per le squadre seguite,
+con una nota), dal nastro, dalla vecchia home e dalle partite vicine della Mappa; il calcio "libero" entra in evidenza
+per ultimo e non è mai fra le prime 3 partite visibili né in testa al nastro (salvo squadre seguite). Icona "Sport"
+(ruota e barra in basso): pallone da pallavolo al posto di quello da calcio. Pagine del calcio sempre raggiungibili da
+ricerca, scheda società e preferiti.

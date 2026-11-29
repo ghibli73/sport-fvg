@@ -92,6 +92,8 @@ def scheda_societa(c, gironi, oggi):
         s = {"sport": g.get("sport"), "categoria": categoria(g), "girone": g.get("girone"), "gid": g["gid"],
              "pos": riga.get("pos") if riga else None, "punti": riga.get("punti") if riga else None,
              "n": len(cl), "aggiornato": g.get("aggiornato")}
+        if g.get("licenza"):  # 1.21.0: dati da fonte libera (Wikipedia, CC BY-SA 4.0): attribuzione nel widget
+            s["fonte"] = g.get("fonte"); s["licenza"] = g["licenza"]
         if giocate:
             u = giocate[-1]
             s["ultima"] = {"data": u.get("data"), "casa": u.get("casa"), "ospite": u.get("ospite"),
@@ -142,7 +144,8 @@ def scheda_girone(g, oggi):
     d = {"gid": g["gid"], "sport": g.get("sport"), "girone": g.get("girone"), "categoria": categoria(g),
          "comitato": g.get("comitato"), "stagione": g.get("stagione"), "aggiornato": g.get("aggiornato"),
          "nota_parziale": g.get("nota_parziale"), "n": len(cl), "classifica": cl,
-         "ultima": giornata_di(giocate, "ultima"), "prossima": giornata_di(fut, "prossima")}
+         "ultima": giornata_di(giocate, "ultima"), "prossima": giornata_di(fut, "prossima"),
+         "fonte": g.get("fonte") if g.get("licenza") else None, "licenza": g.get("licenza")}
     return {k: v for k, v in d.items() if v not in (None, "") or k == "classifica"}
 
 

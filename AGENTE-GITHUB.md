@@ -96,6 +96,10 @@ Non raccoglie dati sportivi: pubblica quelli prodotti dagli script e dagli agent
   - Pallavolo `stato_gara` (omologata/ufficioso) e `designata` dalle pagine FIPAV già lette (volley.py, settimane -2…+1); basket `data_cal` ("giocata il" delle omologazioni) e `designata` (pagine fip.it già lette in variazioni_fip); calcio `data_cal`/`campo_cal`/`esito`/`rinviata` e `penalita` dal Quadro gare (`calcio_live.py --dettagli` in aggiorna-calcio.yml + giro rapido, `config/calcio_dettagli.json`).
   - Designazioni: solo un booleano per le gare dei prossimi 7 giorni, mai nomi (niente calcio, niente Pordenone). In app etichette piccole nella riga partita e legenda in Info; SHELL `sportfvg-shell-v31`.
   - Sonda fonti: modo `maschera=<url>|<regex>[@@n]` (HTML con le parole maiuscole sostituite da "X": struttura delle pagine senza stampare nomi nel log).
+- **Calcio da fonti libere e in secondo piano** — dalla 1.21.0 (manuale: `pipeline/agenti/calcio.md`, "Fonti libere").
+  - `scripts/calcio_libero.py` + `config/calcio_libero.json`: Serie A e Serie D girone C da Wikipedia in italiano (CC BY-SA 4.0, API MediaWiki, una lettura al giorno), `auto: "libero"`, `differita`, `licenza`; l'Eccellenza sostituisce il girone LND sospeso solo quando la pagina è completa e coerente.
+  - Workflow `aggiorna-calcio-libero.yml` (5:47 UTC + workflow_dispatch). Sonda fonti: modi `wiki=`, `wikitesto=`, `calciolibero`.
+  - In app ordine Pallavolo · Basket · altri · Calcio; gironi sospesi fuori da evidenza e nastro; SHELL `sportfvg-shell-v33`.
 
 ## Registro
 (una riga per intervento: data — cosa — esito)
@@ -112,3 +116,4 @@ Non raccoglie dati sportivi: pubblica quelli prodotti dagli script e dagli agent
 - 2026-11-26 — Prototipo barra dei campionati (1.16.0 beta, SHELL v27, branch design/barra-campionati, PR in bozza): 175/175 gironi assegnati, 0 in "Altro"; axe-core 0 violazioni a 320/390/1280 px chiaro e scuro (corretto anche il contrasto di "Aggiornato alle" nel tema scuro).
 - 2026-11-28 — Proposta A della sezione Partite (1.17.0 beta, SHELL v28, branch design/partite-proposta-a, PR in bozza): percorsi dell'analisi rifatti (genitore Under 13 da 5 tocchi + 5 passate a 3 tocchi con la ricerca; Partite mostra subito 3 partite; 3 squadre seguite = 3 partite invece di 15), axe-core 0 violazioni a 320/390/1280 px chiaro e scuro, liste e girone sotto 100 ms con CPU 4×.
 - 2026-11-28 — Calendario della squadra (1.20.0 beta, SHELL v31, branch funzioni/calendario-squadra, PR in bozza): 1.765 file .ics per squadra (25.689 eventi), chiavi app = file; axe-core 0 violazioni a 320/390/1280 px chiaro e scuro, apertura sotto 100 ms con CPU 4×, schermate in design/screenshot/calendario-squadra.
+- 2026-11-29 — Calcio da fonti libere e fuori dal primo piano (1.21.0 beta, SHELL v33, branch calcio/fonti-libere): Serie A e Serie D girone C tornano in app da Wikipedia (CC BY-SA 4.0); Eccellenza resta sospesa (pagina meno aggiornata e con 2 risultati incoerenti); axe-core 0 violazioni a 320/390/1280 px chiaro e scuro, schermate in design/screenshot/calcio-secondo-piano.

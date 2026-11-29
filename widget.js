@@ -73,9 +73,11 @@
   function head(t, s) {
     return '<div class="hd"><img src="' + BASE + 'icons/icon-192.png" alt="" width="28" height="28"><div><b>' + esc(t) + '</b>' + (s ? '<small>' + esc(s) + '</small>' : '') + '</div></div>';
   }
-  function foot(hash, agg) {
+  function foot(hash, agg, lib) {
+    // 1.21.0: attribuzione dei dati da fonte libera (Wikipedia, CC BY-SA 4.0)
+    var w = lib && lib.licenza ? '<span>Fonte: <a href="' + esc(lib.fonte || 'https://it.wikipedia.org/') + '" target="_blank" rel="noopener">Wikipedia</a>, <a href="' + esc(lib.licenza.url) + '" target="_blank" rel="noopener license">' + esc(lib.licenza.nome) + '</a></span>' : '';
     return '<div class="ft"><a href="' + BASE + '#' + esc(hash) + '" target="_blank" rel="noopener">Risultati da Zuìn · Sport in FVG</a>' +
-      (agg ? '<span>Aggiornato al ' + dtl(agg) + '</span>' : '') + '</div>';
+      (agg ? '<span>Aggiornato al ' + dtl(agg) + '</span>' : '') + w + '</div>';
   }
   function nome(n, bold) { return bold ? '<span class="me">' + esc(n) + '</span>' : esc(n); }
 
@@ -95,7 +97,7 @@
       return x + '</div>';
     }).join('');
     if (L.length > max) h += '<div class="more"><a href="' + BASE + '#s-' + encodeURIComponent(d.id) + '" target="_blank" rel="noopener">Altre ' + (L.length - max) + ' squadre su Zuìn</a></div>';
-    return h + foot('s-' + d.id, d.aggiornato);
+    return h + foot('s-' + d.id, d.aggiornato, S.filter(function (s) { return s.licenza; })[0]);
   }
 
   function righe(ps, fut) {
@@ -120,7 +122,7 @@
       h += '<div class="gt">' + (fut ? 'Prossima giornata' : 'Ultima giornata') + (k.giornata != null ? ' · ' + esc(k.giornata) + 'ª' : '') + '</div>' + righe(k.partite, fut);
     }
     if (!cl.length && !k) h += '<div class="er">Classifica e partite non ancora disponibili.</div>';
-    return h + foot('g-' + d.gid, d.aggiornato);
+    return h + foot('g-' + d.gid, d.aggiornato, d);
   }
 
   function tema(t) { return t === 'scuro' ? 'scuro' : t === 'auto' ? 'auto' : 'chiaro'; }

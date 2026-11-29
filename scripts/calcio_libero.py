@@ -334,7 +334,7 @@ def girone_calendario(cfg, testo, rev, lic, oggi):
          "stagione": cfg["stagione"], "comitato": cfg["comitato"], **attribuzione(cfg["pagina"], rev, lic),
          "aggiornato": oggi.isoformat(), "giornata": max(giocate) if giocate else None, "calcolata": True,
          "nota_parziale": "classifica calcolata dai risultati della pagina (3 punti a vittoria, poi differenza reti e gol fatti): eventuali penalizzazioni non sono considerate.",
-         "nota": "risultati in differita da Wikipedia (CC BY-SA 4.0)",
+         "nota": "risultati da Wikipedia (CC BY-SA 4.0), anche con qualche giorno di ritardo",
          "classifica": cl, "partite": partite, "auto": "libero", "differita": True}
     info = scarti + [f"{len(partite)} partite, {len(giocate)} con risultato, classifica {confronta(cl, classifica_pagina(sec))}"]
     return g, info
@@ -383,7 +383,7 @@ def girone_tabellone(cfg, testo, rev, lic, oggi, attuale):
     nuovo.update(attribuzione(cfg["pagina"], rev, lic))
     nuovo.update({"aggiornato": max(o, attuale.get("aggiornato") or o), "giornata": max(giocate) if giocate else None,
                   "calcolata": True, "classifica": cl, "auto": "libero", "differita": True,
-                  "nota": "risultati in differita da Wikipedia (CC BY-SA 4.0); giornate, date e campi dal calendario ufficiale già pubblicato, non più aggiornato (anticipi e rinvii decisi dopo il 29/11/2026 possono mancare)",
+                  "nota": "risultati da Wikipedia (CC BY-SA 4.0); giornate, date e campi dal calendario ufficiale già pubblicato, non più aggiornato (anticipi e rinvii decisi dopo il 29/11/2026 possono mancare)",
                   "nota_parziale": "classifica calcolata dai risultati (3 punti a vittoria, poi differenza reti e gol fatti): eventuali penalizzazioni decise dopo il 29/11/2026 non sono considerate."})
     return nuovo, [f"{aggiunti} risultati nuovi dalla pagina, {len(giocate)} in tutto; classifica {confronta(cl, classifica_pagina(sec))}"]
 
