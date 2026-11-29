@@ -1,0 +1,47 @@
+{
+ "_nota": "Gironi del calcio letti da fonti con licenza libera, in differita (scripts/calcio_libero.py, manuale: pipeline/agenti/calcio.md, sezione 'Fonti libere'). tipo 'calendario' = girone costruito tutto dalla pagina (giornate, date, risultati); tipo 'tabellone' = solo i risultati della tabella a doppia entrata, messi sul calendario del girone già presente nell'app (stesse squadre), che viene sostituito solo se la pagina non ha meno risultati né risultati diversi. alias: nome della squadra sulla pagina -> id della società (solo FVG).",
+ "wiki": "it.wikipedia.org",
+ "licenza": {"nome": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"},
+ "gironi": [
+  {
+   "gid": "calcio-naz-serie-a",
+   "pagina": "Serie A 2026-2027",
+   "tipo": "calendario",
+   "sezione": null,
+   "squadre": 20,
+   "girone": "Serie A — girone unico",
+   "categoria": "Prima squadra",
+   "genere": "M",
+   "stagione": "2026/27",
+   "comitato": "Serie A (nazionale)",
+   "alias": {"Udinese": "030129-1"}
+  },
+  {
+   "gid": "calcio-naz-serie-d-girone-c",
+   "pagina": "Serie D 2026-2027 (gironi A-B-C)",
+   "tipo": "calendario",
+   "sezione": "Girone C",
+   "squadre": 18,
+   "girone": "Serie D — girone C",
+   "categoria": "Prima squadra",
+   "genere": "M",
+   "stagione": "2026/27",
+   "comitato": "LND Dipartimento Interregionale (nazionale)",
+   "alias": {"Triestina": "032006-1", "Cjarlins Muzane": "030018-1", "Brian Lignano": "030049-1", "LME": "030062-1"}
+  },
+  {
+   "gid": "calcio-eccellenza-a",
+   "pagina": "Eccellenza Friuli-Venezia Giulia 2026-2027",
+   "tipo": "tabellone",
+   "sezione": null,
+   "squadre": 18,
+   "alias": {
+    "Azzurra Premariacco": "030083-1", "Casarsa": "093010-1", "Chions": "093013-1", "Codroipo": "030027-1",
+    "Fontanafredda": "093022-1", "Forum Julii": "030026-3", "Juventina": "031007-2", "Kras": "032002-1",
+    "UF Monfalcone": "031012-1", "Muggia": "032003-1", "Pordenone": "093033-1", "Pro Fagagna": "030037-1",
+    "Pro Gorizia": "031007-1", "San Luigi": "032006-2", "Sanvitese": "093041-1", "Tamai": "093007-1",
+    "Teor": "030188-1", "Tolmezzo": "030121-1"
+   }
+  }
+ ]
+}

@@ -569,3 +569,11 @@ for x in [x[10:] for x in prove if x.startswith("wikitesto=")]:
             else: print(c[:n])
     except Exception as e: print("ERRORE", e)
     time.sleep(1)
+# "calciolibero[=<opzioni>]": esegue scripts/calcio_libero.py --prova (fonti libere, in differita) e i controlli
+for x in [x for x in prove if x == "calciolibero" or x.startswith("calciolibero=")]:
+    import subprocess, shutil
+    titolo("CALCIO LIBERO " + x)
+    ops = [o for o in x.partition("=")[2].split(",") if o] + ["--prova"]
+    shutil.copy("data/risultati.json", "/tmp/risultati_prima.json")
+    subprocess.run([sys.executable, "scripts/calcio_libero.py", *ops])
+    subprocess.run([sys.executable, "scripts/risultati_tools.py", "check", "/tmp/risultati_prima.json", "/tmp/risultati_prova.json"])
