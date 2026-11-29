@@ -537,3 +537,35 @@ if "minori" in prove:
         try: pagina(url, 600, cerca)
         except Exception as e: print("ERRORE", e)
         time.sleep(1)
+# 1.21.0 — fonti libere del calcio (Wikipedia CC BY-SA 4.0, Wikidata CC0), API MediaWiki con User-Agent descrittivo.
+# "wiki=<parole>": ricerca in it.wikipedia ("_" al posto degli spazi), titoli e data dell'ultima modifica.
+# "wikitesto=<titolo>[@@<n>][@@<regex>]": wikitext della pagina (ultima revisione, data, licenza del sito); con regex
+# stampa i 3 punti in cui compare (n battute ciascuno), altrimenti le prime n battute.
+WUA = {"User-Agent": "Zuin-SportFVG/1.21 (https://github.com/ghibli73/sport-fvg; sonda fonti, poche richieste)"}
+WAPI = "https://it.wikipedia.org/w/api.php"
+for x in [x[5:] for x in prove if x.startswith("wiki=")]:
+    q = x.replace("_", " "); titolo("WIKI cerca " + q)
+    try:
+        r = S.get(WAPI, params={"action": "query", "format": "json", "list": "search", "srsearch": q,
+                                "srlimit": 15, "srprop": "timestamp|size"}, headers=WUA, timeout=30)
+        print("HTTP", r.status_code)
+        for v in r.json()["query"]["search"]: print("  ", v["timestamp"], v["size"], v["title"])
+    except Exception as e: print("ERRORE", e)
+    time.sleep(1)
+for x in [x[10:] for x in prove if x.startswith("wikitesto=")]:
+    t, _, resto = x.partition("@@"); n, _, rx = resto.partition("@@"); n = int(n or 6000)
+    t = t.replace("_", " "); titolo("WIKI testo " + t)
+    try:
+        r = S.get(WAPI, params={"action": "query", "format": "json", "prop": "revisions|info", "titles": t,
+                                "rvprop": "timestamp|content", "rvslots": "main", "formatversion": 2,
+                                "meta": "siteinfo", "siprop": "rightsinfo", "redirects": 1}, headers=WUA, timeout=30)
+        j = r.json(); print("HTTP", r.status_code, "licenza", j.get("query", {}).get("rightsinfo"))
+        for p in j["query"]["pages"]:
+            if p.get("missing"): print("  PAGINA MANCANTE", p.get("title")); continue
+            rv = p["revisions"][0]; c = rv["slots"]["main"]["content"]
+            print("  titolo", p["title"], "ultima modifica", rv["timestamp"], "battute", len(c))
+            if rx:
+                for m in list(re.finditer(rx, c, re.I))[:3]: print(c[max(0, m.start() - 100):m.start() + n]); print("   ...")
+            else: print(c[:n])
+    except Exception as e: print("ERRORE", e)
+    time.sleep(1)
