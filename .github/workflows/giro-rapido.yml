@@ -66,7 +66,8 @@ jobs:
       # dopo l'avvio dell'ultima "Aggiorna calcio", la avvia subito (invece di aspettare i cron 13:23/18:23 UTC, che GitHub
       # ritarda anche di ore). Mai più di un avvio per CU: dopo l'avvio quel CU è "prima" dell'ultima esecuzione.
       - name: Comunicati LND nuovi? (se sì avvia Aggiorna calcio)
-        if: (steps.fascia.outputs.via == 'true' || steps.fascia.outputs.cu == 'true')
+        # SOSPESO dal 29/11/2026 (calcio LND): togliere "false &&" per riattivare
+        if: false && (steps.fascia.outputs.via == 'true' || steps.fascia.outputs.cu == 'true')
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
@@ -104,7 +105,8 @@ jobs:
         run: python scripts/basket.py --rapido
         continue-on-error: true
       - name: Calcio (Quadro gare LND, prima del Comunicato)
-        if: steps.fascia.outputs.via == 'true' && (env.SOLO == '' || env.SOLO == 'calcio')
+        # SOSPESO dal 29/11/2026 (calcio LND): togliere "false &&" per riattivare
+        if: false && steps.fascia.outputs.via == 'true' && (env.SOLO == '' || env.SOLO == 'calcio')
         run: python scripts/calcio_live.py
         continue-on-error: true
       - name: Partite spostate e rapporto

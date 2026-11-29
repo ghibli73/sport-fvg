@@ -138,3 +138,10 @@ Formato: pipeline/agenti/formato-risultati.md. Fonte: Quadro gare LND (gare.lnd.
   fisse in `esito` (rinviata, sospesa, non disputata, da ripetere, a tavolino, annullata); i rinvii danno `rinviata: true` e **mai un risultato**.
 - `standings[].penalties` → `penalita` nella riga di classifica (punti già scalati) e `nota_penalita` del girone.
 - Arbitri: nessuna fonte pubblica, nessun segnale.
+
+## Sospensione (29/11/2026)
+Su indicazione dell'utente ("sospendi l'aggiornamento del calcio se non sei sicuro") gli aggiornamenti del calcio LND sono sospesi:
+le condizioni di lnd.it vietano scraping e banche dati senza permesso scritto e non è chiaro se valgano anche per
+friuliveneziagiulia.lnd.it e gare.lnd.it. Sospesi: il job di `aggiorna-calcio.yml` (`if: false`) e, nel giro rapido, i passi
+"Comunicati LND nuovi?" e "Calcio (Quadro gare LND)" (`if: false && …`). I gironi restano visibili con il campo `sospeso`
+(banner in app). Riattivare solo dopo una conferma scritta della LND o con una fonte che consenta il riuso.

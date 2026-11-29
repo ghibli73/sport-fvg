@@ -35,6 +35,9 @@ env:
 
 jobs:
   calcio:
+    # SOSPESO dal 29/11/2026: in attesa di conferma della LND sull'uso dei dati (vedi pipeline/agenti/calcio.md).
+    # Per riattivare togliere la riga "if: false".
+    if: false
     runs-on: ubuntu-latest
     timeout-minutes: 50
     steps:
