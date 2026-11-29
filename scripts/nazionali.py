@@ -160,7 +160,8 @@ def legavolley(cfg, ids):
             "aggiornato": oggi(), "giornata": ultima, "calcolata": False, "classifica": cl, "partite": pa, "auto": "naz"}
 
 
-MODULI = {"serie_a": serie_a, "superlega": legavolley}
+# serie_a tolto il 29/11/2026: i termini di Lega Serie A vietano estrazione e riuso (vedi config/nazionali.json "fonti_escluse").
+MODULI = {"superlega": legavolley}
 
 
 def controlli(g):

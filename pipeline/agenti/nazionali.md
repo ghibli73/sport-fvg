@@ -110,3 +110,10 @@ Lavoro precedente sugli altri sport (rugby, baseball, bocce, pallamano, hockey):
 
 ## Registro
 - 2026-11-26 — Prima versione (branch dati/nazionali): Serie A e SuperLega automatiche, Serie D girone C manuale, nastro 1.13.1.
+
+## Fonti escluse (29/11/2026)
+Su indicazione dell'utente ("se vietato togli") sono stati tolti i gironi letti da fonti i cui termini d'uso vietano il riuso:
+- **Lega Serie A** (legaseriea.it e la sua API): termini art. 2.4 e 5.2, solo uso personale e non commerciale, vietati data mining e robot senza consenso scritto → tolto `calcio-naz-serie-a`, modulo `serie_a` disattivato in `scripts/nazionali.py`.
+- **betexplorer.com**: termini "for your personal use only", vietato l'uso commerciale → tolti `calcio-naz-serie-d-girone-c`, `basket-naz-serie-a`, `basket-naz-serie-a2`, `basket-naz-a2-femminile-a`, `pallavolo-naz-a1-femminile`; `scripts/nazionali_manuale.py` si ferma subito.
+- **Lega Basket Serie A** (legabasket.it): vietato l'uso dei contenuti senza autorizzazione scritta.
+Non reintrodurre queste fonti senza un permesso scritto. L'elenco è anche in `config/nazionali.json` → `fonti_escluse`.

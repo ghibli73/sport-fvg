@@ -73,6 +73,7 @@ def classifica(partite, alias):
 def main():
     a = [x for x in sys.argv[1:] if not x.startswith("--")]
     prova = "--prova" in sys.argv
+    sys.exit("betexplorer non è più usato: i suoi termini consentono solo l'uso personale (vedi config/nazionali.json \"fonti_escluse\").")
     cfg = json.load(open(CONF, encoding="utf-8"))["manuali"][a[0]]
     alias = cfg.get("alias", {})
     ris = leggi_risultati(open(a[1], encoding="utf-8").read(), cfg["stagione"])
