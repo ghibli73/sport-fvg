@@ -64,13 +64,25 @@ def media_wp(par, pausa=0.5, max_pagine=20):
     dopo la ricerca; il 26/11/2026 la prima pagina ne aveva 97 su 100), quindi "meno di 100 = ultima" non vale."""
     out, pagina = [], 1
     while pagina <= max_pagine:
-        r = S.get(f"{BASE}/wp-json/wp/v2/media", params={**par, "per_page": 100, "page": pagina}, timeout=60)
+        # il sito a volte risponde per qualche minuto con una pagina HTML al posto del JSON (protezione anti-bot,
+        # manutenzione: 28/11/2026 11:34 e 29/11/2026 00:43 UTC, mentre i lanci vicini erano regolari):
+        # si riprova la stessa pagina dopo una pausa crescente prima di arrendersi
+        for attesa in (0, 30, 90, 180):
+            if attesa:
+                print(f"  archivio media: risposta non JSON (pagina {pagina}), nuovo tentativo tra {attesa} s", flush=True)
+                time.sleep(attesa)
+            r = S.get(f"{BASE}/wp-json/wp/v2/media", params={**par, "per_page": 100, "page": pagina}, timeout=60)
+            if r.status_code == 400:
+                break
+            r.raise_for_status()
+            try:
+                js = r.json()
+                break
+            except ValueError:
+                js = None
         if r.status_code == 400:
             break
-        r.raise_for_status()
-        try:
-            js = r.json()
-        except ValueError:  # pagina HTML al posto del JSON (protezione anti-bot del sito, manutenzione)
+        if js is None:  # ancora HTML dopo tutti i tentativi
             raise RuntimeError(f"archivio media: risposta non JSON ({r.text[:120]!r})")
         out += js
         try:
