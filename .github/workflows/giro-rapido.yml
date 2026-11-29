@@ -8,9 +8,9 @@ name: Giro rapido (risultati in tempo reale)
 # non ancora omologati), calcio (Quadro gare LND, risultati prima del Comunicato Ufficiale).
 on:
   schedule:
-    - cron: "4,19,34,49 13-22 * * 6"     # sabato
-    - cron: "4,19,34,49 13-20 * * 0"     # domenica
-    - cron: "4,19,34,49 18-22 * * 1-5"   # dal lunedì al venerdì
+    - cron: "4,19,34,49 9-22 * * 6"      # sabato
+    - cron: "4,19,34,49 9-22 * * 0"      # domenica
+    - cron: "4,19,34,49 16-22 * * 1-5"   # dal lunedì al venerdì
   workflow_dispatch:
     # avviabile anche da un servizio esterno (es. cron-job.org) con un token a permessi minimi: vedi il manuale
     inputs:
@@ -54,7 +54,7 @@ jobs:
           if python3 -c "
           import datetime as d, zoneinfo as z, sys
           t = d.datetime.now(z.ZoneInfo('Europe/Rome')); hm = t.strftime('%H:%M')
-          a, b = {5: ('15:00', '23:45'), 6: ('15:00', '21:45')}.get(t.weekday(), ('20:00', '23:45'))
+          a, b = {5: ('10:30', '23:45'), 6: ('10:30', '23:45')}.get(t.weekday(), ('18:30', '23:45'))  # 29/11/2026: anche le gare del mattino (domenica 9-12)
           print('ora italiana', t.strftime('%a %H:%M')); sys.exit(0 if a <= hm <= b else 1)"; then
             echo "via=true" >> "$GITHUB_OUTPUT"
           else

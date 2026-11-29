@@ -10,7 +10,7 @@ sovraccaricare i portali delle federazioni e senza fonti non ufficiali. Dalla 1.
 | Basket | portale `fip.it/risultati` (pagine per giornata, punteggio del referto elettronico) | 15 min nelle fasce | punteggio con etichetta **"da omologare"**, classifica "provvisoria" | PDF "Omologazione gare" del Giudice sportivo (vale l'omologazione se diversa) |
 | Calcio | **Quadro gare LND** `https://gare.lnd.it` (servizio pubblico della LND, lo stesso del sito LND FVG "Risultati e classifiche") | 15 min nelle fasce | gol con etichetta **"provvisorio"**, classifica "provvisoria" | risultati del Comunicato Ufficiale (CR il martedì-giovedì, Delegazioni mercoledì-giovedì) |
 
-Fasce di gara (ora italiana): **sabato 15:00–23:30, domenica 15:00–21:30, lunedì–venerdì 20:00–23:30**.
+Fasce di gara (ora italiana): **sabato e domenica 10:30–23:45, lunedì–venerdì 18:30–23:45** (dal 29/11/2026: il calendario ha oltre 900 gare di pallavolo e basket la domenica tra le 9 e le 12, e gare feriali dalle 17).
 I cron sono in UTC e coprono ora solare e legale (`giro-rapido.yml`: sab `13-22`, dom `13-20`, lun-ven `18-22` UTC ai minuti
 4, 19, 34, 49); il primo passo controlla l'ora di Roma e fuori fascia chiude in pochi secondi senza leggere nessun portale
 (tolleranza 15 minuti dopo la fine della fascia).
