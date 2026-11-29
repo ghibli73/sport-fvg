@@ -25,6 +25,17 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:calcio-naz-serie-d-girone-c-fc5fea10@zuin-fvg
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Schio 0-1 Cjarlins Muzane (Serie D — girone C)
+DESCRIPTION:Serie D — girone C\n10ª giornata\nDati non ufficiali: fa fed
+ e la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-naz-serie
+ -d-girone-c
+URL:https://ghibli73.github.io/sport-fvg/#g-calcio-naz-serie-d-girone-c
+END:VEVENT
+BEGIN:VEVENT
 UID:calcio-udi-under-14-provinciali-d-9db48d9f@zuin-fvg
 DTSTAMP:20261126T000000Z
 DTSTART;VALUE=DATE:20261101
@@ -74,12 +85,12 @@ DESCRIPTION:Under 17 regionali — girone A\n9ª giornata\nDati non ufficia
 URL:https://ghibli73.github.io/sport-fvg/#g-calcio-under-17-regionali-a
 END:VEVENT
 BEGIN:VEVENT
-UID:calcio-naz-serie-d-girone-c-fc5fea10@zuin-fvg
+UID:calcio-naz-serie-d-girone-c-727ddeac@zuin-fvg
 DTSTAMP:20261129T000000Z
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261102
-SUMMARY:Schio 0-1 Cjarlins Muzane (Serie D — girone C)
-DESCRIPTION:Serie D — girone C\n10ª giornata\nDati non ufficiali: fa fed
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Cjarlins Muzane 0-0 Union Clodiense (Serie D — girone C)
+DESCRIPTION:Serie D — girone C\n11ª giornata\nDati non ufficiali: fa fed
  e la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-naz-serie
  -d-girone-c
 URL:https://ghibli73.github.io/sport-fvg/#g-calcio-naz-serie-d-girone-c
@@ -133,12 +144,12 @@ DESCRIPTION:Under 17 regionali — girone A\n10ª giornata\nDati non uffici
 URL:https://ghibli73.github.io/sport-fvg/#g-calcio-under-17-regionali-a
 END:VEVENT
 BEGIN:VEVENT
-UID:calcio-naz-serie-d-girone-c-727ddeac@zuin-fvg
+UID:calcio-naz-serie-d-girone-c-78862576@zuin-fvg
 DTSTAMP:20261129T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:Cjarlins Muzane 0-0 Union Clodiense (Serie D — girone C)
-DESCRIPTION:Serie D — girone C\n11ª giornata\nDati non ufficiali: fa fed
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:Brian Lignano 0-2 Cjarlins Muzane (Serie D — girone C)
+DESCRIPTION:Serie D — girone C\n12ª giornata\nDati non ufficiali: fa fed
  e la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-naz-serie
  -d-girone-c
 URL:https://ghibli73.github.io/sport-fvg/#g-calcio-naz-serie-d-girone-c
@@ -154,17 +165,6 @@ DESCRIPTION:Under 14 provinciali — girone D\n7ª giornata\nDati non uffic
  io-udi-under-14-provinciali-d
 URL:https://ghibli73.github.io/sport-fvg/#g-calcio-udi-under-14-provinciali
  -d
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-naz-serie-d-girone-c-78862576@zuin-fvg
-DTSTAMP:20261129T000000Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261115
-SUMMARY:Brian Lignano 0-2 Cjarlins Muzane (Serie D — girone C)
-DESCRIPTION:Serie D — girone C\n12ª giornata\nDati non ufficiali: fa fed
- e la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-naz-serie
- -d-girone-c
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-naz-serie-d-girone-c
 END:VEVENT
 BEGIN:VEVENT
 UID:calcio-under-15-regionali-a-7ccceb8b@zuin-fvg
@@ -201,6 +201,17 @@ DESCRIPTION:Under 17 regionali — girone A\n11ª giornata\nDati non uffici
  ali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calci
  o-under-17-regionali-a
 URL:https://ghibli73.github.io/sport-fvg/#g-calcio-under-17-regionali-a
+END:VEVENT
+BEGIN:VEVENT
+UID:calcio-naz-serie-d-girone-c-2f872fb4@zuin-fvg
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Cjarlins Muzane 2-1 Luparense (Serie D — girone C)
+DESCRIPTION:Serie D — girone C\n13ª giornata\nDati non ufficiali: fa fed
+ e la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-naz-serie
+ -d-girone-c
+URL:https://ghibli73.github.io/sport-fvg/#g-calcio-naz-serie-d-girone-c
 END:VEVENT
 BEGIN:VEVENT
 UID:calcio-udi-under-14-provinciali-d-b5e779d3@zuin-fvg
@@ -249,17 +260,6 @@ DESCRIPTION:Under 17 regionali — girone A\n12ª giornata\nDati non uffici
  ali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calci
  o-under-17-regionali-a
 URL:https://ghibli73.github.io/sport-fvg/#g-calcio-under-17-regionali-a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-naz-serie-d-girone-c-2f872fb4@zuin-fvg
-DTSTAMP:20261129T000000Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
-SUMMARY:Cjarlins Muzane 2-1 Luparense (Serie D — girone C)
-DESCRIPTION:Serie D — girone C\n13ª giornata\nDati non ufficiali: fa fed
- e la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-naz-serie
- -d-girone-c
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-naz-serie-d-girone-c
 END:VEVENT
 BEGIN:VEVENT
 UID:calcio-under-15-regionali-a-a78c8559@zuin-fvg
