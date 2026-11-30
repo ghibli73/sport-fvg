@@ -25,19 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:basket-u17-regionale-ud-e70ff5fe@zuin-fvg
-DTSTAMP:20261120T000000Z
-DTSTART;TZID=Europe/Rome:20261030T193000
-DTEND;TZID=Europe/Rome:20261030T213000
-SUMMARY:UDINE BASKET CLUB 48-96 APU NEXT GEN (Under 17 Maschile Regionale 
- — girone UD (prima fase))
-LOCATION:Pal. Liceo Stellini\, Udine
-DESCRIPTION:Under 17 Maschile Regionale — girone UD (prima fase)\n2ª gio
- rnata\nDati non ufficiali: fa fede la federazione. https://ghibli73.github
- .io/sport-fvg/#g-basket-u17-regionale-ud
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-u17-regionale-ud
-END:VEVENT
-BEGIN:VEVENT
 UID:basket-serie-c-femminile-7fad1285@zuin-fvg
 DTSTAMP:20261125T000000Z
 DTSTART;TZID=Europe/Rome:20261031T183000
@@ -682,32 +669,6 @@ DESCRIPTION:Under 15 Femminile — girone unico\n4ª giornata\nDati non uff
  iciali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-ba
  sket-u15-femminile
 URL:https://ghibli73.github.io/sport-fvg/#g-basket-u15-femminile
-END:VEVENT
-BEGIN:VEVENT
-UID:basket-esordienti-ud-a-45c49e25@zuin-fvg
-DTSTAMP:20261126T000000Z
-DTSTART;TZID=Europe/Rome:20261129T150000
-DTEND;TZID=Europe/Rome:20261129T170000
-SUMMARY:LIBERTAS GONARS – APU NEXT GEN S.S.D. A R.L. (Trofeo Esordienti U
- nder 12 — girone UD A)
-LOCATION:Palazzetto Dello Sport\, Gonars
-DESCRIPTION:Trofeo Esordienti Under 12 — girone UD A\n2ª giornata\nDati 
- non ufficiali: fa fede la federazione. https://ghibli73.github.io/sport-fv
- g/#g-basket-esordienti-ud-a
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-esordienti-ud-a
-END:VEVENT
-BEGIN:VEVENT
-UID:basket-u13-femminile-pn-ud-6be0185d@zuin-fvg
-DTSTAMP:20261120T000000Z
-DTSTART;TZID=Europe/Rome:20261129T163000
-DTEND;TZID=Europe/Rome:20261129T183000
-SUMMARY:POZZUOLO BASKET – APU NEXT GEN (Under 13 Femminile — girone PN/
- UD (prima fase))
-LOCATION:Polisportivo Comunale\, Pozzuolo Del Friuli
-DESCRIPTION:Under 13 Femminile — girone PN/UD (prima fase)\n6ª giornata\
- nDati non ufficiali: fa fede la federazione. https://ghibli73.github.io/sp
- ort-fvg/#g-basket-u13-femminile-pn-ud
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-u13-femminile-pn-ud
 END:VEVENT
 BEGIN:VEVENT
 UID:basket-u15-eccellenza-f86c222d@zuin-fvg

@@ -25,19 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:calcio-udi-under-17-provinciali-a-bdcb04c1@zuin-fvg
-DTSTAMP:20261126T000000Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-SUMMARY:TORREANESE 1-4 VALNATISONE CALCIO (Under 17 provinciali — girone 
- A)
-DESCRIPTION:Under 17 provinciali — girone A\n6ª giornata\nDati non uffic
- iali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calc
- io-udi-under-17-provinciali-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-udi-under-17-provinciali
- -a
-END:VEVENT
-BEGIN:VEVENT
 UID:calcio-prima-categoria-b-7427cc33@zuin-fvg
 DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20261101
@@ -169,18 +156,6 @@ DESCRIPTION:Under 17 provinciali — girone A\n9ª giornata\nDati non uffic
  io-udi-under-17-provinciali-a
 URL:https://ghibli73.github.io/sport-fvg/#g-calcio-udi-under-17-provinciali
  -a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-prima-categoria-b-1cdf413c@zuin-fvg
-DTSTAMP:20261125T000000Z
-DTSTART;TZID=Europe/Rome:20261129T143000
-DTEND;TZID=Europe/Rome:20261129T163000
-SUMMARY:SAVORGNANESE - FAEDIS – TORREANESE (Prima Categoria — girone B)
-LOCATION:Comunale Marsure Di Sotto\, Via Casali Merlo
-DESCRIPTION:Prima Categoria — girone B\n13ª giornata\nDati non ufficiali
- : fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-p
- rima-categoria-b
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-prima-categoria-b
 END:VEVENT
 BEGIN:VEVENT
 UID:calcio-prima-categoria-b-2f76433c@zuin-fvg
