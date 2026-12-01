@@ -25,19 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:basket-serie-c-femminile-7fad1285@zuin-fvg
-DTSTAMP:20261125T000000Z
-DTSTART;TZID=Europe/Rome:20261031T183000
-DTEND;TZID=Europe/Rome:20261031T203000
-SUMMARY:Pozzuolo Basket 44-75 APU Next Gen (Serie C femminile — girone un
- ico (prima fase))
-LOCATION:Polisportivo Comunale\, Pozzuolo del Friuli
-DESCRIPTION:Serie C femminile — girone unico (prima fase)\n2ª giornata\n
- Dati non ufficiali: fa fede la federazione. https://ghibli73.github.io/spo
- rt-fvg/#g-basket-serie-c-femminile
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-serie-c-femminile
-END:VEVENT
-BEGIN:VEVENT
 UID:basket-u14-gold-b-a39c85a7@zuin-fvg
 DTSTAMP:20261120T000000Z
 DTSTART;TZID=Europe/Rome:20261101T110000
@@ -695,19 +682,6 @@ DESCRIPTION:Under 19 Femminile Regionale — girone unico\n5ª giornata\nDa
  ti non ufficiali: fa fede la federazione. https://ghibli73.github.io/sport
  -fvg/#g-basket-u19-femminile
 URL:https://ghibli73.github.io/sport-fvg/#g-basket-u19-femminile
-END:VEVENT
-BEGIN:VEVENT
-UID:basket-u13-ud-b-75074643@zuin-fvg
-DTSTAMP:20261120T000000Z
-DTSTART;TZID=Europe/Rome:20261130T193000
-DTEND;TZID=Europe/Rome:20261130T213000
-SUMMARY:APU NEXTGEN BIANCA – PALL. TOLMEZZO (Under 13 Maschile — girone
-  UD B)
-LOCATION:Palazzetto 'M. Benedetti'\, Udine
-DESCRIPTION:Under 13 Maschile — girone UD B\n5ª giornata\nDati non uffic
- iali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-bask
- et-u13-ud-b
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-u13-ud-b
 END:VEVENT
 BEGIN:VEVENT
 UID:basket-u17-femminile-41fedc59@zuin-fvg
