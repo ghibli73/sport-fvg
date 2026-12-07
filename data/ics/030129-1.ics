@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:calcio-naz-serie-a-4dcd4054@zuin-fvg
-DTSTAMP:20261206T000000Z
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261107
-SUMMARY:Venezia 2-1 Udinese (Serie A — girone unico)
-DESCRIPTION:Serie A — girone unico\n11ª giornata\nDati non ufficiali: fa
-  fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-naz-s
- erie-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-naz-serie-a
-END:VEVENT
-BEGIN:VEVENT
 UID:calcio-naz-serie-a-1d22426d@zuin-fvg
 DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261122
@@ -53,17 +42,6 @@ DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Udinese 1-0 Fiorentina (Serie A — girone unico)
 DESCRIPTION:Serie A — girone unico\n13ª giornata\nDati non ufficiali: fa
-  fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-naz-s
- erie-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-naz-serie-a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-naz-serie-a-5ec95e93@zuin-fvg
-DTSTAMP:20261206T000000Z
-DTSTART;TZID=Europe/Rome:20261206T180000
-DTEND;TZID=Europe/Rome:20261206T200000
-SUMMARY:Juventus – Udinese (Serie A — girone unico)
-DESCRIPTION:Serie A — girone unico\n14ª giornata\nDati non ufficiali: fa
   fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-naz-s
  erie-a
 URL:https://ghibli73.github.io/sport-fvg/#g-calcio-naz-serie-a
