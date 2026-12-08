@@ -25,32 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:basket-u14-regionale-pn-ud-cafa4960@zuin-fvg
-DTSTAMP:20261120T000000Z
-DTSTART;TZID=Europe/Rome:20261107T150000
-DTEND;TZID=Europe/Rome:20261107T170000
-SUMMARY:Pol. Casarsa 51-47 Collinare Basket (Under 14 Maschile Regionale 
- — girone PN/UD)
-LOCATION:Palasport Palarosa\, Casarsa della Delizia
-DESCRIPTION:Under 14 Maschile Regionale — girone PN/UD\n2ª giornata\nDat
- i non ufficiali: fa fede la federazione. https://ghibli73.github.io/sport-
- fvg/#g-basket-u14-regionale-pn-ud
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-u14-regionale-pn-ud
-END:VEVENT
-BEGIN:VEVENT
-UID:basket-u15-femminile-4a132a17@zuin-fvg
-DTSTAMP:20261120T000000Z
-DTSTART;TZID=Europe/Rome:20261107T170000
-DTEND;TZID=Europe/Rome:20261107T190000
-SUMMARY:Pol. Casarsa 53-38 Pol Lib. Pasian di Prato (Under 15 Femminile —
-  girone unico)
-LOCATION:Palasport 'Palarosa'\, Casarsa della Delizia
-DESCRIPTION:Under 15 Femminile — girone unico\n1ª giornata\nDati non uff
- iciali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-ba
- sket-u15-femminile
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-u15-femminile
-END:VEVENT
-BEGIN:VEVENT
 UID:basket-u17-femminile-ade3edd0@zuin-fvg
 DTSTAMP:20261120T000000Z
 DTSTART;TZID=Europe/Rome:20261108T110000
@@ -477,19 +451,6 @@ DESCRIPTION:Divisione Regionale 3 — girone PN\n7ª giornata\nDati non uff
  iciali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-ba
  sket-dr3-pn
 URL:https://ghibli73.github.io/sport-fvg/#g-basket-dr3-pn
-END:VEVENT
-BEGIN:VEVENT
-UID:basket-u19-regionale-pn-a-de2190cf@zuin-fvg
-DTSTAMP:20261120T000000Z
-DTSTART;TZID=Europe/Rome:20261207T191500
-DTEND;TZID=Europe/Rome:20261207T211500
-SUMMARY:Balonsesto – Pol. Casarsa (Under 19 Maschile Regionale — girone
-  PN A (prima fase))
-LOCATION:Palazzetto Comunale\, Sesto Al Reghena
-DESCRIPTION:Under 19 Maschile Regionale — girone PN A (prima fase)\n5ª g
- iornata\nDati non ufficiali: fa fede la federazione. https://ghibli73.gith
- ub.io/sport-fvg/#g-basket-u19-regionale-pn-a
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-u19-regionale-pn-a
 END:VEVENT
 BEGIN:VEVENT
 UID:basket-u13-femminile-pn-ud-f5d8770c@zuin-fvg
