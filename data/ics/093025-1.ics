@@ -25,43 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:calcio-prima-categoria-a-20f07d3b@zuin-fvg
-DTSTAMP:20261125T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:UNIONE S.M.T. CALCIO 2-0 CALCIO MANIAGO VAJONT (Prima Categoria —
-  girone A)
-DESCRIPTION:Prima Categoria — girone A\n10ª giornata\nDati non ufficiali
- : fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-p
- rima-categoria-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-prima-categoria-a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-under-15-regionali-a-bc4bfff3@zuin-fvg
-DTSTAMP:20261127T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:CALCIO MANIAGO VAJONT 2-2 SANVITESE (Under 15 regionali — girone 
- A)
-DESCRIPTION:Under 15 regionali — girone A\n10ª giornata\nDati non uffici
- ali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calci
- o-under-15-regionali-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-under-15-regionali-a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-por-under-17-provinciali-a-e6e24171@zuin-fvg
-DTSTAMP:20261125T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:CALCIO MANIAGO VAJONT 1-2 CASARSA (Under 17 provinciali — girone 
- A)
-DESCRIPTION:Under 17 provinciali — girone A\n7ª giornata\nDati non uffic
- iali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calc
- io-por-under-17-provinciali-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-por-under-17-provinciali
- -a
-END:VEVENT
-BEGIN:VEVENT
 UID:calcio-por-under-19-provinciali-a-35259085@zuin-fvg
 DTSTAMP:20261127T000000Z
 DTSTART;VALUE=DATE:20261114
@@ -215,19 +178,6 @@ DESCRIPTION:Under 19 provinciali — girone A\n13ª giornata\nDati non uffi
  cio-por-under-19-provinciali-a
 URL:https://ghibli73.github.io/sport-fvg/#g-calcio-por-under-19-provinciali
  -a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-prima-categoria-a-352cec88@zuin-fvg
-DTSTAMP:20261125T000000Z
-DTSTART;TZID=Europe/Rome:20261208T143000
-DTEND;TZID=Europe/Rome:20261208T163000
-SUMMARY:CALCIO MANIAGO VAJONT – A.C. CORDENONESE 3S ASD (Prima Categoria 
- — girone A)
-LOCATION:Toni Bertoli Maniago\, Via Dello Stadio 1
-DESCRIPTION:Prima Categoria — girone A\n15ª giornata\nDati non ufficiali
- : fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-p
- rima-categoria-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-prima-categoria-a
 END:VEVENT
 BEGIN:VEVENT
 UID:calcio-under-15-regionali-a-6af27633@zuin-fvg

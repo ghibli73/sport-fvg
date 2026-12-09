@@ -25,40 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:calcio-prima-categoria-a-e3bc13c5@zuin-fvg
-DTSTAMP:20261125T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:RORAI PORCIA 0-1 MANZANESE CALCIO (Prima Categoria — girone A)
-DESCRIPTION:Prima Categoria — girone A\n10ª giornata\nDati non ufficiali
- : fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-p
- rima-categoria-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-prima-categoria-a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-por-terza-categoria-a-e2309dd5@zuin-fvg
-DTSTAMP:20261125T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:VIVARINA 2-0 RORAI PORCIA Sq. B (Terza Categoria — girone A)
-DESCRIPTION:Terza Categoria — girone A\n7ª giornata\nDati non ufficiali:
-  fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-po
- r-terza-categoria-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-por-terza-categoria-a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-under-16-regionali-a-be597021@zuin-fvg
-DTSTAMP:20261127T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:SANT ANDREA SAN VITO 6-0 RORAI PORCIA (Under 16 regionali — giron
- e A)
-DESCRIPTION:Under 16 regionali — girone A\n10ª giornata\nDati non uffici
- ali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calci
- o-under-16-regionali-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-under-16-regionali-a
-END:VEVENT
-BEGIN:VEVENT
 UID:calcio-prima-categoria-a-b6a9ba46@zuin-fvg
 DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20261115
@@ -139,18 +105,6 @@ DESCRIPTION:Under 16 regionali — girone A\n13ª giornata\nDati non uffici
  ali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calci
  o-under-16-regionali-a
 URL:https://ghibli73.github.io/sport-fvg/#g-calcio-under-16-regionali-a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-prima-categoria-a-acad1d51@zuin-fvg
-DTSTAMP:20261125T000000Z
-DTSTART;TZID=Europe/Rome:20261208T143000
-DTEND;TZID=Europe/Rome:20261208T163000
-SUMMARY:BERTIOLO – RORAI PORCIA (Prima Categoria — girone A)
-LOCATION:Jachen Dorta Bertiolo\, Via Grande
-DESCRIPTION:Prima Categoria — girone A\n15ª giornata\nDati non ufficiali
- : fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-p
- rima-categoria-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-prima-categoria-a
 END:VEVENT
 BEGIN:VEVENT
 UID:calcio-under-16-regionali-a-09c5d162@zuin-fvg

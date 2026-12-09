@@ -25,29 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:calcio-eccellenza-a-721dab2c@zuin-fvg
-DTSTAMP:20261125T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:AZZURRA PREMARIACCO 0-3 CALCIO TEOR (Eccellenza — girone A)
-DESCRIPTION:Eccellenza — girone A\n10ª giornata\nDati non ufficiali: fa 
- fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-eccell
- enza-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-eccellenza-a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-udi-under-14-provinciali-d-f41dffc8@zuin-fvg
-DTSTAMP:20261126T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:CALCIO TEOR 6-2 TARCENTINA (Under 14 provinciali — girone D)
-DESCRIPTION:Under 14 provinciali — girone D\n6ª giornata\nDati non uffic
- iali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calc
- io-udi-under-14-provinciali-d
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-udi-under-14-provinciali
- -d
-END:VEVENT
-BEGIN:VEVENT
 UID:calcio-eccellenza-a-333a6d1a@zuin-fvg
 DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20261115
@@ -93,18 +70,6 @@ DESCRIPTION:Under 14 provinciali — girone D\n8ª giornata\nDati non uffic
  io-udi-under-14-provinciali-d
 URL:https://ghibli73.github.io/sport-fvg/#g-calcio-udi-under-14-provinciali
  -d
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-eccellenza-a-eb6cb44d@zuin-fvg
-DTSTAMP:20261125T000000Z
-DTSTART;TZID=Europe/Rome:20261208T143000
-DTEND;TZID=Europe/Rome:20261208T163000
-SUMMARY:CALCIO TEOR – SAN LUIGI CALCIO (Eccellenza — girone A)
-LOCATION:Comunale A Teor Teor\, Via Roma 28
-DESCRIPTION:Eccellenza — girone A\n15ª giornata\nDati non ufficiali: fa 
- fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-eccell
- enza-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-eccellenza-a
 END:VEVENT
 BEGIN:VEVENT
 UID:calcio-eccellenza-a-eddf04d8@zuin-fvg

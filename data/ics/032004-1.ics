@@ -25,40 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:calcio-prima-categoria-b-acf585c4@zuin-fvg
-DTSTAMP:20261125T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:DOMIO 0-3 RISANESE (Prima Categoria — girone B)
-DESCRIPTION:Prima Categoria — girone B\n10ª giornata\nDati non ufficiali
- : fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-p
- rima-categoria-b
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-prima-categoria-b
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-gor-terza-categoria-d-0494b2e4@zuin-fvg
-DTSTAMP:20261126T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:CAMPANELLE 2-1 DOMIO (Terza Categoria — girone D)
-DESCRIPTION:Terza Categoria — girone D\n7ª giornata\nDati non ufficiali:
-  fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-go
- r-terza-categoria-d
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-gor-terza-categoria-d
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-tri-under-15-provinciali-a-a54490d7@zuin-fvg
-DTSTAMP:20261126T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:CAMPANELLE 4-2 DOMIO (Under 15 provinciali — girone A)
-DESCRIPTION:Under 15 provinciali — girone A\n8ª giornata\nDati non uffic
- iali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calc
- io-tri-under-15-provinciali-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-tri-under-15-provinciali
- -a
-END:VEVENT
-BEGIN:VEVENT
 UID:calcio-prima-categoria-b-e78594d9@zuin-fvg
 DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20261115
@@ -115,18 +81,6 @@ DESCRIPTION:Under 15 provinciali — girone A\n10ª giornata\nDati non uffi
  cio-tri-under-15-provinciali-a
 URL:https://ghibli73.github.io/sport-fvg/#g-calcio-tri-under-15-provinciali
  -a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-prima-categoria-b-e9efea56@zuin-fvg
-DTSTAMP:20261125T000000Z
-DTSTART;TZID=Europe/Rome:20261208T143000
-DTEND;TZID=Europe/Rome:20261208T163000
-SUMMARY:GEMONESE – DOMIO (Prima Categoria — girone B)
-LOCATION:Simonetti Gemona Del Friuli\, Via Bersaglio 1
-DESCRIPTION:Prima Categoria — girone B\n15ª giornata\nDati non ufficiali
- : fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-p
- rima-categoria-b
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-prima-categoria-b
 END:VEVENT
 BEGIN:VEVENT
 UID:calcio-tri-under-15-provinciali-a-50cb3a90@zuin-fvg

@@ -25,30 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:calcio-promozione-a-0a6151db@zuin-fvg
-DTSTAMP:20261127T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:TRICESIMO CALCIO 0-2 DEPORTIVO JUNIOR (Promozione — girone A)
-DESCRIPTION:Promozione — girone A\n10ª giornata\nDati non ufficiali: fa 
- fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-promoz
- ione-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-promozione-a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-udi-under-14-provinciali-c-b21079ab@zuin-fvg
-DTSTAMP:20261126T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:DEPORTIVO JUNIOR 1-16 DE AGOSTINI ACADEMY (Under 14 provinciali —
-  girone C)
-DESCRIPTION:Under 14 provinciali — girone C\n8ª giornata\nDati non uffic
- iali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calc
- io-udi-under-14-provinciali-c
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-udi-under-14-provinciali
- -c
-END:VEVENT
-BEGIN:VEVENT
 UID:calcio-udi-under-19-provinciali-a-d468c8e6@zuin-fvg
 DTSTAMP:20261126T000000Z
 DTSTART;VALUE=DATE:20261114
@@ -122,18 +98,6 @@ DESCRIPTION:Under 14 provinciali — girone C\n10ª giornata\nDati non uffi
  cio-udi-under-14-provinciali-c
 URL:https://ghibli73.github.io/sport-fvg/#g-calcio-udi-under-14-provinciali
  -c
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-promozione-a-db8dc039@zuin-fvg
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Rome:20261208T143000
-DTEND;TZID=Europe/Rome:20261208T163000
-SUMMARY:DEPORTIVO JUNIOR – FIUMICELLO 2004 (Promozione — girone A)
-LOCATION:Tavagnacco Stadium Tavagnacco\, Via Tolmezzo
-DESCRIPTION:Promozione — girone A\n15ª giornata\nDati non ufficiali: fa 
- fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-promoz
- ione-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-promozione-a
 END:VEVENT
 BEGIN:VEVENT
 UID:calcio-promozione-a-f4aaaeed@zuin-fvg

@@ -25,28 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:calcio-prima-categoria-a-7234373f@zuin-fvg
-DTSTAMP:20261125T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:CALCIO AVIANO 1-2 S.P.A.L.CORDOVADO (Prima Categoria — girone A)
-DESCRIPTION:Prima Categoria — girone A\n10ª giornata\nDati non ufficiali
- : fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-p
- rima-categoria-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-prima-categoria-a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-por-terza-categoria-a-0eb34e6e@zuin-fvg
-DTSTAMP:20261125T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:SAN QUIRINO 5-1 CALCIO AVIANO Sq. B (Terza Categoria — girone A)
-DESCRIPTION:Terza Categoria — girone A\n7ª giornata\nDati non ufficiali:
-  fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-po
- r-terza-categoria-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-por-terza-categoria-a
-END:VEVENT
-BEGIN:VEVENT
 UID:calcio-prima-categoria-a-d02d751e@zuin-fvg
 DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20261115
@@ -128,18 +106,6 @@ DESCRIPTION:Under 15 provinciali — girone A\n9ª giornata\nDati non uffic
  io-por-under-15-provinciali-a
 URL:https://ghibli73.github.io/sport-fvg/#g-calcio-por-under-15-provinciali
  -a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-prima-categoria-a-6b252fb0@zuin-fvg
-DTSTAMP:20261125T000000Z
-DTSTART;TZID=Europe/Rome:20261208T143000
-DTEND;TZID=Europe/Rome:20261208T163000
-SUMMARY:MANZANESE CALCIO – CALCIO AVIANO (Prima Categoria — girone A)
-LOCATION:Comunale A Manzano\, Via Olivo
-DESCRIPTION:Prima Categoria — girone A\n15ª giornata\nDati non ufficiali
- : fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-p
- rima-categoria-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-prima-categoria-a
 END:VEVENT
 BEGIN:VEVENT
 UID:calcio-prima-categoria-a-41569e84@zuin-fvg

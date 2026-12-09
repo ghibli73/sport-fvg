@@ -25,52 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:calcio-prima-categoria-b-e7eb2e3a@zuin-fvg
-DTSTAMP:20261125T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:OPICINA 5-0 SAVORGNANESE - FAEDIS (Prima Categoria — girone B)
-DESCRIPTION:Prima Categoria — girone B\n10ª giornata\nDati non ufficiali
- : fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-p
- rima-categoria-b
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-prima-categoria-b
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-tri-under-14-provinciali-a-1ed6f437@zuin-fvg
-DTSTAMP:20261126T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:OPICINA 2-2 TRIESTE VICTORY ACADEMY (Under 14 provinciali — giron
- e A)
-DESCRIPTION:Under 14 provinciali — girone A\n6ª giornata\nDati non uffic
- iali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calc
- io-tri-under-14-provinciali-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-tri-under-14-provinciali
- -a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-under-15-regionali-a-80d0a81b@zuin-fvg
-DTSTAMP:20261127T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:OPICINA 1-4 PRO FAGAGNA (Under 15 regionali — girone A)
-DESCRIPTION:Under 15 regionali — girone A\n10ª giornata\nDati non uffici
- ali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calci
- o-under-15-regionali-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-under-15-regionali-a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-under-16-regionali-a-b26d25f2@zuin-fvg
-DTSTAMP:20261127T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:SANVITESE 6-1 OPICINA (Under 16 regionali — girone A)
-DESCRIPTION:Under 16 regionali — girone A\n10ª giornata\nDati non uffici
- ali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calci
- o-under-16-regionali-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-under-16-regionali-a
-END:VEVENT
-BEGIN:VEVENT
 UID:calcio-under-19-regionali-a-ff02463c@zuin-fvg
 DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20261111
@@ -204,30 +158,6 @@ DESCRIPTION:Under 16 regionali — girone A\n13ª giornata\nDati non uffici
  ali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calci
  o-under-16-regionali-a
 URL:https://ghibli73.github.io/sport-fvg/#g-calcio-under-16-regionali-a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-prima-categoria-b-d6ff39dc@zuin-fvg
-DTSTAMP:20261125T000000Z
-DTSTART;TZID=Europe/Rome:20261208T143000
-DTEND;TZID=Europe/Rome:20261208T163000
-SUMMARY:SANGIORGINA – OPICINA (Prima Categoria — girone B)
-LOCATION:Collavin - Principale A San Giorgio Di Nogaro\, Via Carnia 7
-DESCRIPTION:Prima Categoria — girone B\n15ª giornata\nDati non ufficiali
- : fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-p
- rima-categoria-b
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-prima-categoria-b
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-under-19-regionali-a-ee7a880a@zuin-fvg
-DTSTAMP:20261125T000000Z
-DTSTART;TZID=Europe/Rome:20261208T170000
-DTEND;TZID=Europe/Rome:20261208T190000
-SUMMARY:CHIONS – OPICINA (Under 19 regionali — girone A)
-LOCATION:Comunale Villotta\, Via Italia
-DESCRIPTION:Under 19 regionali — girone A\n17ª giornata\nDati non uffici
- ali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calci
- o-under-19-regionali-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-under-19-regionali-a
 END:VEVENT
 BEGIN:VEVENT
 UID:calcio-under-19-regionali-a-6028a647@zuin-fvg

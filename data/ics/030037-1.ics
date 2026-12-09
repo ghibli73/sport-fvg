@@ -25,52 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:calcio-eccellenza-a-ee5ad55e@zuin-fvg
-DTSTAMP:20261125T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:PRO FAGAGNA 1-0 CASARSA (Eccellenza — girone A)
-DESCRIPTION:Eccellenza — girone A\n10ª giornata\nDati non ufficiali: fa 
- fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-eccell
- enza-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-eccellenza-a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-udi-under-14-provinciali-c-47700733@zuin-fvg
-DTSTAMP:20261126T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:TOLMEZZO CARNIA 0-2 PRO FAGAGNA (Under 14 provinciali — girone C)
-DESCRIPTION:Under 14 provinciali — girone C\n8ª giornata\nDati non uffic
- iali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calc
- io-udi-under-14-provinciali-c
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-udi-under-14-provinciali
- -c
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-under-15-regionali-a-80d0a81b@zuin-fvg
-DTSTAMP:20261127T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:OPICINA 1-4 PRO FAGAGNA (Under 15 regionali — girone A)
-DESCRIPTION:Under 15 regionali — girone A\n10ª giornata\nDati non uffici
- ali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calci
- o-under-15-regionali-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-under-15-regionali-a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-under-16-regionali-a-8fd2f346@zuin-fvg
-DTSTAMP:20261127T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:DONATELLO CALCIO A.S.D. 1-2 PRO FAGAGNA (Under 16 regionali — gir
- one A)
-DESCRIPTION:Under 16 regionali — girone A\n10ª giornata\nDati non uffici
- ali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calci
- o-under-16-regionali-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-under-16-regionali-a
-END:VEVENT
-BEGIN:VEVENT
 UID:calcio-under-19-regionali-a-7f0fbe19@zuin-fvg
 DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20261111
@@ -241,30 +195,6 @@ DESCRIPTION:Under 17 regionali — girone A\n13ª giornata\nDati non uffici
  ali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calci
  o-under-17-regionali-a
 URL:https://ghibli73.github.io/sport-fvg/#g-calcio-under-17-regionali-a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-eccellenza-a-a7f3db59@zuin-fvg
-DTSTAMP:20261125T000000Z
-DTSTART;TZID=Europe/Rome:20261208T143000
-DTEND;TZID=Europe/Rome:20261208T163000
-SUMMARY:JUVENTINA S.ANDREA – PRO FAGAGNA (Eccellenza — girone A)
-LOCATION:Comunale Sant'Andrea Gorizia\, Via Del Carso
-DESCRIPTION:Eccellenza — girone A\n15ª giornata\nDati non ufficiali: fa 
- fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-eccell
- enza-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-eccellenza-a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-under-19-regionali-a-7324414d@zuin-fvg
-DTSTAMP:20261125T000000Z
-DTSTART;TZID=Europe/Rome:20261208T173000
-DTEND;TZID=Europe/Rome:20261208T193000
-SUMMARY:SANGIORGINA – PRO FAGAGNA (Under 19 regionali — girone A)
-LOCATION:Beppino Tonello Torviscosa\, Via Fornelli Di Sotto 20
-DESCRIPTION:Under 19 regionali — girone A\n17ª giornata\nDati non uffici
- ali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calci
- o-under-19-regionali-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-under-19-regionali-a
 END:VEVENT
 BEGIN:VEVENT
 UID:calcio-under-19-regionali-a-afad5b28@zuin-fvg

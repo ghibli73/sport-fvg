@@ -25,66 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:calcio-eccellenza-a-a0aa3f95@zuin-fvg
-DTSTAMP:20261125T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:CHIONS 0-1 SAN LUIGI CALCIO (Eccellenza — girone A)
-DESCRIPTION:Eccellenza — girone A\n10ª giornata\nDati non ufficiali: fa 
- fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-eccell
- enza-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-eccellenza-a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-tri-under-14-provinciali-a-ca0942c4@zuin-fvg
-DTSTAMP:20261126T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:U.FINCANTIERI MONFALCONE 0-5 SAN LUIGI CALCIO (Under 14 provinciali
-  — girone A)
-DESCRIPTION:Under 14 provinciali — girone A\n6ª giornata\nDati non uffic
- iali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calc
- io-tri-under-14-provinciali-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-tri-under-14-provinciali
- -a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-under-15-regionali-a-3650a3b9@zuin-fvg
-DTSTAMP:20261127T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:CJARLINS MUZANE 2-1 SAN LUIGI CALCIO (Under 15 regionali — girone
-  A)
-DESCRIPTION:Under 15 regionali — girone A\n10ª giornata\nDati non uffici
- ali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calci
- o-under-15-regionali-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-under-15-regionali-a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-under-16-regionali-a-9d454410@zuin-fvg
-DTSTAMP:20261127T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:SAN LUIGI CALCIO 7-1 MAGNANO IN RIVIERA (Under 16 regionali — gir
- one A)
-DESCRIPTION:Under 16 regionali — girone A\n10ª giornata\nDati non uffici
- ali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calci
- o-under-16-regionali-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-under-16-regionali-a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-under-17-regionali-a-04ded0d8@zuin-fvg
-DTSTAMP:20261127T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:SAN LUIGI CALCIO 3-2 MANZANESE CALCIO (Under 17 regionali — giron
- e A)
-DESCRIPTION:Under 17 regionali — girone A\n10ª giornata\nDati non uffici
- ali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calci
- o-under-17-regionali-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-under-17-regionali-a
-END:VEVENT
-BEGIN:VEVENT
 UID:calcio-under-19-regionali-a-902a3871@zuin-fvg
 DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20261111
@@ -236,31 +176,6 @@ DESCRIPTION:Under 16 regionali — girone A\n13ª giornata\nDati non uffici
  ali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calci
  o-under-16-regionali-a
 URL:https://ghibli73.github.io/sport-fvg/#g-calcio-under-16-regionali-a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-eccellenza-a-eb6cb44d@zuin-fvg
-DTSTAMP:20261125T000000Z
-DTSTART;TZID=Europe/Rome:20261208T143000
-DTEND;TZID=Europe/Rome:20261208T163000
-SUMMARY:CALCIO TEOR – SAN LUIGI CALCIO (Eccellenza — girone A)
-LOCATION:Comunale A Teor Teor\, Via Roma 28
-DESCRIPTION:Eccellenza — girone A\n15ª giornata\nDati non ufficiali: fa 
- fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-eccell
- enza-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-eccellenza-a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-under-19-regionali-a-6f33dd3d@zuin-fvg
-DTSTAMP:20261125T000000Z
-DTSTART;TZID=Europe/Rome:20261208T180000
-DTEND;TZID=Europe/Rome:20261208T200000
-SUMMARY:COMUNALE FONTANAFREDDA – SAN LUIGI CALCIO (Under 19 regionali —
-  girone A)
-LOCATION:Tognon 2 Fontanafredda\, Via Del Parco
-DESCRIPTION:Under 19 regionali — girone A\n17ª giornata\nDati non uffici
- ali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calci
- o-under-19-regionali-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-under-19-regionali-a
 END:VEVENT
 BEGIN:VEVENT
 UID:calcio-under-19-regionali-a-68529cdf@zuin-fvg

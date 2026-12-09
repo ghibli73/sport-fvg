@@ -25,30 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:calcio-prima-categoria-a-7673bec9@zuin-fvg
-DTSTAMP:20261125T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:A.C. CORDENONESE 3S ASD 1-2 TAGLIAMENTO (Prima Categoria — girone
-  A)
-DESCRIPTION:Prima Categoria — girone A\n10ª giornata\nDati non ufficiali
- : fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-p
- rima-categoria-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-prima-categoria-a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-por-under-17-provinciali-a-59295e15@zuin-fvg
-DTSTAMP:20261125T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:TORRE 0-3 CORDENONESE 3 S (Under 17 provinciali — girone A)
-DESCRIPTION:Under 17 provinciali — girone A\n7ª giornata\nDati non uffic
- iali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calc
- io-por-under-17-provinciali-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-por-under-17-provinciali
- -a
-END:VEVENT
-BEGIN:VEVENT
 UID:calcio-under-19-regionali-a-7f0fbe19@zuin-fvg
 DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20261111
@@ -131,32 +107,6 @@ DESCRIPTION:Under 17 provinciali — girone A\n9ª giornata\nDati non uffic
  io-por-under-17-provinciali-a
 URL:https://ghibli73.github.io/sport-fvg/#g-calcio-por-under-17-provinciali
  -a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-prima-categoria-a-352cec88@zuin-fvg
-DTSTAMP:20261125T000000Z
-DTSTART;TZID=Europe/Rome:20261208T143000
-DTEND;TZID=Europe/Rome:20261208T163000
-SUMMARY:CALCIO MANIAGO VAJONT – A.C. CORDENONESE 3S ASD (Prima Categoria 
- — girone A)
-LOCATION:Toni Bertoli Maniago\, Via Dello Stadio 1
-DESCRIPTION:Prima Categoria — girone A\n15ª giornata\nDati non ufficiali
- : fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-p
- rima-categoria-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-prima-categoria-a
-END:VEVENT
-BEGIN:VEVENT
-UID:calcio-under-19-regionali-a-404024aa@zuin-fvg
-DTSTAMP:20261125T000000Z
-DTSTART;TZID=Europe/Rome:20261208T173000
-DTEND;TZID=Europe/Rome:20261208T193000
-SUMMARY:A.C. CORDENONESE 3S ASD – PRO GORIZIA (Under 19 regionali — gir
- one A)
-LOCATION:Comunale Cordenons\, Via Braida D'Andrea
-DESCRIPTION:Under 19 regionali — girone A\n17ª giornata\nDati non uffici
- ali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calci
- o-under-19-regionali-a
-URL:https://ghibli73.github.io/sport-fvg/#g-calcio-under-19-regionali-a
 END:VEVENT
 BEGIN:VEVENT
 UID:calcio-under-19-regionali-a-86fb9f63@zuin-fvg
