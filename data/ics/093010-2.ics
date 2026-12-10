@@ -25,32 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:basket-u13-pn-b-7f9a2f34@zuin-fvg
-DTSTAMP:20261120T000000Z
-DTSTART;TZID=Europe/Rome:20261109T164500
-DTEND;TZID=Europe/Rome:20261109T184500
-SUMMARY:Basket Cordovado 96-26 Pol. Casarsa (Under 13 Maschile — girone P
- N B)
-LOCATION:Palestra Comunale\, Cordovado
-DESCRIPTION:Under 13 Maschile — girone PN B\n8ª giornata\nDati non uffic
- iali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-bask
- et-u13-pn-b
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-u13-pn-b
-END:VEVENT
-BEGIN:VEVENT
-UID:basket-u19-regionale-pn-a-12e5dad4@zuin-fvg
-DTSTAMP:20261120T000000Z
-DTSTART;TZID=Europe/Rome:20261109T183000
-DTEND;TZID=Europe/Rome:20261109T203000
-SUMMARY:Pol. Casarsa 61-50 Libertas Fiume Veneto (Under 19 Maschile Regiona
- le — girone PN A (prima fase))
-LOCATION:Palasport 'Palarosa'\, Casarsa della Delizia
-DESCRIPTION:Under 19 Maschile Regionale — girone PN A (prima fase)\n1ª g
- iornata\nDati non ufficiali: fa fede la federazione. https://ghibli73.gith
- ub.io/sport-fvg/#g-basket-u19-regionale-pn-a
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-u19-regionale-pn-a
-END:VEVENT
-BEGIN:VEVENT
 UID:basket-u15-femminile-f362de4d@zuin-fvg
 DTSTAMP:20261120T000000Z
 DTSTART;TZID=Europe/Rome:20261111T183000
@@ -386,19 +360,6 @@ DESCRIPTION:Divisione Regionale 3 — girone PN\n7ª giornata\nDati non uff
  iciali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-ba
  sket-dr3-pn
 URL:https://ghibli73.github.io/sport-fvg/#g-basket-dr3-pn
-END:VEVENT
-BEGIN:VEVENT
-UID:basket-u13-femminile-pn-ud-f5d8770c@zuin-fvg
-DTSTAMP:20261120T000000Z
-DTSTART;TZID=Europe/Rome:20261209T180000
-DTEND;TZID=Europe/Rome:20261209T200000
-SUMMARY:POL. LIBERTAS CUSSIGNACCO – POL. CASARSA (Under 13 Femminile — 
- girone PN/UD (prima fase))
-LOCATION:Palestra Sc. Zardini\, Udine
-DESCRIPTION:Under 13 Femminile — girone PN/UD (prima fase)\n7ª giornata\
- nDati non ufficiali: fa fede la federazione. https://ghibli73.github.io/sp
- ort-fvg/#g-basket-u13-femminile-pn-ud
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-u13-femminile-pn-ud
 END:VEVENT
 BEGIN:VEVENT
 UID:basket-u15-femminile-abae7e33@zuin-fvg
