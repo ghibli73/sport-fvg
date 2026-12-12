@@ -199,6 +199,22 @@ Rinnovare il token alla scadenza (GitHub manda un'email una settimana prima).
 - Sonda: nuove modalità `testa=<url>` (intestazioni HTTP: cache di Pages), `giri=<url>|<n>|<secondi>` (letture
   ripetute), `inertia=<url>[|<regex>]` (dati delle pagine del Quadro gare), `html=<url>|<regex>@@<caratteri>`.
 
+## Aggiornamenti parziali e meno commit (1.22.1, 12/12/2026)
+- **App**: quando l'impronta di `data/stato.json` cambia, l'app legge `data/gironi/indice.json` (versione + impronta di
+  ogni girone) e scarica solo i gironi cambiati da `data/gironi/<gid>.json`, controllando l'impronta sha1 di ogni file.
+  Di solito 1-15 KB invece dei circa 320 KB compressi di `data/risultati.json`. Se l'indice non è della stessa versione,
+  manca un file o cambia più di metà dei gironi, scarica `risultati.json` intero come prima.
+- **Chi scrive i file**: `scripts/tempo_reale.py stato` (già chiamato da `salva_dati.sh` e dal giro rapido) riscrive
+  `data/gironi/` a ogni chiamata, solo i file cambiati. `data/risultati.json` resta la fonte unica: chi lo modifica a mano
+  lanci poi `python scripts/tempo_reale.py stato <sport>`, altrimenti l'app scarica il file intero (nessun errore).
+- **Avvio**: l'app calcola l'impronta del `risultati.json` ricevuto; se è più vecchio di `stato.json` (copia offline o
+  cache) lo aggiorna subito invece di aspettare la versione successiva.
+- **Basket, giro rapido**: l'ora di lettura in `config/live.json` "letture" si scrive solo per le giornate vecchie
+  (rilette ogni 6 ore). Prima cambiava a ogni giro: 92 commit su 265 nella settimana 5-12/12 cambiavano solo quelle ore,
+  e ognuno faceva ripartire la pubblicazione di Pages.
+- **Pages**: file `.nojekyll` nella radice: Pages copia i file senza passare da Jekyll (il sito non usa Jekyll).
+
 ## Registro
 (una riga per intervento: data — cosa — esito)
 - 2026-11-26 — Prima versione (1.13.1 beta), PR "Tempo reale": misure, giro rapido, provvisori basket/calcio, ricarica in app.
+- 2026-12-12 — 1.22.1 beta: aggiornamenti parziali per girone (data/gironi/), impronta all'avvio, meno commit del giro rapido, .nojekyll, icone compresse.

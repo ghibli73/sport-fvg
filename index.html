@@ -884,7 +884,7 @@ const F=evFut(),ne={};F.forEach(e=>ne[e.sport]=(ne[e.sport]||0)+1);const sc=senz
 m.innerHTML=`<div class="hd"><h2>Sport</h2><span class="n">${ks.length} discipline${prov?' · '+PROV[prov]:''}</span></div>${F.length?`<button class="more pri" data-go="agenda" style="margin:0 0 14px">${CAL}Agenda eventi · ${F.length} in programma</button>`:''}<div class="sgrid">${ks.map(k=>`<button class="stile" data-pick="${k}" aria-pressed="${sport===k}">${ico(k)}<b>${esc(NAMES[k])}</b><small>${cnt[k]} società${ne[k]&&sc.includes(k)?` · ${ne[k]} eventi`:''}</small></button>`).join('')}</div>`+
 (sc.length?`<div class="hd" style="margin-top:22px"><h2>Prossimi eventi</h2><span class="n">sport senza campionato</span></div>${sc.map(k=>{const L=F.filter(e=>e.sport===k);return `<div class="agsp"><div class="grp">${ico(k)}${esc(NAMES[k]||k)}<span>${L.length}</span><button class="lnk" data-agsp="${k}">Tutti${CHEV}</button></div><div class="list">${L.slice(0,2).map(e=>evRow(e,{noSport:1})).join('')}</div></div>`}).join('')}`:'');
 }
-const VERSIONE='1.22.0 beta',VERSIONE_DATA='2026-11-29';
+const VERSIONE='1.22.1 beta',VERSIONE_DATA='2026-12-12';
 function vInfo(m){
 const done=COM.filter(c=>c.n>0).length;const cnt={};C.forEach(k=>cnt[k.sport]=(cnt[k.sport]||0)+1);const mx=Math.max(...Object.values(cnt));
 const ks=Object.keys(cnt).sort(spSort(cnt));
@@ -1766,24 +1766,40 @@ if(!x.risultato&&x.designata)o.push('<span class="dpok"><span aria-hidden="true"
 const provTag=x=>x&&x.risultato&&x.stato_gara==='ufficioso'&&!x.provvisorio&&!x.non_omologato?'<span class="ptag" title="Risultato pubblicato dal portale FIPAV, non ancora omologato">ufficioso</span>':x&&x.risultato&&(x.non_omologato||x.provvisorio)?`<span class="ptag" title="${x.non_omologato?'Punteggio del portale FIP, in attesa dell’omologazione del Giudice sportivo':'Risultato del Quadro gare LND, in attesa del Comunicato Ufficiale'}">${x.non_omologato?'da omologare':'provvisorio'}</span>`:'';
 const romaOra=()=>{try{const p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Rome',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date());const v=k=>(p.find(x=>x.type===k)||{}).value;return{w:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(v('weekday')),m:+v('hour')*60+ +v('minute')}}catch(e){const d=new Date();return{w:d.getDay(),m:d.getHours()*60+d.getMinutes()}}};
 const inFascia=()=>{const{w,m}=romaOra();return w===6?m>=900&&m<=1410:w===0?m>=900&&m<=1290:m>=1200&&m<=1410};
-function aggTesto(){const d=new Date(AGGT);if(!AGGT||isNaN(d))return'';const o={timeZone:'Europe/Rome'},hh=d.toLocaleTimeString('it-IT',{...o,hour:'2-digit',minute:'2-digit'});return d.toLocaleDateString('it-IT',o)===new Date().toLocaleDateString('it-IT',o)?`Aggiornato alle ${hh}`:`Aggiornato il ${d.toLocaleDateString('it-IT',{...o,day:'numeric',month:'numeric'})} alle ${hh}`}
+/* 1.22.1: formattatori creati una volta sola (toLocale* ne crea uno nuovo a ogni chiamata) */
+let AGF=null;function aggTesto(){const d=new Date(AGGT);if(!AGGT||isNaN(d))return'';if(!AGF){const o={timeZone:'Europe/Rome'};AGF={h:new Intl.DateTimeFormat('it-IT',{...o,hour:'2-digit',minute:'2-digit'}),d:new Intl.DateTimeFormat('it-IT',o),dm:new Intl.DateTimeFormat('it-IT',{...o,day:'numeric',month:'numeric'})}}const hh=AGF.h.format(d);return AGF.d.format(d)===AGF.d.format(new Date())?`Aggiornato alle ${hh}`:`Aggiornato il ${AGF.dm.format(d)} alle ${hh}`}
 const aggBreve=()=>{const t=aggTesto();return t.replace(/^Aggiornato (alle |il )/,'').replace(' alle ',' ')};
 const aggSegna=()=>{document.querySelectorAll('[data-aggt]').forEach(e=>e.textContent=aggTesto());document.querySelectorAll('[data-aggb]').forEach(e=>{e.title=aggTesto();e.innerHTML=`<span class="vh">${esc(aggTesto())}</span><span aria-hidden="true">${esc(aggBreve())}</span>`})};
 const firmaG=L=>JSON.stringify(L.map(g=>[g.gid,g.aggiornato,(g.partite||[]).filter(p=>p.risultato).length]));
 const statoRis=()=>fetch('data/stato.json?t='+Math.floor(Date.now()/60000),{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+/* 1.22.1 aggiornamenti parziali: impronta (sha1, 12 cifre) del testo scaricato, la stessa che scripts/tempo_reale.py mette in
+   data/stato.json; GH = impronta di ogni girone di G (da data/gironi/indice.json della stessa versione). Quando i dati
+   cambiano si scaricano solo i gironi con un'impronta nuova; se l'indice non torna o manca qualcosa, risultati.json intero. */
+let GH=null;
+const sha12=async t=>{const b=await crypto.subtle.digest('SHA-1',new TextEncoder().encode(t));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('').slice(0,12)};
+async function risTutti(v){const t=await fetch('data/risultati.json'+(v?'?v='+encodeURIComponent(v):''),{cache:'no-cache'}).then(r=>r.ok?r.text():null).catch(()=>null);if(!t)return null;
+let rg;try{rg=JSON.parse(t)}catch(e){return null}if(!Array.isArray(rg))return null;return{rg,hp:sha12(t).catch(()=>null)}}
+const gIndice=v=>fetch('data/gironi/indice.json?v='+encodeURIComponent(v),{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(x=>x&&x.versione===v&&Array.isArray(x.gironi)&&x.gironi.length?x:null).catch(()=>null);
+const ghDa=ix=>{const o={};ix.gironi.forEach(([id,h])=>o[id]=h);return o};
+function ghCarica(v){gIndice(v).then(ix=>{if(ix&&RVER===v)GH=ghDa(ix)})}
+async function risParziale(v){if(!GH)return null;const ix=await gIndice(v);if(!ix)return null;
+const da=ix.gironi.filter(([id,h])=>GH[id]!==h||!GBY[id]);if(da.length>ix.gironi.length/2)return null;
+try{const N={};await Promise.all(da.map(([id,h])=>fetch('data/gironi/'+encodeURIComponent(id)+'.json?h='+h,{cache:'no-cache'}).then(r=>r.ok?r.text():Promise.reject()).then(async t=>{if(await sha12(t)!==h)throw 0;N[id]=JSON.parse(t)})));
+const rg=ix.gironi.map(([id])=>N[id]||GBY[id]);if(rg.some(g=>!g||!Array.isArray(g.partite)))return null;return{rg,gh:ghDa(ix),n:da.length}}catch(e){return null}}
 function ridisegna(){const ae=document.activeElement;if($('sheet').classList.contains('on')||(ae&&/^(INPUT|TEXTAREA|SELECT)$/.test(ae.tagName))){RPEND=true;return}RPEND=false;
 const A=['data-g','data-gg','data-go','data-rs','data-rc','data-rg','data-rl','data-rz','data-gcl','data-clg','data-cli','data-favt','data-day','data-fid','data-pick'],sel=ae&&ae!==document.body&&ae.getAttribute?A.filter(a=>ae.getAttribute(a)!=null).map(a=>`[${a}="${CSS.escape(ae.getAttribute(a))}"]`).join(''):'';
 const y=window.scrollY;render();window.scrollTo(0,y);if(sel){const e=document.querySelector(sel);if(e)e.focus({preventScroll:true})}}
 async function ricarica(){if(RBUSY||!G.length)return;RBUSY=true;RLAST=Date.now();try{const s=await statoRis();let rg=null;
-if(s&&s.versione){if(s.versione!==RVER)rg=await fetch('data/risultati.json?v='+encodeURIComponent(s.versione),{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);if(rg||s.versione===RVER){RVER=s.versione;AGGT=s.aggiornato||AGGT}}
+if(s&&s.versione){if(s.versione===RVER)AGGT=s.aggiornato||AGGT;else{const p=await risParziale(s.versione);
+if(p){rg=p.rg;GH=p.gh;RVER=s.versione;AGGT=s.aggiornato||AGGT}else{const t=await risTutti(s.versione);if(t){const h=await t.hp;rg=t.rg;GH=null;RVER=h||s.versione;if(RVER===s.versione){AGGT=s.aggiornato||AGGT;if(h)ghCarica(RVER)}}}}}
 else{rg=await fetch('data/risultati.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);if(rg){const f=firmaG(rg);if(f===RVER)rg=null;else RVER=f}}
 if(Array.isArray(rg)&&rg.length){G=rg;GBY={};G.forEach(g=>GBY[g.gid]=g);ridisegna()}else if(RPEND)ridisegna();else aggSegna()}finally{RBUSY=false}}
 setInterval(()=>{if(document.visibilityState!=='visible')return;if(Date.now()-RLAST>=(inFascia()?3:15)*60000-5000)ricarica();else if(RPEND)ridisegna()},30000);
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')RHID=Date.now();else if(RHID&&Date.now()-RHID>120000){RHID=0;ricarica()}});
 favLoad();favCloud();logoLoad();prov=st.get('prov')||'';sortBy=st.get('sort')||'az';if(!PROV[prov])prov='';
-Promise.all([fetch('data/comuni.json',{cache:'no-cache'}).then(r=>r.json()),fetch('data/data.json',{cache:'no-cache'}).then(r=>r.json()),fetch('data/risultati.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]),fetch('data/agenda.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[])]).then(([c,d,rg,ag])=>{
+Promise.all([fetch('data/comuni.json',{cache:'no-cache'}).then(r=>r.json()),fetch('data/data.json',{cache:'no-cache'}).then(r=>r.json()),risTutti(),fetch('data/agenda.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[])]).then(([c,d,rg,ag])=>{
 AG=(Array.isArray(ag)?ag:[]).filter(e=>e&&e.id&&/^\d{4}-\d\d-\d\d$/.test(e.data||'')).sort((a,b)=>a.data.localeCompare(b.data)||String(a.ora||'').localeCompare(String(b.ora||''))||a.titolo.localeCompare(b.titolo));AG.forEach(e=>AGBY[e.id]=e);
-G=rg||[];G.forEach(g=>GBY[g.gid]=g);$('main').removeAttribute('aria-busy');RVER=firmaG(G);statoRis().then(s=>{if(s&&s.versione){RVER=s.versione;AGGT=s.aggiornato||'';aggSegna();if(AGGT&&!document.querySelector('[data-aggt],[data-aggb]')&&(view==='risultati'||(HOME&&!girone&&!comune&&view==='comuni')))ridisegna()}});
+G=rg?rg.rg:[];G.forEach(g=>GBY[g.gid]=g);$('main').removeAttribute('aria-busy');RVER=firmaG(G);Promise.all([rg?rg.hp:null,statoRis()]).then(([RH,s])=>{if(RH)RVER=RH;if(s&&s.versione){if(!RH)RVER=s.versione;else if(s.versione===RH)ghCarica(RH);else setTimeout(ricarica,1500);/* dati più vecchi di stato.json (copia offline o cache): si aggiornano subito */AGGT=s.aggiornato||'';aggSegna();if(AGGT&&!document.querySelector('[data-aggt],[data-aggb]')&&(view==='risultati'||(HOME&&!girone&&!comune&&view==='comuni')))ridisegna()}});
 COM=c.comuni;AGG=c.aggiornato;C=d;const OLD={};C.forEach(k=>(k.id_vecchi||[]).forEach(o=>OLD[o]=k.id));if(FAV.c.some(i=>OLD[i])){FAV.c=[...new Set(FAV.c.map(i=>OLD[i]||i))];favSave()}if(location.hash.startsWith('#s-')&&OLD[location.hash.slice(3)])history.replaceState(null,'','#s-'+OLD[location.hash.slice(3)]);C.forEach(k=>(BYC[k.codice]=BYC[k.codice]||[]).push(k));
 $('cov').textContent=`${C.length} società · 215 comuni`;
 const h=location.hash.slice(1);if(h.startsWith('s-')){const id=h.slice(2);history.replaceState(null,'','#comuni');route();openClub(id)}else if(h.startsWith('e-')&&AGBY[h.slice(2)]){const id=h.slice(2);history.replaceState(null,'','#agenda');route();openEvent(id)}else route();

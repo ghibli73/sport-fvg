@@ -8,7 +8,7 @@
   "classifica_provvisoria": true; quando arriva il risultato ufficiale il segno sparisce da solo (lo script dello sport
   ricostruisce il girone dalle fonti ufficiali e applica solo i provvisori che non hanno ancora un risultato ufficiale);
 - data/stato.json: ora dell'ultimo aggiornamento e impronta di data/risultati.json (l'app la legge ogni pochi minuti e
-  scarica i 2,4 MB dei risultati solo quando l'impronta cambia).
+  scarica i risultati solo quando l'impronta cambia: dalla 1.22.1 solo i gironi cambiati, da data/gironi/).
 Uso da riga di comando:
   python scripts/tempo_reale.py fascia           -> esce con 0 se ora siamo in una fascia di gara (1 se no)
   python scripts/tempo_reale.py stato <sport>    -> riscrive data/stato.json se data/risultati.json è cambiato
@@ -215,10 +215,48 @@ def impronta(path=RIS):
     return hashlib.sha1(open(path, "rb").read()).hexdigest()[:12]
 
 
+GIRONI = os.path.join(ROOT, "data", "gironi")
+
+
+def scrivi_gironi(imp):
+    """Copia di data/risultati.json divisa per girone, per gli aggiornamenti parziali dell'app (1.22.1):
+    data/gironi/<gid>.json (il girone, JSON compatto) e data/gironi/indice.json
+    {"versione": <impronta di risultati.json>, "gironi": [[gid, impronta del file del girone], ...]} nello stesso ordine
+    di risultati.json. L'app, quando l'impronta in data/stato.json cambia, legge l'indice e scarica solo i gironi con
+    un'impronta nuova (pochi KB invece dei 300 KB compressi di risultati.json); se qualcosa non torna scarica tutto.
+    Riscrive solo i file cambiati e toglie quelli dei gironi spariti. -> numero di file scritti o tolti."""
+    os.makedirs(GIRONI, exist_ok=True)
+    lista, nomi, n = [], set(), 0
+    for g in json.load(open(RIS)):
+        gid = str(g.get("gid") or "")
+        if not re.fullmatch(r"[a-z0-9][a-z0-9-]*", gid) or gid + ".json" in nomi or gid == "indice":
+            continue  # un gid strano o doppio resta solo in risultati.json (l'app allora scarica tutto)
+        b = json.dumps(g, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+        h = hashlib.sha1(b).hexdigest()[:12]
+        f = os.path.join(GIRONI, gid + ".json")
+        nomi.add(gid + ".json")
+        if not os.path.exists(f) or open(f, "rb").read() != b:
+            open(f, "wb").write(b); n += 1
+        lista.append([gid, h])
+    for f in os.listdir(GIRONI):
+        if f.endswith(".json") and f != "indice.json" and f not in nomi:
+            os.remove(os.path.join(GIRONI, f)); n += 1
+    ix = json.dumps({"versione": imp, "gironi": lista}, ensure_ascii=False, separators=(",", ":"))
+    fi = os.path.join(GIRONI, "indice.json")
+    if not os.path.exists(fi) or open(fi, encoding="utf-8").read() != ix:
+        open(fi, "w", encoding="utf-8").write(ix); n += 1
+    return n
+
+
 def scrivi_stato(sport):
-    """Aggiorna data/stato.json solo se l'impronta di data/risultati.json è cambiata. -> True se scritto."""
+    """Aggiorna data/stato.json solo se l'impronta di data/risultati.json è cambiata. -> True se scritto.
+    Tiene allineati anche i file per girone di data/gironi/ (scrivi_gironi)."""
     st = json.load(open(STATO)) if os.path.exists(STATO) else {}
     imp = impronta()
+    try:
+        scrivi_gironi(imp)
+    except Exception as e:  # mai bloccare il salvataggio: senza indice valido l'app scarica risultati.json intero
+        print("data/gironi non aggiornato:", e)
     if st.get("versione") == imp:
         return False
     ora = adesso().isoformat(timespec="seconds")
