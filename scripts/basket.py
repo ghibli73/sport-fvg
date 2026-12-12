@@ -798,7 +798,12 @@ def risultati_fip(specs, cfg, live, oggi, adesso=None):
         except Exception as e:
             print(f"  ! FIP {slug} giornata {gio}: {e}"); continue
         chiave = f"{slug}|{gio}"
-        letture[chiave] = ora.isoformat(timespec="minutes")
+        # l'ora di lettura serve solo alle giornate "vecchie" (rilette ogni LIVE_RILETTURA ore): per le recenti, lette a
+        # ogni giro, non si scrive più (prima cambiava config/live.json a ogni giro: un commit e una pubblicazione di
+        # Pages ogni 15 minuti anche senza risultati nuovi, circa 90 a settimana). Una giornata che passa da recente a
+        # vecchia senza ora viene letta al giro successivo e da lì segue le 6 ore.
+        if prio:
+            letture[chiave] = ora.isoformat(timespec="minutes")
         if specs[slug].get("minibasket"):  # punteggio per periodi: il pari esiste (non 0-0)
             punti = {x["num"]: (*map(int, x["ris"].split("-")), x["omologata"], x["data"] or "9999")
                      for x in fip_gare_mini(html) if x["ris"]}

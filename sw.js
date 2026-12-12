@@ -1,5 +1,5 @@
 // Service worker: app shell in cache, dati sempre dalla rete se disponibile (così i risultati sono freschi), cache come riserva offline.
-const SHELL = 'sportfvg-shell-v34';
+const SHELL = 'sportfvg-shell-v35';
 const DATA = 'sportfvg-data';
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(SHELL).then(c => c.addAll(['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png'].map(u => new Request(u, {cache: 'reload'})))).then(() => self.skipWaiting()));
@@ -14,6 +14,8 @@ self.addEventListener('fetch', e => {
   // widget.js (per i siti esterni): mai in cache, deve aggiornarsi subito; data/widget/ resta network-first come tutto data/.
   // Sui siti terzi il service worker non è attivo; qui vale per widget.html e per l'app: lo gestisce il browser.
   if (url.pathname.endsWith('/widget.js')) return;
+  // data/gironi/ (1.22.1): pezzi per gli aggiornamenti parziali, utili solo in linea: niente copia offline (la riserva è risultati.json)
+  if (url.pathname.includes('/data/gironi/')) return;
   if (url.pathname.includes('/data/')) {
     // chiave senza parametri: data/stato.json?t=... e data/risultati.json?v=<impronta> (1.13.1) tengono una sola copia
     const key = url.origin + url.pathname;
