@@ -25,18 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:basket-u15-femminile-f362de4d@zuin-fvg
-DTSTAMP:20261120T000000Z
-DTSTART;TZID=Europe/Rome:20261111T183000
-DTEND;TZID=Europe/Rome:20261111T203000
-SUMMARY:U.S. Alba 75-38 Pol. Casarsa (Under 15 Femminile — girone unico)
-LOCATION:Palasport 'R. Plet'\, Cormons
-DESCRIPTION:Under 15 Femminile — girone unico\n5ª giornata\nDati non uff
- iciali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-ba
- sket-u15-femminile
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-u15-femminile
-END:VEVENT
-BEGIN:VEVENT
 UID:basket-u14-regionale-go-ts-ud-437d4ac3@zuin-fvg
 DTSTAMP:20261120T000000Z
 DTSTART;TZID=Europe/Rome:20261113T190000
@@ -396,32 +384,6 @@ DESCRIPTION:Under 15 Femminile — girone unico\n6ª giornata\nDati non uff
  iciali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-ba
  sket-u15-femminile
 URL:https://ghibli73.github.io/sport-fvg/#g-basket-u15-femminile
-END:VEVENT
-BEGIN:VEVENT
-UID:basket-esordienti-go-80bb3a37@zuin-fvg
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=Europe/Rome:20261211T173000
-DTEND;TZID=Europe/Rome:20261211T193000
-SUMMARY:ALBA CORMONS – LEONCINO F (Trofeo Esordienti Under 12 — girone 
- GO)
-LOCATION:Palasport 'R. Plet'\, Cormons
-DESCRIPTION:Trofeo Esordienti Under 12 — girone GO\n4ª giornata\nDati no
- n ufficiali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/
- #g-basket-esordienti-go
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-esordienti-go
-END:VEVENT
-BEGIN:VEVENT
-UID:basket-dr3-go-ts-449102d6@zuin-fvg
-DTSTAMP:20261209T000000Z
-DTSTART;TZID=Europe/Rome:20261211T203000
-DTEND;TZID=Europe/Rome:20261211T223000
-SUMMARY:US ALBA PALLACANESTRO 'B' – LIBERTAS TRIESTE (Divisione Regionale
-  3 — girone GO/TS)
-LOCATION:Palasport 'R. Plet'\, Cormons
-DESCRIPTION:Divisione Regionale 3 — girone GO/TS\n7ª giornata\nDati non 
- ufficiali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g
- -basket-dr3-go-ts
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-dr3-go-ts
 END:VEVENT
 BEGIN:VEVENT
 UID:basket-u13-go-ts-a-f277011c@zuin-fvg
