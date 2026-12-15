@@ -1,0 +1,4539 @@
+{
+ "_nota": "Scritto da scripts/recupero.py mancanti: partite già giocate senza risultato e provvisori da verificare, con le fonti consentite da cui recuperarle (config/fonti.json).",
+ "aggiornato": "2026-12-15",
+ "totale": 622,
+ "per_sport": {
+  "basket": {
+   "gironi": 50,
+   "partite": 226
+  },
+  "bocce": {
+   "gironi": 1,
+   "partite": 8
+  },
+  "calcio": {
+   "gironi": 26,
+   "partite": 380
+  },
+  "pallamano": {
+   "gironi": 3,
+   "partite": 7
+  },
+  "pallavolo": {
+   "gironi": 1,
+   "partite": 1
+  }
+ },
+ "gironi": [
+  {
+   "gid": "basket-u17-gold-go-ts",
+   "sport": "basket",
+   "girone": "Under 17 Maschile Gold — girone GO/TS (prima fase)",
+   "auto": "script",
+   "senza_risultato": 2,
+   "dal": "2026-10-17",
+   "partite": [
+    {
+     "data": "2026-10-17",
+     "casa": "DOM",
+     "ospite": "Basketrieste",
+     "gara": 1387
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "Servolana",
+     "ospite": "AKK Bor Basket",
+     "gara": 1408
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/12/CU-189-GIUDICE-081-Omologazione-gare-U17GM-N.5.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 11
+  },
+  {
+   "gid": "basket-u19-gold-b",
+   "sport": "basket",
+   "girone": "Under 19 Maschile Gold — girone B",
+   "auto": "script",
+   "senza_risultato": 1,
+   "dal": "2026-10-19",
+   "partite": [
+    {
+     "data": "2026-10-19",
+     "casa": "Pol. Casarsa",
+     "ospite": "Libertas Trieste",
+     "gara": 939
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/12/CU-188-GIUDICE-080-Omologazione-gare-U19GM-N.7.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 11
+  },
+  {
+   "gid": "basket-u15-regionale-pn",
+   "sport": "basket",
+   "girone": "Under 15 Maschile Regionale — girone PN",
+   "auto": "script",
+   "senza_risultato": 8,
+   "dal": "2026-10-29",
+   "partite": [
+    {
+     "data": "2026-10-29",
+     "casa": "G.S. VALLENONCELLO",
+     "ospite": "TORRE BASKET",
+     "gara": 3277
+    },
+    {
+     "data": "2026-11-16",
+     "casa": "BVO ANNONE",
+     "ospite": "SISTEMA BK PORDENONE - BCC",
+     "gara": 3291
+    },
+    {
+     "data": "2026-11-19",
+     "casa": "AZZANO BASKET",
+     "ospite": "POLISPORTIVA CONCORDIA",
+     "gara": 3288
+    },
+    {
+     "data": "2026-11-22",
+     "casa": "PALL. PORTOGRUARO",
+     "ospite": "HUMUS BASKET",
+     "gara": 3293
+    },
+    {
+     "data": "2026-11-22",
+     "casa": "SISTEMA BK PORDENONE - BCC",
+     "ospite": "G.S. VALLENONCELLO",
+     "gara": 3294
+    },
+    {
+     "data": "2026-11-22",
+     "casa": "TORRE BASKET",
+     "ospite": "RORAIGRANDE",
+     "gara": 3295
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "BVO ANNONE",
+     "ospite": "HUMUS BASKET BLU",
+     "gara": 3304
+    },
+    {
+     "data": "2026-12-14",
+     "casa": "HUMUS BASKET BLU",
+     "ospite": "PALL. PORTOGRUARO",
+     "gara": 3308
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-165-GIUDICE-061-Omologazione-gare-U15M-N.3.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 25
+  },
+  {
+   "gid": "basket-serie-c-femminile",
+   "sport": "basket",
+   "girone": "Serie C femminile — girone unico (prima fase)",
+   "auto": "script",
+   "senza_risultato": 2,
+   "dal": "2026-10-31",
+   "partite": [
+    {
+     "data": "2026-10-31",
+     "casa": "Pol. Casarsa",
+     "ospite": "Polisportiva Concordia",
+     "gara": 1674
+    },
+    {
+     "data": "2026-11-21",
+     "casa": "Libertas Gym E Basket",
+     "ospite": "Pol. Casarsa",
+     "gara": 1689
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/12/CU-199-GIUDICE-089-Omologazione-gare-CF-N.4.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ]
+  },
+  {
+   "gid": "basket-u17-femminile",
+   "sport": "basket",
+   "girone": "Under 17 Femminile — girone unico",
+   "auto": "script",
+   "senza_risultato": 6,
+   "dal": "2026-10-31",
+   "partite": [
+    {
+     "data": "2026-10-31",
+     "casa": "POLISPORTIVA CONCORDIA",
+     "ospite": "POL. CASARSA",
+     "gara": 1290
+    },
+    {
+     "data": "2026-11-11",
+     "casa": "FUTUROSA NERA",
+     "ospite": "POLISPORTIVA CONCORDIA",
+     "gara": 1291
+    },
+    {
+     "data": "2026-11-21",
+     "casa": "POZZUOLO BASKET",
+     "ospite": "POL. LIBERTAS ACLI",
+     "gara": 1303
+    },
+    {
+     "data": "2026-11-21",
+     "casa": "A.INT.BALONCESTO ISONTINA",
+     "ospite": "APU NEXT GEN",
+     "gara": 1304
+    },
+    {
+     "data": "2026-11-22",
+     "casa": "FUTUROSA NERA",
+     "ospite": "LIBERTAS GYM E BASKET",
+     "gara": 1305
+    },
+    {
+     "data": "2026-12-12",
+     "casa": "A.INT.BALONCESTO ISONTINA",
+     "ospite": "LIBERTAS GYM E BASKET",
+     "gara": 1316
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-170-GIUDICE-065-Omologazione-gare-U17F-N.2.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 25
+  },
+  {
+   "gid": "basket-u19-regionale-pn-b",
+   "sport": "basket",
+   "girone": "Under 19 Maschile Regionale — girone PN B (prima fase)",
+   "auto": "script",
+   "senza_risultato": 13,
+   "dal": "2026-11-01",
+   "partite": [
+    {
+     "data": "2026-11-01",
+     "casa": "Scuola Pallacanestro Porcia 2021",
+     "ospite": "Humus Basket",
+     "gara": 3852
+    },
+    {
+     "data": "2026-11-18",
+     "casa": "Sistema BK Pordenone",
+     "ospite": "Basket Maniago-Pol. Montereale",
+     "gara": 3859
+    },
+    {
+     "data": "2026-11-20",
+     "casa": "Basket Maniago-Pol. Montereale",
+     "ospite": "Scuola Pallacanestro Porcia 2021",
+     "gara": 3862
+    },
+    {
+     "data": "2026-11-21",
+     "casa": "Polisigma",
+     "ospite": "Humus Basket",
+     "gara": 3863
+    },
+    {
+     "data": "2026-11-25",
+     "casa": "Sistema BK Pordenone",
+     "ospite": "Torre Basket",
+     "gara": 3861
+    },
+    {
+     "data": "2026-11-28",
+     "casa": "Roraigrande",
+     "ospite": "Basket Maniago-Pol. Montereale",
+     "gara": 3864
+    },
+    {
+     "data": "2026-11-30",
+     "casa": "Torre Basket",
+     "ospite": "Polisigma",
+     "gara": 3865
+    },
+    {
+     "data": "2026-12-01",
+     "casa": "Humus Basket",
+     "ospite": "Sistema BK Pordenone",
+     "gara": 3870
+    },
+    {
+     "data": "2026-12-02",
+     "casa": "Sistema BK Pordenone",
+     "ospite": "Scuola Pallacanestro Porcia 2021",
+     "gara": 3866
+    },
+    {
+     "data": "2026-12-04",
+     "casa": "Basket Maniago-Pol. Montereale",
+     "ospite": "Humus Basket",
+     "gara": 3867
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "Sistema BK Pordenone",
+     "ospite": "Roraigrande",
+     "gara": 3868
+    },
+    {
+     "data": "2026-12-07",
+     "casa": "Torre Basket",
+     "ospite": "Scuola Pallacanestro Porcia 2021",
+     "gara": 3869
+    },
+    {
+     "data": "2026-12-11",
+     "casa": "Roraigrande",
+     "ospite": "Scuola Pallacanestro Porcia 2021",
+     "gara": 3872
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-163-GIUDICE-059-Omologazione-gare-U19M-N.1.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 25
+  },
+  {
+   "gid": "basket-dr3-go-ts",
+   "sport": "basket",
+   "girone": "Divisione Regionale 3 — girone GO/TS",
+   "auto": "script",
+   "senza_risultato": 3,
+   "dal": "2026-11-06",
+   "partite": [
+    {
+     "data": "2026-11-06",
+     "casa": "PALLACANESTRO GRADO",
+     "ospite": "OLD STARS",
+     "gara": 3517
+    },
+    {
+     "data": "2026-11-20",
+     "casa": "A.S.A.R.-A.S. AM.ROMANS",
+     "ospite": "LIBERTAS TRIESTE",
+     "gara": 3523
+    },
+    {
+     "data": "2026-12-11",
+     "casa": "US ALBA PALLACANESTRO 'B'",
+     "ospite": "LIBERTAS TRIESTE",
+     "gara": 3533
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/12/CU-198-GIUDICE-088-Omologazione-gare-DR3-N.5.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ]
+  },
+  {
+   "gid": "basket-u14-regionale-go-ts-ud",
+   "sport": "basket",
+   "girone": "Under 14 Maschile Regionale — girone GO/TS/UD",
+   "auto": "script",
+   "senza_risultato": 8,
+   "dal": "2026-11-07",
+   "partite": [
+    {
+     "data": "2026-11-07",
+     "casa": "APU NEXT GEN",
+     "ospite": "U.S.D. DON BOSCO",
+     "gara": 4829
+    },
+    {
+     "data": "2026-11-20",
+     "casa": "AKK BOR BASKET",
+     "ospite": "U.S.D. DON BOSCO",
+     "gara": 4837
+    },
+    {
+     "data": "2026-11-21",
+     "casa": "WEB SBaMM",
+     "ospite": "POL. LIBERTAS CUSSIGNACCO",
+     "gara": 4841
+    },
+    {
+     "data": "2026-11-21",
+     "casa": "APU NEXT GEN",
+     "ospite": "LIGNANO BASKET",
+     "gara": 4842
+    },
+    {
+     "data": "2026-11-21",
+     "casa": "LIBERTAS GONARS",
+     "ospite": "BASKET CERVIGNANESE",
+     "gara": 4838
+    },
+    {
+     "data": "2026-11-21",
+     "casa": "US ALBA PALLACANESTRO",
+     "ospite": "FALCONSTAR BASKET",
+     "gara": 4843
+    },
+    {
+     "data": "2026-11-22",
+     "casa": "O.F.P. AZZURRA R.D.R. Basket Trieste",
+     "ospite": "PALL. LAIPACCO",
+     "gara": 4839
+    },
+    {
+     "data": "2026-12-12",
+     "casa": "POL LIB. PASIAN DI PRATO",
+     "ospite": "LIBERTAS GONARS",
+     "gara": 4858
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-166-GIUDICE-062-Omologazione-gare-U14M-N.1.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 25
+  },
+  {
+   "gid": "basket-u13-femminile-pn-ud",
+   "sport": "basket",
+   "girone": "Under 13 Femminile — girone PN/UD (prima fase)",
+   "auto": "script",
+   "senza_risultato": 10,
+   "dal": "2026-11-08",
+   "partite": [
+    {
+     "data": "2026-11-08",
+     "casa": "POL. CASARSA",
+     "ospite": "POZZUOLO BASKET",
+     "gara": 2700
+    },
+    {
+     "data": "2026-11-08",
+     "casa": "WIS 1963 WOMAN SPILIMBERGO",
+     "ospite": "SISTEMA ROSA PALL.",
+     "gara": 2701
+    },
+    {
+     "data": "2026-11-15",
+     "casa": "SISTEMA ROSA PALL.",
+     "ospite": "POL. CASARSA",
+     "gara": 2704
+    },
+    {
+     "data": "2026-11-19",
+     "casa": "APU NEXT GEN",
+     "ospite": "POL. LIBERTAS ACLI",
+     "gara": 2707
+    },
+    {
+     "data": "2026-11-22",
+     "casa": "WIS 1963 WOMAN SPILIMBERGO",
+     "ospite": "POL. CASARSA",
+     "gara": 2708
+    },
+    {
+     "data": "2026-12-03",
+     "casa": "APU NEXT GEN",
+     "ospite": "WIS 1963 WOMAN SPILIMBERGO",
+     "gara": 2713
+    },
+    {
+     "data": "2026-12-04",
+     "casa": "POL. CASARSA",
+     "ospite": "POL. LIBERTAS ACLI",
+     "gara": 2715
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "SISTEMA ROSA PALL.",
+     "ospite": "POZZUOLO BASKET",
+     "gara": 2714
+    },
+    {
+     "data": "2026-12-12",
+     "casa": "SISTEMA ROSA PALL.",
+     "ospite": "APU NEXT GEN",
+     "gara": 2717
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "WIS 1963 WOMAN SPILIMBERGO",
+     "ospite": "POZZUOLO BASKET",
+     "gara": 2716
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-173-GIUDICE-068-Omologazione-gare-U13F-N.1.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 25
+  },
+  {
+   "gid": "basket-u13-go-ts-b",
+   "sport": "basket",
+   "girone": "Under 13 Maschile — girone GO/TS B",
+   "auto": "script",
+   "senza_risultato": 7,
+   "dal": "2026-11-08",
+   "partite": [
+    {
+     "data": "2026-11-08",
+     "casa": "DINAMO GORIZIA",
+     "ospite": "SERVOLANA",
+     "gara": 4474
+    },
+    {
+     "data": "2026-11-15",
+     "casa": "AKK BOR BASKET",
+     "ospite": "SERVOLANA",
+     "gara": 4479
+    },
+    {
+     "data": "2026-11-18",
+     "casa": "DINAMO GORIZIA",
+     "ospite": "SAN VITO TRIESTE",
+     "gara": 4478
+    },
+    {
+     "data": "2026-11-20",
+     "casa": "BASKETRIESTE",
+     "ospite": "BARCOLANA BASKET TRIESTE",
+     "gara": 4497
+    },
+    {
+     "data": "2026-11-22",
+     "casa": "BASKETRIESTE",
+     "ospite": "DINAMO GORIZIA",
+     "gara": 4483
+    },
+    {
+     "data": "2026-11-22",
+     "casa": "BARCOLANA BASKET TRIESTE",
+     "ospite": "A.INT.BALONCESTO ISONTINA",
+     "gara": 4484
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "SERVOLANA",
+     "ospite": "BASKETRIESTE",
+     "gara": 4491
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-168-GIUDICE-063-Omologazione-gare-U13M-N.2.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 25
+  },
+  {
+   "gid": "basket-u13-pn-a",
+   "sport": "basket",
+   "girone": "Under 13 Maschile — girone PN A",
+   "auto": "script",
+   "senza_risultato": 15,
+   "dal": "2026-11-08",
+   "partite": [
+    {
+     "data": "2026-11-08",
+     "casa": "Scuola Pallacanestro Porcia 2021",
+     "ospite": "3 S Basket Cordenons",
+     "gara": 4530
+    },
+    {
+     "data": "2026-11-08",
+     "casa": "Sistema BK Pordenone",
+     "ospite": "Roraigrande Basket",
+     "gara": 4531
+    },
+    {
+     "data": "2026-11-21",
+     "casa": "Roraigrande Basket",
+     "ospite": "Humus Basket",
+     "gara": 4538
+    },
+    {
+     "data": "2026-11-22",
+     "casa": "Basket Pasiano",
+     "ospite": "3 S Basket Cordenons",
+     "gara": 4539
+    },
+    {
+     "data": "2026-11-22",
+     "casa": "Sistema BK Pordenone",
+     "ospite": "Aviano Basket",
+     "gara": 4540
+    },
+    {
+     "data": "2026-11-24",
+     "casa": "Scuola Pallacanestro Porcia 2021",
+     "ospite": "Nuovo Basket 2000",
+     "gara": 4541
+    },
+    {
+     "data": "2026-11-28",
+     "casa": "Basket Maniago",
+     "ospite": "Basket Pasiano",
+     "gara": 4544
+    },
+    {
+     "data": "2026-11-28",
+     "casa": "3 S Basket Cordenons",
+     "ospite": "Roraigrande Basket",
+     "gara": 4545
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "Scuola Pallacanestro Porcia 2021",
+     "ospite": "Sistema BK Pordenone",
+     "gara": 4543
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "Basket Pasiano",
+     "ospite": "Nuovo Basket 2000",
+     "gara": 4546
+    },
+    {
+     "data": "2026-12-10",
+     "casa": "Roraigrande Basket",
+     "ospite": "Basket Maniago",
+     "gara": 4549
+    },
+    {
+     "data": "2026-12-12",
+     "casa": "Basket Maniago",
+     "ospite": "Aviano Basket",
+     "gara": 4551
+    },
+    {
+     "data": "2026-12-12",
+     "casa": "Humus Basket",
+     "ospite": "3 S Basket Cordenons",
+     "gara": 4550
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "Scuola Pallacanestro Porcia 2021",
+     "ospite": "Basket Pasiano",
+     "gara": 4552
+    },
+    {
+     "data": "2026-12-14",
+     "casa": "Nuovo Basket 2000",
+     "ospite": "Roraigrande Basket",
+     "gara": 4553
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-168-GIUDICE-063-Omologazione-gare-U13M-N.2.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 25
+  },
+  {
+   "gid": "basket-u13-pn-b",
+   "sport": "basket",
+   "girone": "Under 13 Maschile — girone PN B",
+   "auto": "script",
+   "senza_risultato": 6,
+   "dal": "2026-11-08",
+   "partite": [
+    {
+     "data": "2026-11-08",
+     "casa": "Pall. Portogruaro",
+     "ospite": "Torre Basket",
+     "gara": 4601
+    },
+    {
+     "data": "2026-11-18",
+     "casa": "Torre Basket",
+     "ospite": "Libertas Fiume Veneto",
+     "gara": 4611
+    },
+    {
+     "data": "2026-11-22",
+     "casa": "Libertas Fiume Veneto",
+     "ospite": "Pol. Casarsa",
+     "gara": 4606
+    },
+    {
+     "data": "2026-11-22",
+     "casa": "Polisportiva Concordia",
+     "ospite": "Torre Basket",
+     "gara": 4607
+    },
+    {
+     "data": "2026-12-14",
+     "casa": "Basket Cordovado",
+     "ospite": "Torre Basket",
+     "gara": 4619
+    },
+    {
+     "data": "2026-12-14",
+     "casa": "Balonsesto",
+     "ospite": "Pol. Casarsa",
+     "gara": 4614
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-168-GIUDICE-063-Omologazione-gare-U13M-N.2.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 25
+  },
+  {
+   "gid": "basket-u13-go-ts-a",
+   "sport": "basket",
+   "girone": "Under 13 Maschile — girone GO/TS A",
+   "auto": "script",
+   "senza_risultato": 5,
+   "dal": "2026-11-11",
+   "partite": [
+    {
+     "data": "2026-11-11",
+     "casa": "C.M.B. ARCOBALENO TRIESTE Black",
+     "ospite": "C.M.B. ARCOBALENO TRIESTE 2015",
+     "gara": 4415
+    },
+    {
+     "data": "2026-11-22",
+     "casa": "FALCONSTAR BASKET",
+     "ospite": "C.M.B. ARCOBALENO TRIESTE 2015",
+     "gara": 4428
+    },
+    {
+     "data": "2026-11-22",
+     "casa": "PALL. INTERCLUB MUGGIA",
+     "ospite": "BREG",
+     "gara": 4429
+    },
+    {
+     "data": "2026-11-22",
+     "casa": "C.M.B. ARCOBALENO TRIESTE Black",
+     "ospite": "US ALBA PALLACANESTRO",
+     "gara": 4426
+    },
+    {
+     "data": "2026-12-11",
+     "casa": "BREG",
+     "ospite": "U.S.D. DON BOSCO",
+     "gara": 4438
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-168-GIUDICE-063-Omologazione-gare-U13M-N.2.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 25
+  },
+  {
+   "gid": "basket-u15-femminile",
+   "sport": "basket",
+   "girone": "Under 15 Femminile — girone unico",
+   "auto": "script",
+   "senza_risultato": 6,
+   "dal": "2026-11-11",
+   "partite": [
+    {
+     "data": "2026-11-11",
+     "casa": "APU Next Gen",
+     "ospite": "Sistema Rosa Pall.",
+     "gara": 1101
+    },
+    {
+     "data": "2026-11-19",
+     "casa": "Pol. Libertas Acli",
+     "ospite": "Pol. Casarsa",
+     "gara": 1105
+    },
+    {
+     "data": "2026-11-21",
+     "casa": "Dinamo Gorizia",
+     "ospite": "Libertas Gym e Basket",
+     "gara": 1109
+    },
+    {
+     "data": "2026-11-21",
+     "casa": "Sistema Rosa Pall.",
+     "ospite": "Pol Lib. Pasian di Prato",
+     "gara": 1108
+    },
+    {
+     "data": "2026-11-22",
+     "casa": "U.S. Alba",
+     "ospite": "APU Next Gen",
+     "gara": 1107
+    },
+    {
+     "data": "2026-12-12",
+     "casa": "Polisportiva Concordia",
+     "ospite": "Sistema Rosa Pall.",
+     "gara": 1120
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-171-GIUDICE-066-Omologazione-gare-U15F-N.1.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 25
+  },
+  {
+   "gid": "basket-u13-ud-a",
+   "sport": "basket",
+   "girone": "Under 13 Maschile — girone UD A",
+   "auto": "script",
+   "senza_risultato": 12,
+   "dal": "2026-11-12",
+   "partite": [
+    {
+     "data": "2026-11-12",
+     "casa": "COLLINARE BASKET",
+     "ospite": "SPORT SYSTEM",
+     "gara": 4664
+    },
+    {
+     "data": "2026-11-21",
+     "casa": "SPORT SYSTEM",
+     "ospite": "POZZUOLO BASKET",
+     "gara": 4671
+    },
+    {
+     "data": "2026-11-22",
+     "casa": "PALL. CODROIPESE '2015'",
+     "ospite": "Scuola Basket Miky Mian",
+     "gara": 4670
+    },
+    {
+     "data": "2026-11-22",
+     "casa": "OLYMPIA RIVIGNANO",
+     "ospite": "COLLINARE BASKET",
+     "gara": 4669
+    },
+    {
+     "data": "2026-11-26",
+     "casa": "COLLINARE BASKET",
+     "ospite": "UDINE BASKET CLUB",
+     "gara": 4676
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "PALL. CODROIPESE 'A'",
+     "ospite": "SPORT SYSTEM",
+     "gara": 4678
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "BASKET PERTEOLE",
+     "ospite": "COLLINARE BASKET",
+     "gara": 4683
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "SPORT SYSTEM",
+     "ospite": "Scuola Basket Miky Mian",
+     "gara": 4679
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "PALL. CODROIPESE '2015'",
+     "ospite": "PALLACANESTRO FELETTO",
+     "gara": 4680
+    },
+    {
+     "data": "2026-12-14",
+     "casa": "UDINE BASKET CLUB",
+     "ospite": "OLYMPIA RIVIGNANO",
+     "gara": 4687
+    },
+    {
+     "data": "2026-12-14",
+     "casa": "BASKET PERTEOLE",
+     "ospite": "Scuola Basket Miky Mian",
+     "gara": 4685
+    },
+    {
+     "data": "2026-12-14",
+     "casa": "PALLACANESTRO FELETTO",
+     "ospite": "SPORT SYSTEM",
+     "gara": 4684
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-168-GIUDICE-063-Omologazione-gare-U13M-N.2.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 25
+  },
+  {
+   "gid": "basket-u15-eccellenza",
+   "sport": "basket",
+   "girone": "Under 15 Maschile Eccellenza — girone unico",
+   "auto": "script",
+   "senza_risultato": 6,
+   "dal": "2026-11-12",
+   "partite": [
+    {
+     "data": "2026-11-12",
+     "casa": "APU Next Gen",
+     "ospite": "O.F.P. Azzurra R.D.R. Basket Trieste",
+     "gara": 718
+    },
+    {
+     "data": "2026-11-14",
+     "casa": "Dinamo Gorizia",
+     "ospite": "BCC Pordenonese Monsile",
+     "gara": 717
+    },
+    {
+     "data": "2026-11-14",
+     "casa": "Pallacanestro Trieste 2004",
+     "ospite": "Gas Più Energie srl",
+     "gara": 719
+    },
+    {
+     "data": "2026-11-19",
+     "casa": "APU Next Gen",
+     "ospite": "Dinamo Gorizia",
+     "gara": 720
+    },
+    {
+     "data": "2026-11-21",
+     "casa": "BCC Pordenonese Monsile",
+     "ospite": "O.F.P. Azzurra R.D.R. Basket Trieste",
+     "gara": 721
+    },
+    {
+     "data": "2026-11-22",
+     "casa": "Pallacanestro Trieste 2004",
+     "ospite": "Udine Basket Club Pallacanestro",
+     "gara": 722
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-146-GIUDICE-045-Omologazione-gare-U15E-N.4.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 33
+  },
+  {
+   "gid": "basket-esordienti-ud-b",
+   "sport": "basket",
+   "girone": "Trofeo Esordienti Under 12 — girone UD B",
+   "auto": "script",
+   "senza_risultato": 11,
+   "dal": "2026-11-14",
+   "partite": [
+    {
+     "data": "2026-11-14",
+     "casa": "A.S.DIL. LIGNANO BASKET",
+     "ospite": "UDINE BASKET CLUB ASD",
+     "gara": 5435
+    },
+    {
+     "data": "2026-11-15",
+     "casa": "ASD POL LIB. PASIAN DI PRATO",
+     "ospite": "POL. LIBERTAS ASD ACLI",
+     "gara": 5434
+    },
+    {
+     "data": "2026-11-23",
+     "casa": "UDINE BASKET CLUB ASD",
+     "ospite": "ASD POL LIB. PASIAN DI PRATO",
+     "gara": 5441
+    },
+    {
+     "data": "2026-11-24",
+     "casa": "POL. LIBERTAS ASD ACLI",
+     "ospite": "FELETTO",
+     "gara": 5439
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "A.DIL.PALL. CODROIPESE",
+     "ospite": "A.S.DIL. LIGNANO BASKET",
+     "gara": 5440
+    },
+    {
+     "data": "2026-12-01",
+     "casa": "POL. LIBERTAS ASD ACLI",
+     "ospite": "POL. DIL. TRICESIMO",
+     "gara": 5445
+    },
+    {
+     "data": "2026-12-01",
+     "casa": "FELETTO",
+     "ospite": "UDINE BASKET CLUB ASD",
+     "gara": 5443
+    },
+    {
+     "data": "2026-12-04",
+     "casa": "A.S.DIL. LIGNANO BASKET",
+     "ospite": "APD PRINCIPE",
+     "gara": 5442
+    },
+    {
+     "data": "2026-12-12",
+     "casa": "ASD POL LIB. PASIAN DI PRATO",
+     "ospite": "A.DIL.PALL. CODROIPESE",
+     "gara": 5444
+    },
+    {
+     "data": "2026-12-14",
+     "casa": "UDINE BASKET CLUB ASD",
+     "ospite": "POL. LIBERTAS ASD ACLI",
+     "gara": 5447
+    },
+    {
+     "data": "2026-12-14",
+     "casa": "POL. DIL. TRICESIMO",
+     "ospite": "A.S.DIL. LIGNANO BASKET",
+     "gara": 5449
+    }
+   ],
+   "fonte": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=RFR&comitato_codice=RFR&sesso=M&codice_campionato=ES&codice_fase=2&codice_girone=87026",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 13
+  },
+  {
+   "gid": "basket-u17-regionale-go-ts",
+   "sport": "basket",
+   "girone": "Under 17 Maschile Regionale — girone GO/TS (prima fase)",
+   "auto": "script",
+   "senza_risultato": 6,
+   "dal": "2026-11-14",
+   "partite": [
+    {
+     "data": "2026-11-14",
+     "casa": "U.S.D. DON BOSCO",
+     "ospite": "BASKET CERVIGNANESE",
+     "gara": 2978
+    },
+    {
+     "data": "2026-11-21",
+     "casa": "DINAMO GORIZIA",
+     "ospite": "A.INT.BALONCESTO ISONTINA",
+     "gara": 2983
+    },
+    {
+     "data": "2026-11-21",
+     "casa": "BASKET CERVIGNANESE",
+     "ospite": "SERVOLANA",
+     "gara": 2984
+    },
+    {
+     "data": "2026-11-22",
+     "casa": "BASKET 4 TRIESTE",
+     "ospite": "LIBERTAS TRIESTE",
+     "gara": 2985
+    },
+    {
+     "data": "2026-11-22",
+     "casa": "US ALBA PALLACANESTRO",
+     "ospite": "U.S.D. DON BOSCO",
+     "gara": 2982
+    },
+    {
+     "data": "2026-11-28",
+     "casa": "BASKET CERVIGNANESE",
+     "ospite": "O.F.P. AZZURRA R.D.R. Basket Trieste",
+     "gara": 3025
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-164-GIUDICE-060-Omologazione-gare-U17M-N.2.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "da_verificare": [
+    {
+     "data": "2026-12-05",
+     "casa": "DINAMO GORIZIA",
+     "ospite": "BASKET CERVIGNANESE",
+     "risultato": "73-47",
+     "data_provvisorio": "2026-12-09"
+    }
+   ],
+   "fermo_da_giorni": 25
+  },
+  {
+   "gid": "basket-u13-femminile-go-ts",
+   "sport": "basket",
+   "girone": "Under 13 Femminile — girone GO/TS (prima fase)",
+   "auto": "script",
+   "senza_risultato": 5,
+   "dal": "2026-11-15",
+   "partite": [
+    {
+     "data": "2026-11-15",
+     "casa": "US Alba Pallacanestro",
+     "ospite": "U.S.D. Don Bosco",
+     "gara": 2668
+    },
+    {
+     "data": "2026-11-21",
+     "casa": "Pall. Interclub Muggia",
+     "ospite": "US Alba Pallacanestro",
+     "gara": 2671
+    },
+    {
+     "data": "2026-11-22",
+     "casa": "Dinamo Gorizia",
+     "ospite": "BIN Tigrotte",
+     "gara": 2670
+    },
+    {
+     "data": "2026-11-28",
+     "casa": "Dinamo Gorizia",
+     "ospite": "U.S.D. Don Bosco",
+     "gara": 2673
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "US Alba Pallacanestro",
+     "ospite": "Futurosa Nera",
+     "gara": 2676
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-173-GIUDICE-068-Omologazione-gare-U13F-N.1.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 25
+  },
+  {
+   "gid": "basket-u19-regionale-ud",
+   "sport": "basket",
+   "girone": "Under 19 Maschile Regionale — girone UD (prima fase)",
+   "auto": "script",
+   "senza_risultato": 2,
+   "dal": "2026-11-16",
+   "partite": [
+    {
+     "data": "2026-11-16",
+     "casa": "PALL. LAIPACCO",
+     "ospite": "PALL. CODROIPESE",
+     "gara": 2920
+    },
+    {
+     "data": "2026-11-20",
+     "casa": "PALL. TOLMEZZO",
+     "ospite": "OLYMPIA RIVIGNANO",
+     "gara": 2923
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-163-GIUDICE-059-Omologazione-gare-U19M-N.1.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 25
+  },
+  {
+   "gid": "basket-esordienti-go",
+   "sport": "basket",
+   "girone": "Trofeo Esordienti Under 12 — girone GO",
+   "auto": "script",
+   "senza_risultato": 10,
+   "dal": "2026-11-17",
+   "partite": [
+    {
+     "data": "2026-11-17",
+     "casa": "PALLACANESTRO GRADO",
+     "ospite": "ALBA CORMONS",
+     "gara": 5307
+    },
+    {
+     "data": "2026-11-27",
+     "casa": "ALBA CORMONS",
+     "ospite": "DINAMO GORIZIA",
+     "gara": 5310
+    },
+    {
+     "data": "2026-12-01",
+     "casa": "PALLACANESTRO GRADO",
+     "ospite": "DINAMO GORIZIA 2016",
+     "gara": 5317
+    },
+    {
+     "data": "2026-12-02",
+     "casa": "Ronchi Basket Club",
+     "ospite": "LEONCINO F",
+     "gara": 5314
+    },
+    {
+     "data": "2026-12-04",
+     "casa": "ASD NUOVA BASKET ISONZO",
+     "ospite": "ALBA CORMONS",
+     "gara": 5315
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "DINAMO GORIZIA",
+     "ospite": "BABY FALCONS A.S.D.",
+     "gara": 5316
+    },
+    {
+     "data": "2026-12-09",
+     "casa": "DINAMO GORIZIA 2016",
+     "ospite": "Ronchi Basket Club",
+     "gara": 5319
+    },
+    {
+     "data": "2026-12-10",
+     "casa": "DINAMO GORIZIA",
+     "ospite": "LEONCINO M",
+     "gara": 5321
+    },
+    {
+     "data": "2026-12-11",
+     "casa": "ALBA CORMONS",
+     "ospite": "LEONCINO F",
+     "gara": 5320
+    },
+    {
+     "data": "2026-12-14",
+     "casa": "BABY FALCONS A.S.D.",
+     "ospite": "PALLACANESTRO GRADO",
+     "gara": 5318
+    }
+   ],
+   "fonte": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=RFR&comitato_codice=RFR&sesso=M&codice_campionato=ES&codice_fase=2&codice_girone=87023",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ]
+  },
+  {
+   "gid": "basket-u13-ud-b",
+   "sport": "basket",
+   "girone": "Under 13 Maschile — girone UD B",
+   "auto": "script",
+   "senza_risultato": 8,
+   "dal": "2026-11-17",
+   "partite": [
+    {
+     "data": "2026-11-17",
+     "casa": "PALL. TOLMEZZO",
+     "ospite": "CENTRO SEDIA BASKET",
+     "gara": 4757
+    },
+    {
+     "data": "2026-11-22",
+     "casa": "LIBERTAS GONARS",
+     "ospite": "LONGOBARDI",
+     "gara": 4758
+    },
+    {
+     "data": "2026-11-22",
+     "casa": "GEMONA BASKET",
+     "ospite": "APU NEXTGEN BIANCA",
+     "gara": 4759
+    },
+    {
+     "data": "2026-11-30",
+     "casa": "APU NEXTGEN BIANCA",
+     "ospite": "PALL. TOLMEZZO",
+     "gara": 4761
+    },
+    {
+     "data": "2026-12-03",
+     "casa": "PALL. TOLMEZZO",
+     "ospite": "GEMONA BASKET",
+     "gara": 4765
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "APU NEXTGEN BIANCA",
+     "ospite": "LONGOBARDI",
+     "gara": 4768
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "GEMONA BASKET",
+     "ospite": "LIBERTAS GONARS",
+     "gara": 4769
+    },
+    {
+     "data": "2026-12-14",
+     "casa": "U.S. BASKET TIME UDINE",
+     "ospite": "PALL. TOLMEZZO",
+     "gara": 4771
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-168-GIUDICE-063-Omologazione-gare-U13M-N.2.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 25
+  },
+  {
+   "gid": "basket-u19-gold-a",
+   "sport": "basket",
+   "girone": "Under 19 Maschile Gold — girone A",
+   "auto": "script",
+   "senza_risultato": 1,
+   "dal": "2026-11-17",
+   "partite": [
+    {
+     "data": "2026-11-17",
+     "casa": "SERVOLANA",
+     "ospite": "DINAMO GORIZIA",
+     "gara": 1231
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/12/CU-188-GIUDICE-080-Omologazione-gare-U19GM-N.7.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 11
+  },
+  {
+   "gid": "basket-esordienti-ud-a",
+   "sport": "basket",
+   "girone": "Trofeo Esordienti Under 12 — girone UD A",
+   "auto": "script",
+   "senza_risultato": 5,
+   "dal": "2026-11-19",
+   "partite": [
+    {
+     "data": "2026-11-19",
+     "casa": "APU NEXT GEN S.S.D. A R.L.",
+     "ospite": "A.S.D. P.A.F.",
+     "gara": 5381
+    },
+    {
+     "data": "2026-11-28",
+     "casa": "A.S.D. P.A.F.",
+     "ospite": "GEMONA BASKET a.s.d.",
+     "gara": 5384
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "LIBERTAS GONARS",
+     "ospite": "APU NEXT GEN S.S.D. A R.L.",
+     "gara": 5385
+    },
+    {
+     "data": "2026-12-12",
+     "casa": "A.S.D. P.A.F.",
+     "ospite": "A.S.D.LONGOBARDI",
+     "gara": 5389
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "A.S.D MAJANESE",
+     "ospite": "LAIPACCO",
+     "gara": 5387
+    }
+   ],
+   "fonte": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=RFR&comitato_codice=RFR&sesso=M&codice_campionato=ES&codice_fase=2&codice_girone=87025",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 13
+  },
+  {
+   "gid": "basket-dr2-go-ts",
+   "sport": "basket",
+   "girone": "Divisione Regionale 2 — girone GO/TS",
+   "auto": "script",
+   "senza_risultato": 2,
+   "dal": "2026-11-20",
+   "partite": [
+    {
+     "data": "2026-11-20",
+     "casa": "Nuova Basket Isonzo",
+     "ospite": "Barcolana Basket Trieste",
+     "gara": 2359
+    },
+    {
+     "data": "2026-11-20",
+     "casa": "Pallacanestro Bisiacca",
+     "ospite": "Athletismo",
+     "gara": 2361
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/12/CU-205-GIUDICE-093-Omologazione-gare-DR2-N.7.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ]
+  },
+  {
+   "gid": "basket-dr2-pn",
+   "sport": "basket",
+   "girone": "Divisione Regionale 2 — girone PN",
+   "auto": "script",
+   "senza_risultato": 2,
+   "dal": "2026-11-20",
+   "partite": [
+    {
+     "data": "2026-11-20",
+     "casa": "Nuova Pallacanestro Sanvitese",
+     "ospite": "Aviano Basket",
+     "gara": 2470
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "Humus Basket Sacile",
+     "ospite": "Pallacanestro Fossaltese",
+     "gara": 2483
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/12/CU-205-GIUDICE-093-Omologazione-gare-DR2-N.7.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ]
+  },
+  {
+   "gid": "basket-dr2-ud",
+   "sport": "basket",
+   "girone": "Divisione Regionale 2 — girone UD",
+   "auto": "script",
+   "senza_risultato": 2,
+   "dal": "2026-11-20",
+   "partite": [
+    {
+     "data": "2026-11-20",
+     "casa": "S.I.L. Pallacanestro Lignano",
+     "ospite": "Udine Basket Club",
+     "gara": 2580
+    },
+    {
+     "data": "2026-12-11",
+     "casa": "Danieli Sporting Club",
+     "ospite": "Longobardi",
+     "gara": 2596
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/12/CU-205-GIUDICE-093-Omologazione-gare-DR2-N.7.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ]
+  },
+  {
+   "gid": "basket-esordienti-pn-d",
+   "sport": "basket",
+   "girone": "Trofeo Esordienti Under 12 — girone PN D",
+   "auto": "script",
+   "senza_risultato": 6,
+   "dal": "2026-11-20",
+   "partite": [
+    {
+     "data": "2026-11-20",
+     "casa": "NEW BRUGNERA BASKET A.S.D.",
+     "ospite": "FIUME VENETO BIANCO",
+     "gara": 5304
+    },
+    {
+     "data": "2026-12-01",
+     "casa": "SCUOLA PALL PORCIA",
+     "ospite": "ASD GAIA BASKET SCHOOL",
+     "gara": 5285
+    },
+    {
+     "data": "2026-12-03",
+     "casa": "A.S.D. HUMUS FONTANAFREDDA BLU",
+     "ospite": "A.S.D. HUMUS SACILE ARANCIO",
+     "gara": 5291
+    },
+    {
+     "data": "2026-12-04",
+     "casa": "FIUME VENETO BIANCO",
+     "ospite": "NEW BRUGNERA BASKET A.S.D.",
+     "gara": 5288
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "ASD GAIA BASKET SCHOOL",
+     "ospite": "A.S.D. HUMUS SACILE ARANCIO",
+     "gara": 5290
+    },
+    {
+     "data": "2026-12-10",
+     "casa": "A.S.D. HUMUS FONTANAFREDDA BLU",
+     "ospite": "NEW BRUGNERA BASKET A.S.D.",
+     "gara": 5298
+    }
+   ],
+   "fonte": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=RFR&comitato_codice=RFR&sesso=M&codice_campionato=ES&codice_fase=2&codice_girone=87022",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ]
+  },
+  {
+   "gid": "basket-u14-regionale-pn-ud",
+   "sport": "basket",
+   "girone": "Under 14 Maschile Regionale — girone PN/UD",
+   "auto": "script",
+   "senza_risultato": 4,
+   "dal": "2026-11-20",
+   "partite": [
+    {
+     "data": "2026-11-20",
+     "casa": "Collinare Basket",
+     "ospite": "New Brugnera Basket",
+     "gara": 4998
+    },
+    {
+     "data": "2026-11-21",
+     "casa": "BVO Annone",
+     "ospite": "Azzano Basket",
+     "gara": 5019
+    },
+    {
+     "data": "2026-11-21",
+     "casa": "3 S Basket Cordenons",
+     "ospite": "Majanese",
+     "gara": 5016
+    },
+    {
+     "data": "2026-11-22",
+     "casa": "New Brugnera Basket",
+     "ospite": "Torre Basket",
+     "gara": 5017
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-166-GIUDICE-062-Omologazione-gare-U14M-N.1.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 25
+  },
+  {
+   "gid": "basket-u15-regionale-go-ts",
+   "sport": "basket",
+   "girone": "Under 15 Maschile Regionale — girone GO/TS",
+   "auto": "script",
+   "senza_risultato": 4,
+   "dal": "2026-11-20",
+   "partite": [
+    {
+     "data": "2026-11-20",
+     "casa": "PALLACANESTRO GRADO",
+     "ospite": "US ALBA PALLACANESTRO",
+     "gara": 3206
+    },
+    {
+     "data": "2026-11-21",
+     "casa": "A.S.A.R.-A.S. AM.ROMANS",
+     "ospite": "BARCOLANA BASKET TRIESTE",
+     "gara": 3202
+    },
+    {
+     "data": "2026-11-22",
+     "casa": "AKK BOR BASKET",
+     "ospite": "O.F.P. AZZURRA R.D.R. Basket",
+     "gara": 3203
+    },
+    {
+     "data": "2026-12-04",
+     "casa": "U.S. GORIZIANA",
+     "ospite": "AKK BOR BASKET",
+     "gara": 3215
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-165-GIUDICE-061-Omologazione-gare-U15M-N.3.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 25
+  },
+  {
+   "gid": "basket-u15-regionale-ud",
+   "sport": "basket",
+   "girone": "Under 15 Maschile Regionale — girone UD",
+   "auto": "script",
+   "senza_risultato": 2,
+   "dal": "2026-11-20",
+   "partite": [
+    {
+     "data": "2026-11-20",
+     "casa": "OLYMPIA RIVIGNANO",
+     "ospite": "LIBERTAS GONARS",
+     "gara": 3405
+    },
+    {
+     "data": "2026-11-21",
+     "casa": "BASKET CERVIGNANESE",
+     "ospite": "PALL. LAIPACCO",
+     "gara": 3402
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-165-GIUDICE-061-Omologazione-gare-U15M-N.3.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 25
+  },
+  {
+   "gid": "basket-u17-regionale-ud",
+   "sport": "basket",
+   "girone": "Under 17 Maschile Regionale — girone UD (prima fase)",
+   "auto": "script",
+   "senza_risultato": 3,
+   "dal": "2026-11-20",
+   "partite": [
+    {
+     "data": "2026-11-20",
+     "casa": "P.A.F.",
+     "ospite": "APU NEXT GEN",
+     "gara": 3129
+    },
+    {
+     "data": "2026-11-21",
+     "casa": "OLYMPIA RIVIGNANO",
+     "ospite": "POL. TRICESIMO",
+     "gara": 3128
+    },
+    {
+     "data": "2026-11-21",
+     "casa": "PALL. LAIPACCO",
+     "ospite": "MONTGOMERY HAMBURGER HOUSE",
+     "gara": 3126
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-164-GIUDICE-060-Omologazione-gare-U17M-N.2.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 25
+  },
+  {
+   "gid": "basket-dr1-est",
+   "sport": "basket",
+   "girone": "Divisione Regionale 1 — girone Est",
+   "auto": "script",
+   "senza_risultato": 2,
+   "dal": "2026-11-21",
+   "partite": [
+    {
+     "data": "2026-11-21",
+     "casa": "Servolana",
+     "ospite": "Geatti Idraulica ed Edilizia",
+     "gara": 230
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "Metamorfosi Gradisca",
+     "ospite": "San Vito Trieste",
+     "gara": 237
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/12/CU-204-GIUDICE-092-Omologazione-gare-DR1-N.11.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ]
+  },
+  {
+   "gid": "basket-esordienti-pn-b",
+   "sport": "basket",
+   "girone": "Trofeo Esordienti Under 12 — girone PN B",
+   "auto": "script",
+   "senza_risultato": 3,
+   "dal": "2026-11-21",
+   "partite": [
+    {
+     "data": "2026-11-21",
+     "casa": "A.S.D. SISTEMA BK RP",
+     "ospite": "A.D. BASKET VILLANOVA H.R.V",
+     "gara": 5228
+    },
+    {
+     "data": "2026-11-27",
+     "casa": "A.S.D. 3 S BASKET CORDENONS",
+     "ospite": "A.S.D. SISTEMA BK RP",
+     "gara": 5233
+    },
+    {
+     "data": "2026-12-01",
+     "casa": "A.S.DIL. TORRE BASKET",
+     "ospite": "A.DIL. NUOVO BASKET 2000",
+     "gara": 5232
+    }
+   ],
+   "fonte": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=RFR&comitato_codice=RFR&sesso=M&codice_campionato=ES&codice_fase=2&codice_girone=87020",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ]
+  },
+  {
+   "gid": "basket-serie-c-girone-d",
+   "sport": "basket",
+   "girone": "Serie C maschile — girone D (prima fase)",
+   "auto": "script",
+   "senza_risultato": 3,
+   "dal": "2026-11-21",
+   "partite": [
+    {
+     "data": "2026-11-21",
+     "casa": "CENTRO SEDIA BASKET",
+     "ospite": "HUMUS BASKET",
+     "gara": 57
+    },
+    {
+     "data": "2026-11-21",
+     "casa": "G.S. VALLENONCELLO",
+     "ospite": "INTERMEK CORDENONS",
+     "gara": 60
+    },
+    {
+     "data": "2026-11-21",
+     "casa": "POL. LIBERTAS ACLI",
+     "ospite": "BASKETRIESTE",
+     "gara": 58
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/12/CU-203-GIUDICE-091-Omologazione-gare-CM-N.12.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ]
+  },
+  {
+   "gid": "basket-u14-femminile-b",
+   "sport": "basket",
+   "girone": "Under 14 Femminile — girone B (prima fase)",
+   "auto": "script",
+   "senza_risultato": 2,
+   "dal": "2026-11-21",
+   "partite": [
+    {
+     "data": "2026-11-21",
+     "casa": "A.INT.BALONCESTO ISONTINA",
+     "ospite": "POL. LIBERTAS CUSSIGNACCO",
+     "gara": 1871
+    },
+    {
+     "data": "2026-11-22",
+     "casa": "HUMUS BASKET",
+     "ospite": "AKK BOR BASKET",
+     "gara": 1870
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-172-GIUDICE-067-Omologazione-gare-U14F-N.1.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 25
+  },
+  {
+   "gid": "basket-u14-gold-a",
+   "sport": "basket",
+   "girone": "Under 14 Maschile Gold — girone A (prima fase)",
+   "auto": "script",
+   "senza_risultato": 2,
+   "dal": "2026-11-21",
+   "partite": [
+    {
+     "data": "2026-11-21",
+     "casa": "Pall. Portogruaro",
+     "ospite": "Udine Basket Club",
+     "gara": 1754
+    },
+    {
+     "data": "2026-12-12",
+     "casa": "Vis Spilimbergo",
+     "ospite": "O.F.P. Azzurra R.D.R. Basket Trieste",
+     "gara": 1764
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/12/CU-191-GIUDICE-083-Omologazione-gare-U14GM-N.4.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 11
+  },
+  {
+   "gid": "basket-u17-regionale-pn",
+   "sport": "basket",
+   "girone": "Under 17 Maschile Regionale — girone PN (prima fase)",
+   "auto": "script",
+   "senza_risultato": 2,
+   "dal": "2026-11-21",
+   "partite": [
+    {
+     "data": "2026-11-21",
+     "casa": "NEW BRUGNERA BASKET",
+     "ospite": "BASKET MANIAGO",
+     "gara": 3055
+    },
+    {
+     "data": "2026-11-22",
+     "casa": "NUOVA PALLACANESTRO SANVITESE",
+     "ospite": "TORRE BASKET",
+     "gara": 3056
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-164-GIUDICE-060-Omologazione-gare-U17M-N.2.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 25
+  },
+  {
+   "gid": "basket-u14-femminile-a",
+   "sport": "basket",
+   "girone": "Under 14 Femminile — girone A (prima fase)",
+   "auto": "script",
+   "senza_risultato": 1,
+   "dal": "2026-11-22",
+   "partite": [
+    {
+     "data": "2026-11-22",
+     "casa": "FUTUROSA ROSA",
+     "ospite": "A.P.C. CHIONS",
+     "gara": 5159
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-172-GIUDICE-067-Omologazione-gare-U14F-N.1.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 25
+  },
+  {
+   "gid": "basket-u14-femminile-c",
+   "sport": "basket",
+   "girone": "Under 14 Femminile — girone C (prima fase)",
+   "auto": "script",
+   "senza_risultato": 1,
+   "dal": "2026-11-22",
+   "partite": [
+    {
+     "data": "2026-11-22",
+     "casa": "BASKET FIUME",
+     "ospite": "Farmacia del Sole Udine SBaMM",
+     "gara": 1887
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-172-GIUDICE-067-Omologazione-gare-U14F-N.1.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 25
+  },
+  {
+   "gid": "basket-u15-gold",
+   "sport": "basket",
+   "girone": "Under 15 Maschile Gold — girone unico",
+   "auto": "script",
+   "senza_risultato": 3,
+   "dal": "2026-11-22",
+   "partite": [
+    {
+     "data": "2026-11-22",
+     "casa": "Feletto Basketball Academy",
+     "ospite": "Pol. Libertas Acli",
+     "gara": 1557
+    },
+    {
+     "data": "2026-11-28",
+     "casa": "Basket Gradisca",
+     "ospite": "Longobardi",
+     "gara": 1562
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "Falconstar Basket",
+     "ospite": "ZKB Jadran",
+     "gara": 1564
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/12/CU-190-GIUDICE-082-Omologazione-gare-U15GM-N.3.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 11
+  },
+  {
+   "gid": "basket-u17-gold-ud",
+   "sport": "basket",
+   "girone": "Under 17 Maschile Gold — girone UD (prima fase)",
+   "auto": "script",
+   "senza_risultato": 1,
+   "dal": "2026-11-22",
+   "partite": [
+    {
+     "data": "2026-11-22",
+     "casa": "UDINE BASKET CLUB",
+     "ospite": "MAJANESE",
+     "gara": 1491
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/12/CU-189-GIUDICE-081-Omologazione-gare-U17GM-N.5.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 11
+  },
+  {
+   "gid": "basket-u19-regionale-go-ts-ud",
+   "sport": "basket",
+   "girone": "Under 19 Maschile Regionale — girone GO/TS/UD (prima fase)",
+   "auto": "script",
+   "senza_risultato": 1,
+   "dal": "2026-11-22",
+   "partite": [
+    {
+     "data": "2026-11-22",
+     "casa": "BASKET 4 TRIESTE",
+     "ospite": "SAN VITO TRIESTE",
+     "gara": 2746
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-163-GIUDICE-059-Omologazione-gare-U19M-N.1.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 25
+  },
+  {
+   "gid": "basket-u19-regionale-pn-a",
+   "sport": "basket",
+   "girone": "Under 19 Maschile Regionale — girone PN A (prima fase)",
+   "auto": "script",
+   "senza_risultato": 8,
+   "dal": "2026-11-22",
+   "partite": [
+    {
+     "data": "2026-11-22",
+     "casa": "Pol. Casarsa",
+     "ospite": "Pall. Portogruaro",
+     "gara": 3829
+    },
+    {
+     "data": "2026-11-24",
+     "casa": "Polisportiva Concordia",
+     "ospite": "Libertas Fiume Veneto",
+     "gara": 3830
+    },
+    {
+     "data": "2026-11-24",
+     "casa": "New Brugnera Basket",
+     "ospite": "Balonsesto",
+     "gara": 3828
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "Pol. Casarsa",
+     "ospite": "Polisportiva Concordia",
+     "gara": 3831
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "Libertas Fiume Veneto",
+     "ospite": "Balonsesto",
+     "gara": 3833
+    },
+    {
+     "data": "2026-12-04",
+     "casa": "Libertas Fiume Veneto",
+     "ospite": "New Brugnera Basket",
+     "gara": 3835
+    },
+    {
+     "data": "2026-12-07",
+     "casa": "Balonsesto",
+     "ospite": "Pol. Casarsa",
+     "gara": 3836
+    },
+    {
+     "data": "2026-12-09",
+     "casa": "Polisportiva Concordia",
+     "ospite": "Pall. Portogruaro",
+     "gara": 3834
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-163-GIUDICE-059-Omologazione-gare-U19M-N.1.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 25
+  },
+  {
+   "gid": "basket-esordienti-pn-a",
+   "sport": "basket",
+   "girone": "Trofeo Esordienti Under 12 — girone PN A",
+   "auto": "script",
+   "senza_risultato": 1,
+   "dal": "2026-11-30",
+   "partite": [
+    {
+     "data": "2026-11-30",
+     "casa": "A.S.D. CELLINA BASKET",
+     "ospite": "VIS SPILIMBERGO",
+     "gara": 5212
+    }
+   ],
+   "fonte": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=RFR&comitato_codice=RFR&sesso=M&codice_campionato=ES&codice_fase=2&codice_girone=87019",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ]
+  },
+  {
+   "gid": "basket-esordienti-pn-c",
+   "sport": "basket",
+   "girone": "Trofeo Esordienti Under 12 — girone PN C",
+   "auto": "script",
+   "senza_risultato": 6,
+   "dal": "2026-11-30",
+   "partite": [
+    {
+     "data": "2026-11-30",
+     "casa": "PORTOGRUARO ROSSO",
+     "ospite": "PORTOGRUARO BIANCO",
+     "gara": 5257
+    },
+    {
+     "data": "2026-12-04",
+     "casa": "A. DIL. BASKET CORDOVADO",
+     "ospite": "BVO ANNONE",
+     "gara": 5259
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "A.s.d. POLISPORTIVA CONCORDIA",
+     "ospite": "A. DIL. BASKET CORDOVADO",
+     "gara": 5255
+    },
+    {
+     "data": "2026-12-09",
+     "casa": "FIUME VENETO BLU",
+     "ospite": "PORTOGRUARO ROSSO",
+     "gara": 5260
+    },
+    {
+     "data": "2026-12-14",
+     "casa": "PORTOGRUARO BIANCO",
+     "ospite": "A.s.d. POLISPORTIVA CONCORDIA",
+     "gara": 5258
+    },
+    {
+     "data": "2026-12-14",
+     "casa": "PORTOGRUARO ROSSO",
+     "ospite": "BVO ANNONE",
+     "gara": 5262
+    }
+   ],
+   "fonte": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=RFR&comitato_codice=RFR&sesso=M&codice_campionato=ES&codice_fase=2&codice_girone=87021",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ]
+  },
+  {
+   "gid": "basket-esordienti-f-ts",
+   "sport": "basket",
+   "girone": "Esordienti femminile Under 12 — girone TS",
+   "auto": "script",
+   "senza_risultato": 4,
+   "dal": "2026-12-03",
+   "partite": [
+    {
+     "data": "2026-12-03",
+     "casa": "A.S.Dil. ORA Basket",
+     "ospite": "TIGROTTE",
+     "gara": 5187
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "A.S.D. PALL. INTERCLUB MUGGIA",
+     "ospite": "S.S.D. FUTUROSA FORNA BASKET T",
+     "gara": 5188
+    },
+    {
+     "data": "2026-12-11",
+     "casa": "TIGROTTE",
+     "ospite": "ASD - AKK BOR BASKET",
+     "gara": 5189
+    },
+    {
+     "data": "2026-12-12",
+     "casa": "A.S.Dil. ORA Basket",
+     "ospite": "A.S.D. PALL. INTERCLUB MUGGIA",
+     "gara": 5190
+    }
+   ],
+   "fonte": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=RFR&comitato_codice=RFR&sesso=F&codice_campionato=TFE&codice_fase=1&codice_girone=87015",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ]
+  },
+  {
+   "gid": "basket-dr3-pn",
+   "sport": "basket",
+   "girone": "Divisione Regionale 3 — girone PN",
+   "auto": "script",
+   "senza_risultato": 1,
+   "dal": "2026-12-11",
+   "partite": [
+    {
+     "data": "2026-12-11",
+     "casa": "TORRE BASKET 'B'",
+     "ospite": "LIBERTAS FIUME VENETO 'B'",
+     "gara": 3592
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/12/CU-198-GIUDICE-088-Omologazione-gare-DR3-N.5.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ]
+  },
+  {
+   "gid": "basket-dr1-ovest",
+   "sport": "basket",
+   "girone": "Divisione Regionale 1 — girone Ovest",
+   "auto": "script",
+   "senza_risultato": 1,
+   "dal": "2026-12-12",
+   "partite": [
+    {
+     "data": "2026-12-12",
+     "casa": "Pol. Polisigma",
+     "ospite": "BCC Pordenonese e Monsile",
+     "gara": 380
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/12/CU-204-GIUDICE-092-Omologazione-gare-DR1-N.11.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ]
+  },
+  {
+   "gid": "basket-esordienti-f-ud",
+   "sport": "basket",
+   "girone": "Esordienti femminile Under 12 — girone UD",
+   "auto": "script",
+   "senza_risultato": 1,
+   "dal": "2026-12-13",
+   "partite": [
+    {
+     "data": "2026-12-13",
+     "casa": "ASD POL. LIBERTAS CUSSIGNACCO",
+     "ospite": "POL. LIBERTAS ASD ACLI",
+     "gara": 5490
+    }
+   ],
+   "fonte": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=RFR&comitato_codice=RFR&sesso=F&codice_campionato=TFE&codice_fase=1&codice_girone=87027",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 19
+  },
+  {
+   "gid": "bocce-volo-serie-b-girone-5-est",
+   "sport": "bocce",
+   "girone": "Volo — Serie B, girone 5 Est",
+   "auto": "agente",
+   "senza_risultato": 8,
+   "dal": "2026-11-28",
+   "partite": [
+    {
+     "data": "2026-11-28",
+     "casa": "ASD TAGLIAMENTO (UD)",
+     "ospite": "CHIESANUOVA (VE)"
+    },
+    {
+     "data": "2026-11-28",
+     "casa": "BIRRERIA PEDAVENA (BL)",
+     "ospite": "ASD LE VALLI (VE)"
+    },
+    {
+     "data": "2026-11-28",
+     "casa": "BOCCE CLUB BELLUNO SEDICO (BL)",
+     "ospite": "BOCCIOFILA GRANATA PORTOGRUARO (VE)"
+    },
+    {
+     "data": "2026-11-28",
+     "casa": "CAVALLINO TREPORTI (VE)",
+     "ospite": "Bocciofila Spilimberghese (PN)"
+    },
+    {
+     "data": "2026-11-28",
+     "casa": "CORNUDESE MONTEROCCA (TV)",
+     "ospite": "ASD TRE STELLE RONCHI DEI LEGIONARI (GO)"
+    },
+    {
+     "data": "2026-11-28",
+     "casa": "SPRESIANESE (TV)",
+     "ospite": "ASD BOCCIOFILA TRIESTINA (TS)"
+    },
+    {
+     "data": "2026-11-28",
+     "casa": "UB RIVA (TN)",
+     "ospite": "TREVIGIANA METALLI FLORIDA (TV)"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "ASD BOCCE SPORT CAVARZANO (BL)",
+     "ospite": "NUOVA DEL CORNO (UD)"
+    }
+   ],
+   "fonte": "https://www.federbocce.it/attivit%C3%A0-sportiva/classifiche/fibcampionato/2027%7C322534%7CVolo%7C1.html ; giornata 2: https://www.federbocce.it/attivit%C3%A0-sportiva/classifiche/fibcampionato/2027%7C322534%7CVolo%7C2.html ; calendario: https://www.federbocce.it/attivit%C3%A0-sportiva/classifiche/fibcalendario.html?id_comp=322534&g=1",
+   "alternative": [],
+   "fermo_da_giorni": 23
+  },
+  {
+   "gid": "calcio-eccellenza-a",
+   "sport": "calcio",
+   "girone": "Eccellenza — girone A",
+   "auto": "lnd",
+   "senza_risultato": 36,
+   "dal": "2026-11-28",
+   "partite": [
+    {
+     "data": "2026-11-28",
+     "casa": "JUVENTINA S.ANDREA",
+     "ospite": "PRO GORIZIA"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "CALCIO TEOR",
+     "ospite": "PRO FAGAGNA"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "CASARSA",
+     "ospite": "CHIONS"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "COMUNALE FONTANAFREDDA",
+     "ospite": "POLISPORTIVA TAMAI ASD"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "FORUM JULII CALCIO",
+     "ospite": "AZZURRA PREMARIACCO"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "N.K. KRAS REPEN",
+     "ospite": "SANVITESE"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "POLISPORTIVA CODROIPO",
+     "ospite": "TOLMEZZO CARNIA"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "U.FINCANTIERI MONFALCONE",
+     "ospite": "SAN LUIGI CALCIO"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "NUOVO PORDENONE 2024 FC",
+     "ospite": "MUGGIA 1967"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "CASARSA",
+     "ospite": "CALCIO TEOR"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "CHIONS",
+     "ospite": "JUVENTINA S.ANDREA"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "POLISPORTIVA TAMAI ASD",
+     "ospite": "NUOVO PORDENONE 2024 FC"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "PRO FAGAGNA",
+     "ospite": "COMUNALE FONTANAFREDDA"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "PRO GORIZIA",
+     "ospite": "POLISPORTIVA CODROIPO"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "SAN LUIGI CALCIO",
+     "ospite": "FORUM JULII CALCIO"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "SANVITESE",
+     "ospite": "MUGGIA 1967"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "TOLMEZZO CARNIA",
+     "ospite": "U.FINCANTIERI MONFALCONE"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "AZZURRA PREMARIACCO",
+     "ospite": "N.K. KRAS REPEN"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "CALCIO TEOR",
+     "ospite": "SAN LUIGI CALCIO"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "COMUNALE FONTANAFREDDA",
+     "ospite": "AZZURRA PREMARIACCO"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "FORUM JULII CALCIO",
+     "ospite": "CHIONS"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "JUVENTINA S.ANDREA",
+     "ospite": "PRO FAGAGNA"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "MUGGIA 1967",
+     "ospite": "TOLMEZZO CARNIA"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "N.K. KRAS REPEN",
+     "ospite": "PRO GORIZIA"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "NUOVO PORDENONE 2024 FC",
+     "ospite": "SANVITESE"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "POLISPORTIVA CODROIPO",
+     "ospite": "POLISPORTIVA TAMAI ASD"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "U.FINCANTIERI MONFALCONE",
+     "ospite": "CASARSA"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "AZZURRA PREMARIACCO",
+     "ospite": "NUOVO PORDENONE 2024 FC"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "CALCIO TEOR",
+     "ospite": "FORUM JULII CALCIO"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "CASARSA",
+     "ospite": "JUVENTINA S.ANDREA"
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.lnd.it/wp-content/uploads/2026/11/CU-54-2.pdf",
+   "alternative": [
+    "Wikipedia in italiano (API MediaWiki)"
+   ],
+   "fermo_da_giorni": 20,
+   "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
+  },
+  {
+   "gid": "calcio-gor-under-14-provinciali-e",
+   "sport": "calcio",
+   "girone": "Under 14 provinciali — girone E",
+   "auto": "lnd",
+   "senza_risultato": 1,
+   "dal": "2026-11-28",
+   "partite": [
+    {
+     "data": "2026-11-28",
+     "casa": "PRO CERVIGNANO RUDA",
+     "ospite": "TRIESTE VICTORY ACADESQ.B"
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.lnd.it/wp-content/uploads/2026/11/go_cu_25_2026_-_2027.pdf",
+   "alternative": [
+    "Wikipedia in italiano (API MediaWiki)"
+   ],
+   "fermo_da_giorni": 19,
+   "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
+  },
+  {
+   "gid": "calcio-gor-under-19-provinciali-a",
+   "sport": "calcio",
+   "girone": "Under 19 provinciali — girone A",
+   "auto": "lnd",
+   "senza_risultato": 3,
+   "dal": "2026-11-28",
+   "partite": [
+    {
+     "data": "2026-11-28",
+     "casa": "AZZURRA PREMARIACCO",
+     "ospite": "TORVISCOSA"
+    },
+    {
+     "data": "2026-11-28",
+     "casa": "FIUMICELLO 2004",
+     "ospite": "ISONZO"
+    },
+    {
+     "data": "2026-12-02",
+     "casa": "TORVISCOSA",
+     "ospite": "FIUMICELLO 2004"
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.lnd.it/wp-content/uploads/2026/11/go_cu_25_2026_-_2027.pdf",
+   "alternative": [
+    "Wikipedia in italiano (API MediaWiki)"
+   ],
+   "fermo_da_giorni": 19,
+   "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
+  },
+  {
+   "gid": "calcio-prima-categoria-b",
+   "sport": "calcio",
+   "girone": "Prima Categoria — girone B",
+   "auto": "lnd",
+   "senza_risultato": 36,
+   "dal": "2026-11-28",
+   "partite": [
+    {
+     "data": "2026-11-28",
+     "casa": "LA FORTEZZA GRADISCA",
+     "ospite": "AZZURRA"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "GEMONESE",
+     "ospite": "OPICINA"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "ISONZO",
+     "ospite": "UNION 91"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "RISANESE",
+     "ospite": "POGGIO"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "ROIANESE",
+     "ospite": "UNIONE FRIULI ISONTINA"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "RONCHI CALCIO",
+     "ospite": "DOMIO"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "SAN GIOVANNI A.S.D.",
+     "ospite": "BISIACA ROMANA"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "SANGIORGINA",
+     "ospite": "TARCENTINA"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "SAVORGNANESE - FAEDIS",
+     "ospite": "TORREANESE"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "AZZURRA",
+     "ospite": "ROIANESE"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "BISIACA ROMANA",
+     "ospite": "ISONZO"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "DOMIO",
+     "ospite": "SAN GIOVANNI A.S.D."
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "OPICINA",
+     "ospite": "LA FORTEZZA GRADISCA"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "POGGIO",
+     "ospite": "GEMONESE"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "RISANESE",
+     "ospite": "RONCHI CALCIO"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "TARCENTINA",
+     "ospite": "UNION 91"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "TORREANESE",
+     "ospite": "SANGIORGINA"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "UNIONE FRIULI ISONTINA",
+     "ospite": "SAVORGNANESE - FAEDIS"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "GEMONESE",
+     "ospite": "DOMIO"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "ISONZO",
+     "ospite": "TARCENTINA"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "LA FORTEZZA GRADISCA",
+     "ospite": "BISIACA ROMANA"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "ROIANESE",
+     "ospite": "RISANESE"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "RONCHI CALCIO",
+     "ospite": "UNIONE FRIULI ISONTINA"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "SAN GIOVANNI A.S.D.",
+     "ospite": "TORREANESE"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "SANGIORGINA",
+     "ospite": "OPICINA"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "SAVORGNANESE - FAEDIS",
+     "ospite": "POGGIO"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "UNION 91",
+     "ospite": "AZZURRA"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "BISIACA ROMANA",
+     "ospite": "AZZURRA"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "DOMIO",
+     "ospite": "LA FORTEZZA GRADISCA"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "OPICINA",
+     "ospite": "UNION 91"
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.lnd.it/wp-content/uploads/2026/11/CU-54-2.pdf",
+   "alternative": [
+    "Wikipedia in italiano (API MediaWiki)"
+   ],
+   "fermo_da_giorni": 20,
+   "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
+  },
+  {
+   "gid": "calcio-promozione-a",
+   "sport": "calcio",
+   "girone": "Promozione — girone A",
+   "auto": "lnd",
+   "senza_risultato": 36,
+   "dal": "2026-11-28",
+   "partite": [
+    {
+     "data": "2026-11-28",
+     "casa": "ANCONA LUMIGNACCO",
+     "ospite": "MARANESE"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "BUJESE CALCIO",
+     "ospite": "SISTIANA SESLJAN"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "CORNO CALCIO 1929",
+     "ospite": "TRIESTE VICTORY ACADEMY"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "DEPORTIVO JUNIOR",
+     "ospite": "FIUME VENETO -BANNIA"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "PRO CERVIGNANO RUDA",
+     "ospite": "CORVA"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "RIVE D ARCANO FLAIBANO",
+     "ospite": "TRICESIMO CALCIO"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "UNION MARTIGNACCO",
+     "ospite": "FIUMICELLO 2004"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "UNION PASIANO",
+     "ospite": "CUSSIGNACCO CALCIO"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "SANT ANDREA SAN VITO",
+     "ospite": "CENTRO SEDIA CALCIO NAT"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "CENTRO SEDIA CALCIO NAT",
+     "ospite": "DEPORTIVO JUNIOR"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "CORVA",
+     "ospite": "SANT ANDREA SAN VITO"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "FIUME VENETO -BANNIA",
+     "ospite": "CUSSIGNACCO CALCIO"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "FIUMICELLO 2004",
+     "ospite": "RIVE D ARCANO FLAIBANO"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "MARANESE",
+     "ospite": "UNION MARTIGNACCO"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "SISTIANA SESLJAN",
+     "ospite": "CORNO CALCIO 1929"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "TRIESTE VICTORY ACADEMY",
+     "ospite": "UNION PASIANO"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "ANCONA LUMIGNACCO",
+     "ospite": "BUJESE CALCIO"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "TRICESIMO CALCIO",
+     "ospite": "PRO CERVIGNANO RUDA"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "BUJESE CALCIO",
+     "ospite": "CORVA"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "CORNO CALCIO 1929",
+     "ospite": "CENTRO SEDIA CALCIO NAT"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "CUSSIGNACCO CALCIO",
+     "ospite": "TRICESIMO CALCIO"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "DEPORTIVO JUNIOR",
+     "ospite": "FIUMICELLO 2004"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "PRO CERVIGNANO RUDA",
+     "ospite": "ANCONA LUMIGNACCO"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "RIVE D ARCANO FLAIBANO",
+     "ospite": "TRIESTE VICTORY ACADEMY"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "SANT ANDREA SAN VITO",
+     "ospite": "MARANESE"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "UNION MARTIGNACCO",
+     "ospite": "SISTIANA SESLJAN"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "UNION PASIANO",
+     "ospite": "FIUME VENETO -BANNIA"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "ANCONA LUMIGNACCO",
+     "ospite": "UNION MARTIGNACCO"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "BUJESE CALCIO",
+     "ospite": "SANT ANDREA SAN VITO"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "CENTRO SEDIA CALCIO NAT",
+     "ospite": "UNION PASIANO"
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.lnd.it/wp-content/uploads/2026/11/CU-55.pdf",
+   "alternative": [
+    "Wikipedia in italiano (API MediaWiki)"
+   ],
+   "fermo_da_giorni": 18,
+   "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
+  },
+  {
+   "gid": "calcio-udi-seconda-categoria-b",
+   "sport": "calcio",
+   "girone": "Seconda Categoria — girone B",
+   "auto": "lnd",
+   "senza_risultato": 2,
+   "dal": "2026-11-28",
+   "partite": [
+    {
+     "data": "2026-11-28",
+     "casa": "COSEANO",
+     "ospite": "SEDEGLIANO"
+    },
+    {
+     "data": "2026-11-28",
+     "casa": "MAGNANO IN RIVIERA",
+     "ospite": "ARTENIESE"
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.lnd.it/wp-content/uploads/2026/11/CU-28.pdf",
+   "alternative": [
+    "Wikipedia in italiano (API MediaWiki)"
+   ],
+   "fermo_da_giorni": 19,
+   "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
+  },
+  {
+   "gid": "calcio-udi-seconda-categoria-c",
+   "sport": "calcio",
+   "girone": "Seconda Categoria — girone C",
+   "auto": "lnd",
+   "senza_risultato": 3,
+   "dal": "2026-11-28",
+   "partite": [
+    {
+     "data": "2026-11-28",
+     "casa": "SANTAMARIA",
+     "ospite": "TERZO"
+    },
+    {
+     "data": "2026-11-28",
+     "casa": "POLISPORTIVA FLAMBRO",
+     "ospite": "ZOMPICCHIA"
+    },
+    {
+     "data": "2026-12-09",
+     "casa": "RIVIGNANO",
+     "ospite": "POLISPORTIVA FLAMBRO"
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.lnd.it/wp-content/uploads/2026/11/CU-28.pdf",
+   "alternative": [
+    "Wikipedia in italiano (API MediaWiki)"
+   ],
+   "fermo_da_giorni": 19,
+   "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
+  },
+  {
+   "gid": "calcio-udi-under-14-provinciali-c",
+   "sport": "calcio",
+   "girone": "Under 14 provinciali — girone C",
+   "auto": "lnd",
+   "senza_risultato": 1,
+   "dal": "2026-11-28",
+   "partite": [
+    {
+     "data": "2026-11-28",
+     "casa": "DONATELLO CALCIO A.S.D.",
+     "ospite": "DE AGOSTINI ACADEMY"
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.lnd.it/wp-content/uploads/2026/11/CU-28.pdf",
+   "alternative": [
+    "Wikipedia in italiano (API MediaWiki)"
+   ],
+   "fermo_da_giorni": 19,
+   "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
+  },
+  {
+   "gid": "calcio-udi-under-19-provinciali-a",
+   "sport": "calcio",
+   "girone": "Under 19 provinciali — girone A",
+   "auto": "lnd",
+   "senza_risultato": 2,
+   "dal": "2026-11-28",
+   "partite": [
+    {
+     "data": "2026-11-28",
+     "casa": "DEPORTIVO JUNIOR",
+     "ospite": "CAVAZZO"
+    },
+    {
+     "data": "2026-12-09",
+     "casa": "FORUM JULII CALCIO",
+     "ospite": "SERENISSIMA PRADAMANO"
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.lnd.it/wp-content/uploads/2026/11/CU-28.pdf",
+   "alternative": [
+    "Wikipedia in italiano (API MediaWiki)"
+   ],
+   "fermo_da_giorni": 19,
+   "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
+  },
+  {
+   "gid": "calcio-under-18-regionali-a",
+   "sport": "calcio",
+   "girone": "Under 18 regionali — girone A",
+   "auto": "lnd",
+   "senza_risultato": 33,
+   "dal": "2026-11-28",
+   "partite": [
+    {
+     "data": "2026-11-28",
+     "casa": "FIUME VENETO -BANNIA",
+     "ospite": "TORRE"
+    },
+    {
+     "data": "2026-11-28",
+     "casa": "MUGGIA 1967",
+     "ospite": "SANGIORGINA"
+    },
+    {
+     "data": "2026-11-28",
+     "casa": "NUOVO PORDENONE 2024 FC",
+     "ospite": "CHIONS"
+    },
+    {
+     "data": "2026-11-28",
+     "casa": "PALMARKET PAGNACCO",
+     "ospite": "BRIAN LIGNANO CALCIO"
+    },
+    {
+     "data": "2026-11-28",
+     "casa": "RIVE D ARCANO FLAIBANO",
+     "ospite": "CHIAVRIS"
+    },
+    {
+     "data": "2026-11-28",
+     "casa": "U.FINCANTIERI MONFALCONE",
+     "ospite": "POLISPORTIVA TAMAI ASD"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "BRIAN LIGNANO CALCIO",
+     "ospite": "S.GOTTARDO"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "BUJESE CALCIO",
+     "ospite": "SANT ANDREA SAN VITO"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "CHIAVRIS",
+     "ospite": "UNION MARTIGNACCO"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "CHIONS",
+     "ospite": "FIUME VENETO -BANNIA"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "COMUNALE FONTANAFREDDA",
+     "ospite": "PALMARKET PAGNACCO"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "CUSSIGNACCO CALCIO",
+     "ospite": "MUGGIA 1967"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "POLISPORTIVA TAMAI ASD",
+     "ospite": "NUOVO PORDENONE 2024 FC"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "SANGIORGINA",
+     "ospite": "RIVE D ARCANO FLAIBANO"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "TORRE",
+     "ospite": "SANTAMARIA"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "FIUME VENETO -BANNIA",
+     "ospite": "POLISPORTIVA TAMAI ASD"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "MUGGIA 1967",
+     "ospite": "BRIAN LIGNANO CALCIO"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "NUOVO PORDENONE 2024 FC",
+     "ospite": "U.FINCANTIERI MONFALCONE"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "PALMARKET PAGNACCO",
+     "ospite": "TORRE"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "RIVE D ARCANO FLAIBANO",
+     "ospite": "CUSSIGNACCO CALCIO"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "S.GOTTARDO",
+     "ospite": "COMUNALE FONTANAFREDDA"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "SANTAMARIA",
+     "ospite": "CHIONS"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "UNION MARTIGNACCO",
+     "ospite": "SANGIORGINA"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "SANT ANDREA SAN VITO",
+     "ospite": "CHIAVRIS"
+    },
+    {
+     "data": "2026-12-12",
+     "casa": "BRIAN LIGNANO CALCIO",
+     "ospite": "RIVE D ARCANO FLAIBANO"
+    },
+    {
+     "data": "2026-12-12",
+     "casa": "CHIAVRIS",
+     "ospite": "BUJESE CALCIO"
+    },
+    {
+     "data": "2026-12-12",
+     "casa": "CHIONS",
+     "ospite": "PALMARKET PAGNACCO"
+    },
+    {
+     "data": "2026-12-12",
+     "casa": "COMUNALE FONTANAFREDDA",
+     "ospite": "MUGGIA 1967"
+    },
+    {
+     "data": "2026-12-12",
+     "casa": "CUSSIGNACCO CALCIO",
+     "ospite": "UNION MARTIGNACCO"
+    },
+    {
+     "data": "2026-12-12",
+     "casa": "POLISPORTIVA TAMAI ASD",
+     "ospite": "SANTAMARIA"
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.lnd.it/wp-content/uploads/2026/11/CU-55.pdf",
+   "alternative": [
+    "Wikipedia in italiano (API MediaWiki)"
+   ],
+   "fermo_da_giorni": 18,
+   "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
+  },
+  {
+   "gid": "calcio-under-19-regionali-a",
+   "sport": "calcio",
+   "girone": "Under 19 regionali — girone A",
+   "auto": "lnd",
+   "senza_risultato": 37,
+   "dal": "2026-11-28",
+   "partite": [
+    {
+     "data": "2026-11-28",
+     "casa": "CHIONS",
+     "ospite": "FIUME VENETO -BANNIA"
+    },
+    {
+     "data": "2026-11-28",
+     "casa": "POLISPORTIVA TAMAI ASD",
+     "ospite": "NUOVO PORDENONE 2024 FC"
+    },
+    {
+     "data": "2026-11-28",
+     "casa": "S.P.A.L.CORDOVADO",
+     "ospite": "PRO FAGAGNA"
+    },
+    {
+     "data": "2026-11-28",
+     "casa": "SANGIORGINA",
+     "ospite": "REANESE"
+    },
+    {
+     "data": "2026-11-28",
+     "casa": "SANVITESE",
+     "ospite": "SAN LUIGI CALCIO"
+    },
+    {
+     "data": "2026-11-28",
+     "casa": "A.C. CORDENONESE 3S ASD",
+     "ospite": "RIVE D ARCANO FLAIBANO"
+    },
+    {
+     "data": "2026-11-28",
+     "casa": "COMUNALE FONTANAFREDDA",
+     "ospite": "OPICINA"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "FIUME VENETO -BANNIA",
+     "ospite": "POLISPORTIVA TAMAI ASD"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "MUGGIA 1967",
+     "ospite": "SANVITESE"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "NUOVO PORDENONE 2024 FC",
+     "ospite": "U.FINCANTIERI MONFALCONE"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "OPICINA",
+     "ospite": "SANGIORGINA"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "PRO FAGAGNA",
+     "ospite": "COMUNALE FONTANAFREDDA"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "PRO GORIZIA",
+     "ospite": "TOLMEZZO CARNIA"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "REANESE",
+     "ospite": "CHIONS"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "RIVE D ARCANO FLAIBANO",
+     "ospite": "CORVA"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "SAN LUIGI CALCIO",
+     "ospite": "S.P.A.L.CORDOVADO"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "TRIESTE VICTORY ACADEMY",
+     "ospite": "A.C. CORDENONESE 3S ASD"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "CHIONS",
+     "ospite": "OPICINA"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "POLISPORTIVA TAMAI ASD",
+     "ospite": "REANESE"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "A.C. CORDENONESE 3S ASD",
+     "ospite": "PRO GORIZIA"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "CORVA",
+     "ospite": "TRIESTE VICTORY ACADEMY"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "S.P.A.L.CORDOVADO",
+     "ospite": "MUGGIA 1967"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "SANGIORGINA",
+     "ospite": "PRO FAGAGNA"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "SANVITESE",
+     "ospite": "RIVE D ARCANO FLAIBANO"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "TOLMEZZO CARNIA",
+     "ospite": "NUOVO PORDENONE 2024 FC"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "U.FINCANTIERI MONFALCONE",
+     "ospite": "FIUME VENETO -BANNIA"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "COMUNALE FONTANAFREDDA",
+     "ospite": "SAN LUIGI CALCIO"
+    },
+    {
+     "data": "2026-12-12",
+     "casa": "A.C. CORDENONESE 3S ASD",
+     "ospite": "TOLMEZZO CARNIA"
+    },
+    {
+     "data": "2026-12-12",
+     "casa": "FIUME VENETO -BANNIA",
+     "ospite": "NUOVO PORDENONE 2024 FC"
+    },
+    {
+     "data": "2026-12-12",
+     "casa": "MUGGIA 1967",
+     "ospite": "COMUNALE FONTANAFREDDA"
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.lnd.it/wp-content/uploads/2026/11/CU-54-2.pdf",
+   "alternative": [
+    "Wikipedia in italiano (API MediaWiki)"
+   ],
+   "fermo_da_giorni": 20,
+   "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
+  },
+  {
+   "gid": "calcio-gor-under-15-provinciali-a",
+   "sport": "calcio",
+   "girone": "Under 15 provinciali — girone A",
+   "auto": "lnd",
+   "senza_risultato": 1,
+   "dal": "2026-11-29",
+   "partite": [
+    {
+     "data": "2026-11-29",
+     "casa": "UNIONE BASSO FRIULI",
+     "ospite": "SANGIORGINA"
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.lnd.it/wp-content/uploads/2026/11/go_cu_25_2026_-_2027.pdf",
+   "alternative": [
+    "Wikipedia in italiano (API MediaWiki)"
+   ],
+   "fermo_da_giorni": 19,
+   "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
+  },
+  {
+   "gid": "calcio-gor-under-16-provinciali-a",
+   "sport": "calcio",
+   "girone": "Under 16 provinciali — girone A",
+   "auto": "lnd",
+   "senza_risultato": 3,
+   "dal": "2026-11-29",
+   "partite": [
+    {
+     "data": "2026-11-29",
+     "casa": "TORVISCOSA",
+     "ospite": "CHIARBOLA PONZIANA CALCIO"
+    },
+    {
+     "data": "2026-12-02",
+     "casa": "SANGIORGINA",
+     "ospite": "BISIACA ROMANA"
+    },
+    {
+     "data": "2026-12-09",
+     "casa": "TORRE",
+     "ospite": "CHIARBOLA PONZIANA CALCIO"
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.lnd.it/wp-content/uploads/2026/11/go_cu_25_2026_-_2027.pdf",
+   "alternative": [
+    "Wikipedia in italiano (API MediaWiki)"
+   ],
+   "fermo_da_giorni": 19,
+   "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
+  },
+  {
+   "gid": "calcio-prima-categoria-a",
+   "sport": "calcio",
+   "girone": "Prima Categoria — girone A",
+   "auto": "lnd",
+   "senza_risultato": 36,
+   "dal": "2026-11-29",
+   "partite": [
+    {
+     "data": "2026-11-29",
+     "casa": "AZZANESE 1921",
+     "ospite": "CALCIO COMUNALE BASILIANO"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "BERTIOLO",
+     "ospite": "SAN DANIELE CALCIO"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "CALCIO MANIAGO VAJONT",
+     "ospite": "VIGONOVO"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "MANZANESE CALCIO",
+     "ospite": "UNIONE S.M.T. CALCIO"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "S.P.A.L.CORDOVADO",
+     "ospite": "A.C. CORDENONESE 3S ASD"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "SPILIMBERGO",
+     "ospite": "TORRE"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "TAGLIAMENTO",
+     "ospite": "RIVOLTO"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "VALLENONCELLO",
+     "ospite": "CALCIO AVIANO"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "VIRTUS ROVEREDO",
+     "ospite": "RORAI PORCIA"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "A.C. CORDENONESE 3S ASD",
+     "ospite": "MANZANESE CALCIO"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "CALCIO AVIANO",
+     "ospite": "VIRTUS ROVEREDO"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "CALCIO COMUNALE BASILIANO",
+     "ospite": "SPILIMBERGO"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "RIVOLTO",
+     "ospite": "CALCIO MANIAGO VAJONT"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "RORAI PORCIA",
+     "ospite": "SAN DANIELE CALCIO"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "TAGLIAMENTO",
+     "ospite": "S.P.A.L.CORDOVADO"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "TORRE",
+     "ospite": "VALLENONCELLO"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "UNIONE S.M.T. CALCIO",
+     "ospite": "BERTIOLO"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "VIGONOVO",
+     "ospite": "AZZANESE 1921"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "AZZANESE 1921",
+     "ospite": "UNIONE S.M.T. CALCIO"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "BERTIOLO",
+     "ospite": "RORAI PORCIA"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "CALCIO MANIAGO VAJONT",
+     "ospite": "A.C. CORDENONESE 3S ASD"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "MANZANESE CALCIO",
+     "ospite": "CALCIO AVIANO"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "S.P.A.L.CORDOVADO",
+     "ospite": "TORRE"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "SAN DANIELE CALCIO",
+     "ospite": "CALCIO COMUNALE BASILIANO"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "SPILIMBERGO",
+     "ospite": "TAGLIAMENTO"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "VALLENONCELLO",
+     "ospite": "RIVOLTO"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "VIRTUS ROVEREDO",
+     "ospite": "VIGONOVO"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "A.C. CORDENONESE 3S ASD",
+     "ospite": "AZZANESE 1921"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "CALCIO AVIANO",
+     "ospite": "BERTIOLO"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "RIVOLTO",
+     "ospite": "VIRTUS ROVEREDO"
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.lnd.it/wp-content/uploads/2026/11/CU-54-2.pdf",
+   "alternative": [
+    "Wikipedia in italiano (API MediaWiki)"
+   ],
+   "fermo_da_giorni": 20,
+   "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
+  },
+  {
+   "gid": "calcio-tri-seconda-categoria-d",
+   "sport": "calcio",
+   "girone": "Seconda Categoria — girone D",
+   "auto": "lnd",
+   "senza_risultato": 21,
+   "dal": "2026-11-29",
+   "partite": [
+    {
+     "data": "2026-11-29",
+     "casa": "CORMONESE",
+     "ospite": "SOVODNJE"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "I.S.M. GRADISCA",
+     "ospite": "COSTALUNGA"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "MOSSA",
+     "ospite": "CAMPANELLE"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "STUDENTI",
+     "ospite": "TORRE"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "TRIVIGNANO",
+     "ospite": "VESNA"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "TURRIACO 1922",
+     "ospite": "PRO-SECCO PRIMORJE"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "ZARJA A.S.D.",
+     "ospite": "PRO ROMANS 1921"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "COSTALUNGA",
+     "ospite": "TURRIACO 1922"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "PRO ROMANS 1921",
+     "ospite": "CORMONESE"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "PRO-SECCO PRIMORJE",
+     "ospite": "STUDENTI"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "SOVODNJE",
+     "ospite": "I.S.M. GRADISCA"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "TORRE",
+     "ospite": "CAMPANELLE"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "TRIVIGNANO",
+     "ospite": "MOSSA"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "VESNA",
+     "ospite": "ZARJA A.S.D."
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "CAMPANELLE",
+     "ospite": "PRO-SECCO PRIMORJE"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "CORMONESE",
+     "ospite": "VESNA"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "I.S.M. GRADISCA",
+     "ospite": "PRO ROMANS 1921"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "STUDENTI",
+     "ospite": "COSTALUNGA"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "TORRE",
+     "ospite": "MOSSA"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "TURRIACO 1922",
+     "ospite": "SOVODNJE"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "ZARJA A.S.D.",
+     "ospite": "TRIVIGNANO"
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.lnd.it/wp-content/uploads/2026/11/ts_cu_42_2026-2027.pdf",
+   "alternative": [
+    "Wikipedia in italiano (API MediaWiki)"
+   ],
+   "fermo_da_giorni": 19,
+   "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
+  },
+  {
+   "gid": "calcio-tri-under-14-provinciali-a",
+   "sport": "calcio",
+   "girone": "Under 14 provinciali — girone A",
+   "auto": "lnd",
+   "senza_risultato": 15,
+   "dal": "2026-11-29",
+   "partite": [
+    {
+     "data": "2026-11-29",
+     "casa": "SANT ANDREA SAN VITO",
+     "ospite": "MUGGIA 1967"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "OPICINA",
+     "ospite": "U.FINCANTIERI MONFALCONE"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "SAN LUIGI CALCIO",
+     "ospite": "TRIESTE VICTORY ACADEMY"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "CAMPANELLE",
+     "ospite": "ZARJA A.S.D."
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "ISONTINO CALCIO",
+     "ospite": "SAN GIOVANNI A.S.D."
+    },
+    {
+     "data": "2026-12-04",
+     "casa": "OPICINA",
+     "ospite": "CAMPANELLE"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "SANT ANDREA SAN VITO",
+     "ospite": "TRIESTE VICTORY ACADEMY"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "U.FINCANTIERI MONFALCONE",
+     "ospite": "SAN GIOVANNI A.S.D."
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "SAN LUIGI CALCIO",
+     "ospite": "ZARJA A.S.D."
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "ISONTINO CALCIO",
+     "ospite": "MUGGIA 1967"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "SAN GIOVANNI A.S.D.",
+     "ospite": "OPICINA"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "TRIESTE VICTORY ACADEMY",
+     "ospite": "ISONTINO CALCIO"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "CAMPANELLE",
+     "ospite": "SAN LUIGI CALCIO"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "ZARJA A.S.D.",
+     "ospite": "SANT ANDREA SAN VITO"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "MUGGIA 1967",
+     "ospite": "U.FINCANTIERI MONFALCONE"
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.lnd.it/wp-content/uploads/2026/11/ts_cu_42_2026-2027.pdf",
+   "alternative": [
+    "Wikipedia in italiano (API MediaWiki)"
+   ],
+   "fermo_da_giorni": 19,
+   "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
+  },
+  {
+   "gid": "calcio-tri-under-15-provinciali-a",
+   "sport": "calcio",
+   "girone": "Under 15 provinciali — girone A",
+   "auto": "lnd",
+   "senza_risultato": 22,
+   "dal": "2026-11-29",
+   "partite": [
+    {
+     "data": "2026-11-29",
+     "casa": "FIUMICELLO 2004",
+     "ospite": "CAMPANELLE"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "ISONTINO CALCIO",
+     "ospite": "MUGGIA 1967"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "ZARJA A.S.D.",
+     "ospite": "AZZURRA"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "SAN GIOVANNI A.S.D.",
+     "ospite": "DOMIO"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "STUDENTI",
+     "ospite": "FANI OLIMPIA"
+    },
+    {
+     "data": "2026-12-01",
+     "casa": "AZZURRA",
+     "ospite": "ISONTINO CALCIO"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "CAMPANELLE",
+     "ospite": "U.FINCANTIERI MONFALCONE"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "CHIARBOLA PONZIANA CALCIO",
+     "ospite": "STUDENTI"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "JUVENTINA S.ANDREA",
+     "ospite": "I.S.M. GRADISCA"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "AZZURRA",
+     "ospite": "S.GIUSTO FOOTBALL ACADEMY"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "DOMIO",
+     "ospite": "ISONTINO CALCIO"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "FANI OLIMPIA",
+     "ospite": "FIUMICELLO 2004"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "MUGGIA 1967",
+     "ospite": "ZARJA A.S.D."
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "U.FINCANTIERI MONFALCONE",
+     "ospite": "JUVENTINA S.ANDREA"
+    },
+    {
+     "data": "2026-12-09",
+     "casa": "JUVENTINA S.ANDREA",
+     "ospite": "FIUMICELLO 2004"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "CHIARBOLA PONZIANA CALCIO",
+     "ospite": "FANI OLIMPIA"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "I.S.M. GRADISCA",
+     "ospite": "CAMPANELLE"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "S.GIUSTO FOOTBALL ACADEMY",
+     "ospite": "MUGGIA 1967"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "ZARJA A.S.D.",
+     "ospite": "DOMIO"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "SAN GIOVANNI A.S.D.",
+     "ospite": "JUVENTINA S.ANDREA"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "U.FINCANTIERI MONFALCONE",
+     "ospite": "FIUMICELLO 2004"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "STUDENTI",
+     "ospite": "AZZURRA"
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.lnd.it/wp-content/uploads/2026/11/ts_cu_42_2026-2027.pdf",
+   "alternative": [
+    "Wikipedia in italiano (API MediaWiki)"
+   ],
+   "fermo_da_giorni": 19,
+   "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
+  },
+  {
+   "gid": "calcio-tri-under-17-provinciali-a",
+   "sport": "calcio",
+   "girone": "Under 17 provinciali — girone A",
+   "auto": "lnd",
+   "senza_risultato": 8,
+   "dal": "2026-11-29",
+   "partite": [
+    {
+     "data": "2026-11-29",
+     "casa": "SANT ANDREA SAN VITO",
+     "ospite": "ISONTINO CALCIO"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "TORRE",
+     "ospite": "UNIONE FRIULI ISONTINA"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "SAN GIOVANNI A.S.D.",
+     "ospite": "ISONTINO CALCIO"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "ARIS SAN POLO CALCIO",
+     "ospite": "SANT ANDREA SAN VITO"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "S.GIUSTO FOOTBALL ACADEMY",
+     "ospite": "FIUMICELLO 2004"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "TORRE",
+     "ospite": "CAMPANELLE"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "UNIONE FRIULI ISONTINA",
+     "ospite": "STUDENTI"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "SANT ANDREA SAN VITO",
+     "ospite": "TORRE"
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.lnd.it/wp-content/uploads/2026/11/ts_cu_42_2026-2027.pdf",
+   "alternative": [
+    "Wikipedia in italiano (API MediaWiki)"
+   ],
+   "fermo_da_giorni": 19,
+   "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
+  },
+  {
+   "gid": "calcio-udi-terza-categoria-c",
+   "sport": "calcio",
+   "girone": "Terza Categoria — girone C",
+   "auto": "lnd",
+   "senza_risultato": 1,
+   "dal": "2026-11-29",
+   "partite": [
+    {
+     "data": "2026-11-29",
+     "casa": "TORVISCOSA",
+     "ospite": "BLESSANESE"
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.lnd.it/wp-content/uploads/2026/11/CU-28.pdf",
+   "alternative": [
+    "Wikipedia in italiano (API MediaWiki)"
+   ],
+   "fermo_da_giorni": 19,
+   "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
+  },
+  {
+   "gid": "calcio-udi-under-15-provinciali-a",
+   "sport": "calcio",
+   "girone": "Under 15 provinciali — girone A",
+   "auto": "lnd",
+   "senza_risultato": 1,
+   "dal": "2026-11-29",
+   "partite": [
+    {
+     "data": "2026-11-29",
+     "casa": "TOLMEZZO CARNIA",
+     "ospite": "S.GOTTARDO"
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.lnd.it/wp-content/uploads/2026/11/CU-28.pdf",
+   "alternative": [
+    "Wikipedia in italiano (API MediaWiki)"
+   ],
+   "fermo_da_giorni": 19,
+   "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
+  },
+  {
+   "gid": "calcio-udi-under-17-provinciali-a",
+   "sport": "calcio",
+   "girone": "Under 17 provinciali — girone A",
+   "auto": "lnd",
+   "senza_risultato": 2,
+   "dal": "2026-11-29",
+   "partite": [
+    {
+     "data": "2026-11-29",
+     "casa": "VALNATISONE CALCIO",
+     "ospite": "FORUM JULII CALCIO"
+    },
+    {
+     "data": "2026-11-30",
+     "casa": "GEMONESE",
+     "ospite": "TRICESIMO CALCIO"
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.lnd.it/wp-content/uploads/2026/11/CU-28.pdf",
+   "alternative": [
+    "Wikipedia in italiano (API MediaWiki)"
+   ],
+   "fermo_da_giorni": 19,
+   "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
+  },
+  {
+   "gid": "calcio-udi-under-17-provinciali-b",
+   "sport": "calcio",
+   "girone": "Under 17 provinciali — girone B",
+   "auto": "lnd",
+   "senza_risultato": 1,
+   "dal": "2026-11-29",
+   "partite": [
+    {
+     "data": "2026-11-29",
+     "casa": "BUTTRIO CALCIO",
+     "ospite": "RIVE D ARCANO FLAIBANO"
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.lnd.it/wp-content/uploads/2026/11/CU-28.pdf",
+   "alternative": [
+    "Wikipedia in italiano (API MediaWiki)"
+   ],
+   "fermo_da_giorni": 19,
+   "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
+  },
+  {
+   "gid": "calcio-under-15-regionali-a",
+   "sport": "calcio",
+   "girone": "Under 15 regionali — girone A",
+   "auto": "lnd",
+   "senza_risultato": 25,
+   "dal": "2026-11-29",
+   "partite": [
+    {
+     "data": "2026-11-29",
+     "casa": "CALCIO MANIAGO VAJONT",
+     "ospite": "PRO FAGAGNA"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "CALCIO SACILE 2026",
+     "ospite": "SANT ANDREA SAN VITO"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "CJARLINS MUZANE",
+     "ospite": "COMUNALE FONTANAFREDDA"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "CUSSIGNACCO CALCIO",
+     "ospite": "OPICINA"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "MANZANESE CALCIO",
+     "ospite": "UDINE UNITED RIZZI CORMOR"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "NUOVO PORDENONE 2024 FC",
+     "ospite": "TRIESTINA CALCIO 1918 SRL"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "SAN LUIGI CALCIO",
+     "ospite": "SANVITESE"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "DONATELLO CALCIO A.S.D.",
+     "ospite": "TRIESTE VICTORY ACADEMY"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "COMUNALE FONTANAFREDDA",
+     "ospite": "MANZANESE CALCIO"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "PRO FAGAGNA",
+     "ospite": "NUOVO PORDENONE 2024 FC"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "SANVITESE",
+     "ospite": "ANCONA LUMIGNACCO"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "TRIESTE VICTORY ACADEMY",
+     "ospite": "CALCIO SACILE 2026"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "TRIESTINA CALCIO 1918 SRL",
+     "ospite": "CJARLINS MUZANE"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "UDINE UNITED RIZZI CORMOR",
+     "ospite": "SAN LUIGI CALCIO"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "SANT ANDREA SAN VITO",
+     "ospite": "CALCIO MANIAGO VAJONT"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "OPICINA",
+     "ospite": "DONATELLO CALCIO A.S.D."
+    },
+    {
+     "data": "2026-12-09",
+     "casa": "TRIESTE VICTORY ACADEMY",
+     "ospite": "CUSSIGNACCO CALCIO"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "ANCONA LUMIGNACCO",
+     "ospite": "UDINE UNITED RIZZI CORMOR"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "CALCIO MANIAGO VAJONT",
+     "ospite": "TRIESTE VICTORY ACADEMY"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "CALCIO SACILE 2026",
+     "ospite": "OPICINA"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "CJARLINS MUZANE",
+     "ospite": "PRO FAGAGNA"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "DONATELLO CALCIO A.S.D.",
+     "ospite": "CUSSIGNACCO CALCIO"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "MANZANESE CALCIO",
+     "ospite": "TRIESTINA CALCIO 1918 SRL"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "NUOVO PORDENONE 2024 FC",
+     "ospite": "SANT ANDREA SAN VITO"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "SAN LUIGI CALCIO",
+     "ospite": "COMUNALE FONTANAFREDDA"
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.lnd.it/wp-content/uploads/2026/11/CU-55.pdf",
+   "alternative": [
+    "Wikipedia in italiano (API MediaWiki)"
+   ],
+   "fermo_da_giorni": 18,
+   "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
+  },
+  {
+   "gid": "calcio-under-16-regionali-a",
+   "sport": "calcio",
+   "girone": "Under 16 regionali — girone A",
+   "auto": "lnd",
+   "senza_risultato": 28,
+   "dal": "2026-11-29",
+   "partite": [
+    {
+     "data": "2026-11-29",
+     "casa": "ISONTINO CALCIO",
+     "ospite": "MAGNANO IN RIVIERA"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "SANVITESE",
+     "ospite": "FIUMICELLO 2004"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "CHIONS",
+     "ospite": "COMUNALE FONTANAFREDDA"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "DONATELLO CALCIO A.S.D.",
+     "ospite": "REANESE"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "S.P.A.L.CORDOVADO",
+     "ospite": "SACILESE"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "SAN LUIGI CALCIO",
+     "ospite": "CJARLINS MUZANE"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "UDINE UNITED RIZZI CORMOR",
+     "ospite": "TRIESTE VICTORY ACADEMY"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "SANT ANDREA SAN VITO",
+     "ospite": "PRO FAGAGNA"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "OPICINA",
+     "ospite": "RORAI PORCIA"
+    },
+    {
+     "data": "2026-12-02",
+     "casa": "S.P.A.L.CORDOVADO",
+     "ospite": "REANESE"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "SACILESE",
+     "ospite": "UDINE UNITED RIZZI CORMOR"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "CJARLINS MUZANE",
+     "ospite": "SANVITESE"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "FIUMICELLO 2004",
+     "ospite": "CHIONS"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "MAGNANO IN RIVIERA",
+     "ospite": "OPICINA"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "PRO FAGAGNA",
+     "ospite": "ISONTINO CALCIO"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "REANESE",
+     "ospite": "SAN LUIGI CALCIO"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "RORAI PORCIA",
+     "ospite": "S.P.A.L.CORDOVADO"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "TRIESTE VICTORY ACADEMY",
+     "ospite": "DONATELLO CALCIO A.S.D."
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "COMUNALE FONTANAFREDDA",
+     "ospite": "SANT ANDREA SAN VITO"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "CHIONS",
+     "ospite": "CJARLINS MUZANE"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "DONATELLO CALCIO A.S.D.",
+     "ospite": "SACILESE"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "ISONTINO CALCIO",
+     "ospite": "COMUNALE FONTANAFREDDA"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "MAGNANO IN RIVIERA",
+     "ospite": "RORAI PORCIA"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "OPICINA",
+     "ospite": "PRO FAGAGNA"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "SAN LUIGI CALCIO",
+     "ospite": "TRIESTE VICTORY ACADEMY"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "SANVITESE",
+     "ospite": "REANESE"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "UDINE UNITED RIZZI CORMOR",
+     "ospite": "S.P.A.L.CORDOVADO"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "SANT ANDREA SAN VITO",
+     "ospite": "FIUMICELLO 2004"
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.lnd.it/wp-content/uploads/2026/11/CU-55.pdf",
+   "alternative": [
+    "Wikipedia in italiano (API MediaWiki)"
+   ],
+   "da_verificare": [
+    {
+     "data": "2026-12-08",
+     "casa": "CJARLINS MUZANE",
+     "ospite": "DONATELLO CALCIO A.S.D.",
+     "risultato": "0-0",
+     "data_provvisorio": "2026-11-25"
+    }
+   ],
+   "fermo_da_giorni": 18,
+   "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
+  },
+  {
+   "gid": "calcio-under-17-regionali-a",
+   "sport": "calcio",
+   "girone": "Under 17 regionali — girone A",
+   "auto": "lnd",
+   "senza_risultato": 25,
+   "dal": "2026-11-29",
+   "partite": [
+    {
+     "data": "2026-11-29",
+     "casa": "DONATELLO CALCIO A.S.D.",
+     "ospite": "ANCONA LUMIGNACCO"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "PRO FAGAGNA",
+     "ospite": "SAN LUIGI CALCIO"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "TRIESTE VICTORY ACADEMY",
+     "ospite": "CUSSIGNACCO CALCIO"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "U.FINCANTIERI MONFALCONE",
+     "ospite": "MANZANESE CALCIO"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "BRIAN LIGNANO CALCIO",
+     "ospite": "SANVITESE"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "COMUNALE FONTANAFREDDA",
+     "ospite": "PRO GORIZIA"
+    },
+    {
+     "data": "2026-11-29",
+     "casa": "CJARLINS MUZANE",
+     "ospite": "ZARJA A.S.D."
+    },
+    {
+     "data": "2026-11-30",
+     "casa": "S.P.A.L.CORDOVADO",
+     "ospite": "NUOVO PORDENONE 2024 FC"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "ANCONA LUMIGNACCO",
+     "ospite": "PRO FAGAGNA"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "CUSSIGNACCO CALCIO",
+     "ospite": "TOLMEZZO CARNIA"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "MANZANESE CALCIO",
+     "ospite": "COMUNALE FONTANAFREDDA"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "PRO GORIZIA",
+     "ospite": "S.P.A.L.CORDOVADO"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "SAN LUIGI CALCIO",
+     "ospite": "U.FINCANTIERI MONFALCONE"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "SANVITESE",
+     "ospite": "TRIESTE VICTORY ACADEMY"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "ZARJA A.S.D.",
+     "ospite": "BRIAN LIGNANO CALCIO"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "NUOVO PORDENONE 2024 FC",
+     "ospite": "CJARLINS MUZANE"
+    },
+    {
+     "data": "2026-12-08",
+     "casa": "BRIAN LIGNANO CALCIO",
+     "ospite": "TOLMEZZO CARNIA"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "CJARLINS MUZANE",
+     "ospite": "PRO GORIZIA"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "PRO FAGAGNA",
+     "ospite": "DONATELLO CALCIO A.S.D."
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "S.P.A.L.CORDOVADO",
+     "ospite": "MANZANESE CALCIO"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "TOLMEZZO CARNIA",
+     "ospite": "SANVITESE"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "TRIESTE VICTORY ACADEMY",
+     "ospite": "ZARJA A.S.D."
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "U.FINCANTIERI MONFALCONE",
+     "ospite": "ANCONA LUMIGNACCO"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "BRIAN LIGNANO CALCIO",
+     "ospite": "NUOVO PORDENONE 2024 FC"
+    },
+    {
+     "data": "2026-12-13",
+     "casa": "COMUNALE FONTANAFREDDA",
+     "ospite": "SAN LUIGI CALCIO"
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.lnd.it/wp-content/uploads/2026/11/CU-55.pdf",
+   "alternative": [
+    "Wikipedia in italiano (API MediaWiki)"
+   ],
+   "da_verificare": [
+    {
+     "data": "2026-12-08",
+     "casa": "PRO GORIZIA",
+     "ospite": "U.FINCANTIERI MONFALCONE",
+     "risultato": "0-0",
+     "data_provvisorio": "2026-11-25"
+    }
+   ],
+   "fermo_da_giorni": 18,
+   "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
+  },
+  {
+   "gid": "calcio-udi-under-16-provinciali-a",
+   "sport": "calcio",
+   "girone": "Under 16 provinciali — girone A",
+   "auto": "lnd",
+   "senza_risultato": 1,
+   "dal": "2026-11-30",
+   "partite": [
+    {
+     "data": "2026-11-30",
+     "casa": "FORUM JULII CALCIO",
+     "ospite": "ANCONA LUMIGNACCO"
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.lnd.it/wp-content/uploads/2026/11/CU-28.pdf",
+   "alternative": [
+    "Wikipedia in italiano (API MediaWiki)"
+   ],
+   "fermo_da_giorni": 19,
+   "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
+  },
+  {
+   "gid": "pallamano-u14-maschile-area-3-girone-c",
+   "sport": "pallamano",
+   "girone": "Under 14 maschile Area 3 — girone C",
+   "auto": "agente",
+   "senza_risultato": 3,
+   "dal": "2026-11-25",
+   "partite": [
+    {
+     "data": "2026-11-25",
+     "casa": "PALLAMANO TRIESTE 1970 SSD",
+     "ospite": "FIREX PALLAMANO BELLUNO"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "BANCA DI UDINE JOLLY CAMPOFORMIDO",
+     "ospite": "PALLAMANO TRIESTE 1970 SSD"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "PALLAMANO MUSILE 2006",
+     "ospite": "PALLAMANO ODERZO"
+    }
+   ],
+   "fonte": "https://www.federhandball.it/campionati-territoriali/area-3/girone/under-14-maschile-area-3-girone-c/calendario-e-risultati",
+   "alternative": [],
+   "fermo_da_giorni": 23
+  },
+  {
+   "gid": "pallamano-u16-maschile-area-3-girone-c",
+   "sport": "pallamano",
+   "girone": "Under 16 maschile Area 3 — girone C",
+   "auto": "agente",
+   "senza_risultato": 3,
+   "dal": "2026-11-28",
+   "partite": [
+    {
+     "data": "2026-11-28",
+     "casa": "Immobiliare Macoratti Jolly Campoformido",
+     "ospite": "Pallamano Ponte"
+    },
+    {
+     "data": "2026-12-05",
+     "casa": "Pallamano Trieste 1970 SSD",
+     "ospite": "Pallamano Musile 2006"
+    },
+    {
+     "data": "2026-12-06",
+     "casa": "Pallamano Oderzo",
+     "ospite": "Firex Pallamano Belluno"
+    }
+   ],
+   "fonte": "https://www.federhandball.it/campionati-territoriali/area-3/girone/under-16-maschile-area-3-girone-c/classifica",
+   "alternative": [],
+   "fermo_da_giorni": 23
+  },
+  {
+   "gid": "pallamano-u18-maschile-area-3",
+   "sport": "pallamano",
+   "girone": "Under 18 maschile Area 3 — girone unico",
+   "auto": "agente",
+   "senza_risultato": 1,
+   "dal": "2026-12-13",
+   "partite": [
+    {
+     "data": "2026-12-13",
+     "casa": "SAN VITO MARANO",
+     "ospite": "PALLAMANO TRIESTE 1970 SSD"
+    }
+   ],
+   "fonte": "https://www.federhandball.it/campionati-territoriali/area-3/girone/under-18-maschile-area-3/calendario-e-risultati",
+   "alternative": []
+  },
+  {
+   "gid": "pallavolo-under-15-femminile-ud-girone-d",
+   "sport": "pallavolo",
+   "girone": "Under 15 femminile CT Udine — girone D",
+   "auto": "script",
+   "senza_risultato": 1,
+   "dal": "2026-11-01",
+   "partite": [
+    {
+     "data": "2026-11-01",
+     "casa": "IL POZZO",
+     "ospite": "ART_CENTO VOLLEY WHITE",
+     "gara": "15088"
+    }
+   ],
+   "fonte": "https://udine.federvolley.it/classifica.aspx?CId=93679",
+   "alternative": [
+    "FIPAV - portali dei comitati"
+   ]
+  }
+ ]
+}

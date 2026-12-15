@@ -1,0 +1,32 @@
+{
+  "_nota": "Registro delle fonti del motore di recupero (scripts/rete.py, scripts/recupero.py; manuale pipeline/agenti/recupero.md). Gli script che usano rete.Sessione leggono SOLO host con stato 'in_uso' o 'ammessa' (un sottodominio vale come l'host padre) e solo dove il robots.txt lo consente. Stati: in_uso (usata dagli script), ammessa (verificata, usabile come alternativa), da_verificare (candidata: termini d'uso non ancora letti, non si usa), vietata (termini o robots.txt la vietano: mai usarla, anche se raggiungibile). Prima di passare una fonte a 'ammessa' leggere termini d'uso e robots.txt e scrivere data e esito in 'verifica'. Regola della persona: 'se vietato togli'; app gratuita, niente fonti che richiedono permessi.",
+  "fonti": [
+    {"nome": "FIP - portale risultati", "host": ["fip.it"], "sport": ["basket"], "tipo": "ufficiale", "stato": "in_uso",
+     "uso": "giro rapido: punteggi da omologare (basket.py --rapido); calendari e scoperta dei gironi",
+     "verifica": "15/12/2026: robots.txt 'Disallow:' vuoto (tutto consentito)"},
+    {"nome": "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)", "host": ["friuliveneziagiulia.fip.it"], "sport": ["basket"], "tipo": "ufficiale", "stato": "in_uso",
+     "uso": "Aggiorna basket: risultati omologati; via alternativa quando fip.it non risponde",
+     "verifica": "15/12/2026: robots.txt 'Disallow:' vuoto (tutto consentito)"},
+    {"nome": "FIP - Comitato Veneto (B Interregionale)", "host": ["veneto.fip.it"], "sport": ["basket"], "tipo": "ufficiale", "stato": "in_uso",
+     "uso": "Aggiorna basket: B Interregionale"},
+    {"nome": "FIP - server dati del portale (PDF della giornata)", "host": ["backend.fip.it"], "sport": ["basket"], "tipo": "ufficiale", "stato": "da_verificare",
+     "uso": "candidata alternativa a fip.it/risultati: https://backend.fip.it/api/v1/giornata.pdf?... (link 'Scarica' delle pagine di fip.it/risultati), su un server diverso dal sito",
+     "nota": "robots.txt e formato del PDF ancora da leggere"},
+    {"nome": "FIPAV - portali dei comitati", "host": ["friulivg.portalefipav.net", "pordenone.portalefipav.net", "trieste.portalefipav.net", "udine.federvolley.it"], "sport": ["pallavolo"], "tipo": "ufficiale", "stato": "in_uso",
+     "uso": "Aggiorna pallavolo e giro rapido"},
+    {"nome": "Wikipedia in italiano (API MediaWiki)", "host": ["it.wikipedia.org"], "sport": ["calcio"], "tipo": "terza", "stato": "in_uso",
+     "uso": "Aggiorna calcio (fonti libere, in differita): testo CC BY-SA 4.0",
+     "verifica": "licenza CC BY-SA 4.0, API pubblica con User-Agent descrittivo"},
+    {"nome": "LND - Quadro gare e Comunicati", "host": ["gare.lnd.it", "friuliveneziagiulia.lnd.it"], "sport": ["calcio"], "tipo": "ufficiale", "stato": "sospesa",
+     "nota": "sospesa dalla persona il 29/11/2026 finché non c'è certezza sull'uso consentito dei dati (robots.txt di gare.lnd.it: 'Disallow:' vuoto il 15/12/2026, ma i termini restano da chiarire)"},
+    {"nome": "FIR - federugby.it (comunicati PDF Serie B)", "host": ["www.federugby.it", "federugby.it"], "sport": ["rugby"], "tipo": "ufficiale", "stato": "ammessa",
+     "uso": "rugby Serie B: COMBnnGS2026.2027.pdf (letti dall'agente della routine serale)",
+     "verifica": "15/12/2026: robots.txt vieta solo /wp-admin/ e /iframe/"},
+    {"nome": "Lega Serie A", "host": ["legaseriea.it", "api-sdp.legaseriea.it"], "sport": ["calcio"], "tipo": "terza", "stato": "vietata",
+     "nota": "termini art. 2.4 e 5.2: vietati estrazione e robot senza consenso scritto (tolta il 29/11/2026)"},
+    {"nome": "betexplorer", "host": ["betexplorer.com", "www.betexplorer.com"], "sport": ["calcio", "basket", "pallavolo"], "tipo": "terza", "stato": "vietata",
+     "nota": "termini: solo uso personale (tolta il 29/11/2026)"},
+    {"nome": "Lega Basket Serie A", "host": ["legabasket.it", "www.legabasket.it"], "sport": ["basket"], "tipo": "terza", "stato": "vietata",
+     "nota": "termini: vietato l'uso dei contenuti senza autorizzazione scritta"}
+  ]
+}
