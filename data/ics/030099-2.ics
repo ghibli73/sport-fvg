@@ -25,32 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:basket-u15-gold-dc7ba224@zuin-fvg
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Rome:20261114T161500
-DTEND;TZID=Europe/Rome:20261114T181500
-SUMMARY:Pol. Libertas Acli 54-91 Bachmann Tarvisio (Under 15 Maschile Gold 
- — girone unico)
-LOCATION:Pal.Falcone Borsellino\, San Daniele Del Friuli
-DESCRIPTION:Under 15 Maschile Gold — girone unico\n5ª giornata\nDati non
-  ufficiali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#
- g-basket-u15-gold
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-u15-gold
-END:VEVENT
-BEGIN:VEVENT
-UID:basket-serie-c-girone-d-89f459d8@zuin-fvg
-DTSTAMP:20261209T000000Z
-DTSTART;TZID=Europe/Rome:20261114T190000
-DTEND;TZID=Europe/Rome:20261114T210000
-SUMMARY:G.S. VALLENONCELLO 73-67 POL. LIBERTAS ACLI (Serie C maschile — g
- irone D (prima fase))
-LOCATION:Palasport Vallenoncello\, Pordenone
-DESCRIPTION:Serie C maschile — girone D (prima fase)\n8ª giornata\nDati 
- non ufficiali: fa fede la federazione. https://ghibli73.github.io/sport-fv
- g/#g-basket-serie-c-girone-d
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-serie-c-girone-d
-END:VEVENT
-BEGIN:VEVENT
 UID:basket-u15-femminile-8d222e45@zuin-fvg
 DTSTAMP:20261120T000000Z
 DTSTART;TZID=Europe/Rome:20261115T110000
@@ -335,19 +309,6 @@ DESCRIPTION:Under 17 Maschile Gold — girone UD (prima fase)\n9ª giornata
  \nDati non ufficiali: fa fede la federazione. https://ghibli73.github.io/s
  port-fvg/#g-basket-u17-gold-ud
 URL:https://ghibli73.github.io/sport-fvg/#g-basket-u17-gold-ud
-END:VEVENT
-BEGIN:VEVENT
-UID:basket-esordienti-ud-b-627d3d98@zuin-fvg
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Rome:20261214T174500
-DTEND;TZID=Europe/Rome:20261214T194500
-SUMMARY:UDINE BASKET CLUB ASD – POL. LIBERTAS ASD ACLI (Trofeo Esordienti
-  Under 12 — girone UD B)
-LOCATION:Pal. Liceo Stellini\, Udine
-DESCRIPTION:Trofeo Esordienti Under 12 — girone UD B\n4ª giornata\nDati 
- non ufficiali: fa fede la federazione. https://ghibli73.github.io/sport-fv
- g/#g-basket-esordienti-ud-b
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-esordienti-ud-b
 END:VEVENT
 BEGIN:VEVENT
 UID:basket-u17-femminile-598d9b77@zuin-fvg
