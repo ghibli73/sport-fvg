@@ -1,11 +1,11 @@
 {
  "_nota": "Scritto da scripts/recupero.py mancanti: partite già giocate senza risultato e provvisori da verificare, con le fonti consentite da cui recuperarle (config/fonti.json).",
  "aggiornato": "2026-12-16",
- "totale": 591,
+ "totale": 541,
  "per_sport": {
   "basket": {
-   "gironi": 46,
-   "partite": 196
+   "gironi": 38,
+   "partite": 146
   },
   "bocce": {
    "gironi": 1,
@@ -55,7 +55,7 @@
    "sport": "basket",
    "girone": "Under 19 Maschile Gold — girone B",
    "auto": "script",
-   "senza_risultato": 3,
+   "senza_risultato": 1,
    "dal": "2026-10-19",
    "partite": [
     {
@@ -63,18 +63,6 @@
      "casa": "Pol. Casarsa",
      "ospite": "Libertas Trieste",
      "gara": 939
-    },
-    {
-     "data": "2026-11-23",
-     "casa": "Ronchi Basket Club",
-     "ospite": "Feletto Basketball Academy",
-     "gara": 971
-    },
-    {
-     "data": "2026-11-23",
-     "casa": "O.F.P. Azzurra R.D.R. Basket Trieste",
-     "ospite": "Libertas Trieste",
-     "gara": 972
     }
    ],
    "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/12/CU-188-GIUDICE-080-Omologazione-gare-U19GM-N.7.pdf",
@@ -84,59 +72,6 @@
     "FIP - Comitato Veneto (B Interregionale)"
    ],
    "fermo_da_giorni": 12
-  },
-  {
-   "gid": "basket-u15-regionale-pn",
-   "sport": "basket",
-   "girone": "Under 15 Maschile Regionale — girone PN",
-   "auto": "script",
-   "senza_risultato": 6,
-   "dal": "2026-10-29",
-   "partite": [
-    {
-     "data": "2026-10-29",
-     "casa": "G.S. VALLENONCELLO",
-     "ospite": "TORRE BASKET",
-     "gara": 3277
-    },
-    {
-     "data": "2026-11-16",
-     "casa": "BVO ANNONE",
-     "ospite": "SISTEMA BK PORDENONE - BCC",
-     "gara": 3291
-    },
-    {
-     "data": "2026-11-19",
-     "casa": "AZZANO BASKET",
-     "ospite": "POLISPORTIVA CONCORDIA",
-     "gara": 3288
-    },
-    {
-     "data": "2026-12-05",
-     "casa": "BVO ANNONE",
-     "ospite": "HUMUS BASKET BLU",
-     "gara": 3304
-    },
-    {
-     "data": "2026-12-14",
-     "casa": "HUMUS BASKET BLU",
-     "ospite": "PALL. PORTOGRUARO",
-     "gara": 3308
-    },
-    {
-     "data": "2026-12-15",
-     "casa": "POLISPORTIVA CONCORDIA",
-     "ospite": "BVO ANNONE",
-     "gara": 3296
-    }
-   ],
-   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-165-GIUDICE-061-Omologazione-gare-U15M-N.3.pdf",
-   "alternative": [
-    "FIP - portale risultati",
-    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
-    "FIP - Comitato Veneto (B Interregionale)"
-   ],
-   "fermo_da_giorni": 26
   },
   {
    "gid": "basket-serie-c-femminile",
@@ -165,7 +100,7 @@
    "sport": "basket",
    "girone": "Under 17 Femminile — girone unico",
    "auto": "script",
-   "senza_risultato": 6,
+   "senza_risultato": 3,
    "dal": "2026-10-31",
    "partite": [
     {
@@ -179,24 +114,6 @@
      "casa": "FUTUROSA NERA",
      "ospite": "POLISPORTIVA CONCORDIA",
      "gara": 1291
-    },
-    {
-     "data": "2026-11-21",
-     "casa": "POZZUOLO BASKET",
-     "ospite": "POL. LIBERTAS ACLI",
-     "gara": 1303
-    },
-    {
-     "data": "2026-11-21",
-     "casa": "A.INT.BALONCESTO ISONTINA",
-     "ospite": "APU NEXT GEN",
-     "gara": 1304
-    },
-    {
-     "data": "2026-11-22",
-     "casa": "FUTUROSA NERA",
-     "ospite": "LIBERTAS GYM E BASKET",
-     "gara": 1305
     },
     {
      "data": "2026-12-12",
@@ -341,7 +258,7 @@
    "sport": "basket",
    "girone": "Under 14 Maschile Regionale — girone GO/TS/UD",
    "auto": "script",
-   "senza_risultato": 8,
+   "senza_risultato": 2,
    "dal": "2026-11-07",
    "partite": [
     {
@@ -349,42 +266,6 @@
      "casa": "APU NEXT GEN",
      "ospite": "U.S.D. DON BOSCO",
      "gara": 4829
-    },
-    {
-     "data": "2026-11-20",
-     "casa": "AKK BOR BASKET",
-     "ospite": "U.S.D. DON BOSCO",
-     "gara": 4837
-    },
-    {
-     "data": "2026-11-21",
-     "casa": "WEB SBaMM",
-     "ospite": "POL. LIBERTAS CUSSIGNACCO",
-     "gara": 4841
-    },
-    {
-     "data": "2026-11-21",
-     "casa": "APU NEXT GEN",
-     "ospite": "LIGNANO BASKET",
-     "gara": 4842
-    },
-    {
-     "data": "2026-11-21",
-     "casa": "LIBERTAS GONARS",
-     "ospite": "BASKET CERVIGNANESE",
-     "gara": 4838
-    },
-    {
-     "data": "2026-11-21",
-     "casa": "US ALBA PALLACANESTRO",
-     "ospite": "FALCONSTAR BASKET",
-     "gara": 4843
-    },
-    {
-     "data": "2026-11-22",
-     "casa": "O.F.P. AZZURRA R.D.R. Basket Trieste",
-     "ospite": "PALL. LAIPACCO",
-     "gara": 4839
     },
     {
      "data": "2026-12-12",
@@ -530,7 +411,7 @@
    "sport": "basket",
    "girone": "Under 15 Femminile — girone unico",
    "auto": "script",
-   "senza_risultato": 6,
+   "senza_risultato": 2,
    "dal": "2026-11-11",
    "partite": [
     {
@@ -538,30 +419,6 @@
      "casa": "APU Next Gen",
      "ospite": "Sistema Rosa Pall.",
      "gara": 1101
-    },
-    {
-     "data": "2026-11-19",
-     "casa": "Pol. Libertas Acli",
-     "ospite": "Pol. Casarsa",
-     "gara": 1105
-    },
-    {
-     "data": "2026-11-21",
-     "casa": "Dinamo Gorizia",
-     "ospite": "Libertas Gym e Basket",
-     "gara": 1109
-    },
-    {
-     "data": "2026-11-21",
-     "casa": "Sistema Rosa Pall.",
-     "ospite": "Pol Lib. Pasian di Prato",
-     "gara": 1108
-    },
-    {
-     "data": "2026-11-22",
-     "casa": "U.S. Alba",
-     "ospite": "APU Next Gen",
-     "gara": 1107
     },
     {
      "data": "2026-12-12",
@@ -654,59 +511,6 @@
     "FIP - Comitato Veneto (B Interregionale)"
    ],
    "fermo_da_giorni": 26
-  },
-  {
-   "gid": "basket-u15-eccellenza",
-   "sport": "basket",
-   "girone": "Under 15 Maschile Eccellenza — girone unico",
-   "auto": "script",
-   "senza_risultato": 6,
-   "dal": "2026-11-12",
-   "partite": [
-    {
-     "data": "2026-11-12",
-     "casa": "APU Next Gen",
-     "ospite": "O.F.P. Azzurra R.D.R. Basket Trieste",
-     "gara": 718
-    },
-    {
-     "data": "2026-11-14",
-     "casa": "Dinamo Gorizia",
-     "ospite": "BCC Pordenonese Monsile",
-     "gara": 717
-    },
-    {
-     "data": "2026-11-14",
-     "casa": "Pallacanestro Trieste 2004",
-     "ospite": "Gas Più Energie srl",
-     "gara": 719
-    },
-    {
-     "data": "2026-11-19",
-     "casa": "APU Next Gen",
-     "ospite": "Dinamo Gorizia",
-     "gara": 720
-    },
-    {
-     "data": "2026-11-21",
-     "casa": "BCC Pordenonese Monsile",
-     "ospite": "O.F.P. Azzurra R.D.R. Basket Trieste",
-     "gara": 721
-    },
-    {
-     "data": "2026-11-22",
-     "casa": "Pallacanestro Trieste 2004",
-     "ospite": "Udine Basket Club Pallacanestro",
-     "gara": 722
-    }
-   ],
-   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-146-GIUDICE-045-Omologazione-gare-U15E-N.4.pdf",
-   "alternative": [
-    "FIP - portale risultati",
-    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
-    "FIP - Comitato Veneto (B Interregionale)"
-   ],
-   "fermo_da_giorni": 34
   },
   {
    "gid": "basket-esordienti-ud-b",
@@ -802,7 +606,7 @@
    "sport": "basket",
    "girone": "Under 17 Maschile Regionale — girone GO/TS (prima fase)",
    "auto": "script",
-   "senza_risultato": 6,
+   "senza_risultato": 3,
    "dal": "2026-11-14",
    "partite": [
     {
@@ -810,24 +614,6 @@
      "casa": "U.S.D. DON BOSCO",
      "ospite": "BASKET CERVIGNANESE",
      "gara": 2978
-    },
-    {
-     "data": "2026-11-21",
-     "casa": "DINAMO GORIZIA",
-     "ospite": "A.INT.BALONCESTO ISONTINA",
-     "gara": 2983
-    },
-    {
-     "data": "2026-11-21",
-     "casa": "BASKET CERVIGNANESE",
-     "ospite": "SERVOLANA",
-     "gara": 2984
-    },
-    {
-     "data": "2026-11-22",
-     "casa": "BASKET 4 TRIESTE",
-     "ospite": "LIBERTAS TRIESTE",
-     "gara": 2985
     },
     {
      "data": "2026-11-22",
@@ -887,41 +673,6 @@
     }
    ],
    "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-173-GIUDICE-068-Omologazione-gare-U13F-N.1.pdf",
-   "alternative": [
-    "FIP - portale risultati",
-    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
-    "FIP - Comitato Veneto (B Interregionale)"
-   ],
-   "fermo_da_giorni": 26
-  },
-  {
-   "gid": "basket-u19-regionale-ud",
-   "sport": "basket",
-   "girone": "Under 19 Maschile Regionale — girone UD (prima fase)",
-   "auto": "script",
-   "senza_risultato": 3,
-   "dal": "2026-11-16",
-   "partite": [
-    {
-     "data": "2026-11-16",
-     "casa": "PALL. LAIPACCO",
-     "ospite": "PALL. CODROIPESE",
-     "gara": 2920
-    },
-    {
-     "data": "2026-11-20",
-     "casa": "PALL. TOLMEZZO",
-     "ospite": "OLYMPIA RIVIGNANO",
-     "gara": 2923
-    },
-    {
-     "data": "2026-11-23",
-     "casa": "PALL. CODROIPESE",
-     "ospite": "POL. DLF DI UDINE",
-     "gara": 2922
-    }
-   ],
-   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-163-GIUDICE-059-Omologazione-gare-U19M-N.1.pdf",
    "alternative": [
     "FIP - portale risultati",
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
@@ -1016,7 +767,7 @@
    "sport": "basket",
    "girone": "Under 19 Maschile Gold — girone A",
    "auto": "script",
-   "senza_risultato": 3,
+   "senza_risultato": 1,
    "dal": "2026-11-17",
    "partite": [
     {
@@ -1024,18 +775,6 @@
      "casa": "SERVOLANA",
      "ospite": "DINAMO GORIZIA",
      "gara": 1231
-    },
-    {
-     "data": "2026-11-23",
-     "casa": "Scuola Basket Miky Mian",
-     "ospite": "DINAMO GORIZIA",
-     "gara": 1235
-    },
-    {
-     "data": "2026-11-23",
-     "casa": "HUMUS BASKET",
-     "ospite": "UEB Academy Cividale",
-     "gara": 1238
     }
    ],
    "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/12/CU-188-GIUDICE-080-Omologazione-gare-U19GM-N.7.pdf",
@@ -1193,164 +932,6 @@
    ]
   },
   {
-   "gid": "basket-u14-regionale-pn-ud",
-   "sport": "basket",
-   "girone": "Under 14 Maschile Regionale — girone PN/UD",
-   "auto": "script",
-   "senza_risultato": 5,
-   "dal": "2026-11-20",
-   "partite": [
-    {
-     "data": "2026-11-20",
-     "casa": "Collinare Basket",
-     "ospite": "New Brugnera Basket",
-     "gara": 4998
-    },
-    {
-     "data": "2026-11-21",
-     "casa": "BVO Annone",
-     "ospite": "Azzano Basket",
-     "gara": 5019
-    },
-    {
-     "data": "2026-11-21",
-     "casa": "3 S Basket Cordenons",
-     "ospite": "Majanese",
-     "gara": 5016
-    },
-    {
-     "data": "2026-11-22",
-     "casa": "New Brugnera Basket",
-     "ospite": "Torre Basket",
-     "gara": 5017
-    },
-    {
-     "data": "2026-11-23",
-     "casa": "Humus Basket",
-     "ospite": "Olympia Rivignano",
-     "gara": 5020
-    }
-   ],
-   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-166-GIUDICE-062-Omologazione-gare-U14M-N.1.pdf",
-   "alternative": [
-    "FIP - portale risultati",
-    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
-    "FIP - Comitato Veneto (B Interregionale)"
-   ],
-   "fermo_da_giorni": 26
-  },
-  {
-   "gid": "basket-u15-regionale-go-ts",
-   "sport": "basket",
-   "girone": "Under 15 Maschile Regionale — girone GO/TS",
-   "auto": "script",
-   "senza_risultato": 4,
-   "dal": "2026-11-20",
-   "partite": [
-    {
-     "data": "2026-11-20",
-     "casa": "PALLACANESTRO GRADO",
-     "ospite": "US ALBA PALLACANESTRO",
-     "gara": 3206
-    },
-    {
-     "data": "2026-11-21",
-     "casa": "A.S.A.R.-A.S. AM.ROMANS",
-     "ospite": "BARCOLANA BASKET TRIESTE",
-     "gara": 3202
-    },
-    {
-     "data": "2026-11-22",
-     "casa": "AKK BOR BASKET",
-     "ospite": "O.F.P. AZZURRA R.D.R. Basket",
-     "gara": 3203
-    },
-    {
-     "data": "2026-12-04",
-     "casa": "U.S. GORIZIANA",
-     "ospite": "AKK BOR BASKET",
-     "gara": 3215
-    }
-   ],
-   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-165-GIUDICE-061-Omologazione-gare-U15M-N.3.pdf",
-   "alternative": [
-    "FIP - portale risultati",
-    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
-    "FIP - Comitato Veneto (B Interregionale)"
-   ],
-   "fermo_da_giorni": 26
-  },
-  {
-   "gid": "basket-u15-regionale-ud",
-   "sport": "basket",
-   "girone": "Under 15 Maschile Regionale — girone UD",
-   "auto": "script",
-   "senza_risultato": 3,
-   "dal": "2026-11-20",
-   "partite": [
-    {
-     "data": "2026-11-20",
-     "casa": "OLYMPIA RIVIGNANO",
-     "ospite": "LIBERTAS GONARS",
-     "gara": 3405
-    },
-    {
-     "data": "2026-11-21",
-     "casa": "BASKET CERVIGNANESE",
-     "ospite": "PALL. LAIPACCO",
-     "gara": 3402
-    },
-    {
-     "data": "2026-11-23",
-     "casa": "PALL. TOLMEZZO",
-     "ospite": "APU NEXT GEN",
-     "gara": 3406
-    }
-   ],
-   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-165-GIUDICE-061-Omologazione-gare-U15M-N.3.pdf",
-   "alternative": [
-    "FIP - portale risultati",
-    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
-    "FIP - Comitato Veneto (B Interregionale)"
-   ],
-   "fermo_da_giorni": 26
-  },
-  {
-   "gid": "basket-u17-regionale-ud",
-   "sport": "basket",
-   "girone": "Under 17 Maschile Regionale — girone UD (prima fase)",
-   "auto": "script",
-   "senza_risultato": 3,
-   "dal": "2026-11-20",
-   "partite": [
-    {
-     "data": "2026-11-20",
-     "casa": "P.A.F.",
-     "ospite": "APU NEXT GEN",
-     "gara": 3129
-    },
-    {
-     "data": "2026-11-21",
-     "casa": "OLYMPIA RIVIGNANO",
-     "ospite": "POL. TRICESIMO",
-     "gara": 3128
-    },
-    {
-     "data": "2026-11-21",
-     "casa": "PALL. LAIPACCO",
-     "ospite": "MONTGOMERY HAMBURGER HOUSE",
-     "gara": 3126
-    }
-   ],
-   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-164-GIUDICE-060-Omologazione-gare-U17M-N.2.pdf",
-   "alternative": [
-    "FIP - portale risultati",
-    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
-    "FIP - Comitato Veneto (B Interregionale)"
-   ],
-   "fermo_da_giorni": 26
-  },
-  {
    "gid": "basket-esordienti-pn-b",
    "sport": "basket",
    "girone": "Trofeo Esordienti Under 12 — girone PN B",
@@ -1383,35 +964,6 @@
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
    ]
-  },
-  {
-   "gid": "basket-u17-regionale-pn",
-   "sport": "basket",
-   "girone": "Under 17 Maschile Regionale — girone PN (prima fase)",
-   "auto": "script",
-   "senza_risultato": 2,
-   "dal": "2026-11-21",
-   "partite": [
-    {
-     "data": "2026-11-21",
-     "casa": "NEW BRUGNERA BASKET",
-     "ospite": "BASKET MANIAGO",
-     "gara": 3055
-    },
-    {
-     "data": "2026-11-22",
-     "casa": "NUOVA PALLACANESTRO SANVITESE",
-     "ospite": "TORRE BASKET",
-     "gara": 3056
-    }
-   ],
-   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-164-GIUDICE-060-Omologazione-gare-U17M-N.2.pdf",
-   "alternative": [
-    "FIP - portale risultati",
-    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
-    "FIP - Comitato Veneto (B Interregionale)"
-   ],
-   "fermo_da_giorni": 26
   },
   {
    "gid": "basket-u13-ud-b",
@@ -1494,52 +1046,6 @@
     "FIP - Comitato Veneto (B Interregionale)"
    ],
    "fermo_da_giorni": 12
-  },
-  {
-   "gid": "basket-u17-gold-ud",
-   "sport": "basket",
-   "girone": "Under 17 Maschile Gold — girone UD (prima fase)",
-   "auto": "script",
-   "senza_risultato": 1,
-   "dal": "2026-11-22",
-   "partite": [
-    {
-     "data": "2026-11-22",
-     "casa": "UDINE BASKET CLUB",
-     "ospite": "MAJANESE",
-     "gara": 1491
-    }
-   ],
-   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/12/CU-189-GIUDICE-081-Omologazione-gare-U17GM-N.5.pdf",
-   "alternative": [
-    "FIP - portale risultati",
-    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
-    "FIP - Comitato Veneto (B Interregionale)"
-   ],
-   "fermo_da_giorni": 12
-  },
-  {
-   "gid": "basket-u19-regionale-go-ts-ud",
-   "sport": "basket",
-   "girone": "Under 19 Maschile Regionale — girone GO/TS/UD (prima fase)",
-   "auto": "script",
-   "senza_risultato": 1,
-   "dal": "2026-11-22",
-   "partite": [
-    {
-     "data": "2026-11-22",
-     "casa": "BASKET 4 TRIESTE",
-     "ospite": "SAN VITO TRIESTE",
-     "gara": 2746
-    }
-   ],
-   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-163-GIUDICE-059-Omologazione-gare-U19M-N.1.pdf",
-   "alternative": [
-    "FIP - portale risultati",
-    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
-    "FIP - Comitato Veneto (B Interregionale)"
-   ],
-   "fermo_da_giorni": 26
   },
   {
    "gid": "basket-u19-regionale-pn-a",
@@ -1774,6 +1280,29 @@
    "fermo_da_giorni": 26
   },
   {
+   "gid": "basket-u15-regionale-go-ts",
+   "sport": "basket",
+   "girone": "Under 15 Maschile Regionale — girone GO/TS",
+   "auto": "script",
+   "senza_risultato": 1,
+   "dal": "2026-12-04",
+   "partite": [
+    {
+     "data": "2026-12-04",
+     "casa": "U.S. GORIZIANA",
+     "ospite": "AKK BOR BASKET",
+     "gara": 3215
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-165-GIUDICE-061-Omologazione-gare-U15M-N.3.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 26
+  },
+  {
    "gid": "basket-dr1-est",
    "sport": "basket",
    "girone": "Divisione Regionale 1 — girone Est",
@@ -1811,6 +1340,41 @@
     }
    ],
    "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-168-GIUDICE-063-Omologazione-gare-U13M-N.2.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "fermo_da_giorni": 26
+  },
+  {
+   "gid": "basket-u15-regionale-pn",
+   "sport": "basket",
+   "girone": "Under 15 Maschile Regionale — girone PN",
+   "auto": "script",
+   "senza_risultato": 3,
+   "dal": "2026-12-05",
+   "partite": [
+    {
+     "data": "2026-12-05",
+     "casa": "BVO ANNONE",
+     "ospite": "HUMUS BASKET BLU",
+     "gara": 3304
+    },
+    {
+     "data": "2026-12-14",
+     "casa": "HUMUS BASKET BLU",
+     "ospite": "PALL. PORTOGRUARO",
+     "gara": 3308
+    },
+    {
+     "data": "2026-12-15",
+     "casa": "POLISPORTIVA CONCORDIA",
+     "ospite": "BVO ANNONE",
+     "gara": 3296
+    }
+   ],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-165-GIUDICE-061-Omologazione-gare-U15M-N.3.pdf",
    "alternative": [
     "FIP - portale risultati",
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
