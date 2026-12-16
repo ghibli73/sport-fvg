@@ -236,8 +236,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:calcio-naz-serie-a-13c26a64@zuin-fvg
 DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
+DTSTART;TZID=Europe/Rome:20270117T123000
+DTEND;TZID=Europe/Rome:20270117T143000
 SUMMARY:Lecce – Udinese (Serie A — girone unico)
 DESCRIPTION:Serie A — girone unico\n20ª giornata\nDati non ufficiali: fa
   fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-naz-s
@@ -247,8 +247,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:calcio-naz-serie-a-451b1fc3@zuin-fvg
 DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
+DTSTART;TZID=Europe/Rome:20270123T150000
+DTEND;TZID=Europe/Rome:20270123T170000
 SUMMARY:Lecce – Torino (Serie A — girone unico)
 DESCRIPTION:Serie A — girone unico\n21ª giornata\nDati non ufficiali: fa
   fede la federazione. https://ghibli73.github.io/sport-fvg/#g-calcio-naz-s
