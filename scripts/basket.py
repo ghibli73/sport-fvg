@@ -37,6 +37,7 @@ import io, json, os, re, sys, time, glob, datetime as dt
 import requests
 from abbinamenti import applica_comuni  # scripts/abbinamenti.py
 import tempo_reale as TR  # scripts/tempo_reale.py
+import rete  # scripts/rete.py
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG_DIR = os.path.join(ROOT, "config", "basket")
@@ -52,8 +53,7 @@ FIP_URL = "https://fip.it/risultati/"
 FIP_PAUSA = 1.5    # secondi tra le pagine del portale FIP
 FIP_GIORNI = 14    # lettura normale: giornate con gare non giocate fino a 14 giorni da oggi (e i recuperi)
 PROVA = "/tmp/risultati_prova.json"
-S = requests.Session()
-S.headers["User-Agent"] = os.environ.get("SPORTFVG_UA", "SportFVG/1.0 (app non ufficiale di consultazione)")
+S = rete.Sessione()  # scripts/rete.py: tentativi, pause degli host che non rispondono, fonti consentite e robots.txt
 PAUSA = 1.0
 
 
@@ -432,8 +432,10 @@ def fip_get(params):
     attesa = FIP_PAUSA - (time.time() - _fip_t[0])
     if attesa > 0:
         time.sleep(attesa)
-    r = S.get(FIP_URL, params=params, timeout=60)
-    _fip_t[0] = time.time()
+    try:
+        r = S.get(FIP_URL, params=params)
+    finally:
+        _fip_t[0] = time.time()
     r.raise_for_status()
     return r.text
 
@@ -738,7 +740,7 @@ def scopri_minibasket(specs, oggi):
     return nuovi
 
 
-LIVE_GIORNI = 21       # giro rapido: gare passate senza risultato fino a 3 settimane fa (come GIORNI_LIVE di tempo_reale)
+LIVE_GIORNI = 75       # giro rapido: gare passate senza risultato fino a 75 giorni fa (come GIORNI_LIVE di tempo_reale; 21 fino alla 1.22): i risultati devono arrivare
 LIVE_RECENTI = 3       # giornate con gare finite negli ultimi 3 giorni: lette a ogni giro (ogni 15 minuti)
 LIVE_RILETTURA = 6     # ore: le giornate più vecchie (referto caricato tardi) si rileggono al massimo ogni 6 ore
 LIVE_MAX_VECCHIE = 40  # pagine "vecchie" al massimo per giro (le meno lette di recente prima): carico leggero
@@ -786,17 +788,23 @@ def risultati_fip(specs, cfg, live, oggi, adesso=None):
         if not voci:
             live["gironi"].pop("basket-" + slug, None)
     lista.sort(key=lambda x: (x[0], x[1], x[2], x[3]))
-    vecchie = 0
-    for prio, _, slug, gio, gg in lista:
-        if prio and vecchie >= LIVE_MAX_VECCHIE:
-            break
+    vecchie = sum(1 for x in lista if x[0])
+    if vecchie > LIVE_MAX_VECCHIE:
+        lista = [x for x in lista if not x[0]] + [x for x in lista if x[0]][:LIVE_MAX_VECCHIE]
+    conta = {"pagine": 0, "vecchie": 0, "nuovi": 0}
+
+    def leggi(voce):
+        prio, _, slug, gio, gg = voce
         p = portali[slug]
         ar, n = (1, gio) if gio <= p["andata"] else (0, gio - p["andata"])
         q = {k: v for k, v in p.items() if k not in ("andata", "ritorno", "nome", "uguali")}
         try:
-            html = fip_get({**q, "codice_ar": ar, "giornata": n}); pagine += 1; vecchie += prio
+            html = fip_get({**q, "codice_ar": ar, "giornata": n})
+        except (rete.HostGiu, rete.Scaduto):
+            raise  # rete.lavora la rimette in coda e prova le altre giornate
         except Exception as e:
-            print(f"  ! FIP {slug} giornata {gio}: {e}"); continue
+            print(f"  ! FIP {slug} giornata {gio}: {e}"); return
+        conta["pagine"] += 1; conta["vecchie"] += prio
         chiave = f"{slug}|{gio}"
         # l'ora di lettura serve solo alle giornate "vecchie" (rilette ogni LIVE_RILETTURA ore): per le recenti, lette a
         # ogni giro, non si scrive più (prima cambiava config/live.json a ogni giro: un commit e una pubblicazione di
@@ -819,16 +827,21 @@ def risultati_fip(specs, cfg, live, oggi, adesso=None):
             voci[f"gara:{g[0]}"] = {"r": f"{a}-{b}", "data": d or g[2], "omologata_portale": omo,
                                     "letto": ora.isoformat(timespec="minutes"),
                                     "fonte": f"{FIP_URL}?codice_campionato={q.get('codice_campionato')}&codice_girone={q.get('codice_girone')}"}
-            nuovi += 1
+            conta["nuovi"] += 1
             print(f"  {slug} gara {g[0]}: {g[4]} - {g[5]} {a}-{b} (da omologare)")
         if not voci:
             live["gironi"].pop("basket-" + slug, None)
+
+    rimaste = rete.lavora(lista, leggi, "giornate FIP")
+    pagine, vecchie, nuovi = conta["pagine"], conta["vecchie"], conta["nuovi"]
+    for _, _, slug, gio, _ in rimaste:  # non lette: al prossimo giro si rileggono subito anche se "vecchie"
+        letture.pop(f"{slug}|{gio}", None)
     # ricordo delle letture solo per le giornate che hanno ancora gare in attesa
     for k in list(letture):
         if k not in vive:
             del letture[k]
     print(f"FIP risultati: giornate da leggere {len(lista)} (recenti {sum(1 for x in lista if not x[0])}), "
-          f"pagine lette {pagine} (vecchie {vecchie}), risultati nuovi {nuovi}")
+          f"pagine lette {pagine} (vecchie {vecchie}), risultati nuovi {nuovi}, rimandate {len(rimaste)}")
     return pagine, nuovi
 
 

@@ -24,7 +24,7 @@ LIVE = os.path.join(ROOT, "config", "live.json")
 ROMA = ZoneInfo("Europe/Rome")
 # (giorno della settimana: 0 = lunedì) -> (inizio, fine) in ora italiana
 FASCE = {5: ("15:00", "23:30"), 6: ("15:00", "21:30"), **{d: ("20:00", "23:30") for d in range(5)}}
-GIORNI_LIVE = 21  # un provvisorio non confermato dopo 3 settimane viene tolto (gara sospesa, annullata...)
+GIORNI_LIVE = 75  # un provvisorio non confermato dopo 75 giorni viene tolto (gara sospesa, annullata...); 21 fino alla 1.22
 
 
 def adesso():

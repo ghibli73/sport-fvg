@@ -34,6 +34,7 @@ import requests
 from abbinamenti import applica_comuni  # scripts/abbinamenti.py
 from bs4 import BeautifulSoup
 import tempo_reale as TR  # scripts/tempo_reale.py
+import rete  # scripts/rete.py
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RIS = os.path.join(ROOT, "data", "risultati.json")
@@ -44,8 +45,7 @@ PAUSA = 1.5  # secondi tra le richieste: siamo ospiti dei portali federali
 MAX_SETTIMANE = 30   # lettura completa: al massimo 30 settimane dopo quella corrente
 SETTIMANE_VUOTE = 3  # ... e ci si ferma dopo 3 settimane di fila senza gare (la pausa di Natale dura meno)
 PROVA = "/tmp/risultati_prova.json"
-S = requests.Session()
-S.headers["User-Agent"] = UA
+S = rete.Sessione(UA)  # scripts/rete.py: tentativi, pause degli host che non rispondono, fonti consentite e robots.txt
 _cache = {}
 
 
@@ -53,7 +53,7 @@ def get(url, dump=False):
     if url in _cache:
         return _cache[url]
     time.sleep(PAUSA)
-    r = S.get(url, timeout=30)
+    r = S.get(url, timeout=(rete.CONNESSIONE, 30))
     r.raise_for_status()
     r.encoding = r.apparent_encoding or "utf-8"
     _cache[url] = r.text
@@ -227,6 +227,8 @@ def gare_comitato(cfg, oggi, dump, completo):
         try:
             gare = parse_gare(get(url_settimana(cfg, lunedi(oggi) + dt.timedelta(days=7 * k)), dump))
             lette += 1
+        except (rete.HostGiu, rete.Scaduto):
+            raise  # portale giù: niente risultato parziale in memoria, il girone torna in coda (rete.lavora)
         except Exception as e:
             print(f"   ! pagina gare ({k:+d} sett.): {e}")
             continue
@@ -402,9 +404,9 @@ def main():
     by = {g["gid"]: g for g in data}
     cfgs = json.load(open(CFG))["gironi"]
     errori = 0
-    for cfg in cfgs:
-        if not cfg.get("attivo", True) or (solo and cfg["slug"] != solo):
-            continue
+    stato = {"errori": 0}
+
+    def uno(cfg):
         gid = "pallavolo-" + cfg["slug"]
         g = by.get(gid)
         if g is None:
@@ -413,13 +415,22 @@ def main():
         g["fonte"] = f"https://{cfg['host']}/classifica.aspx?CId={cfg['cid']}"
         try:
             esito = aggiorna(g, cfg, oggi, dump, completo)
+        except (rete.HostGiu, rete.Scaduto):
+            print(f"{cfg['slug']}: portale non raggiungibile, girone rimesso in coda")
+            raise  # rete.lavora lo riprova dopo gli altri gironi, finché c'è tempo
         except Exception as e:
             esito = f"errore: {e}"
         if esito.startswith("ok") and gid not in by:
             data.append(g); by[gid] = g
         if not esito.startswith("ok"):
-            errori += 1
+            stato["errori"] += 1
         print(f"{cfg['slug']}: {esito}")
+
+    scelti = [c for c in cfgs if c.get("attivo", True) and not (solo and c["slug"] != solo)]
+    rimasti = rete.lavora(scelti, uno, "gironi")
+    errori = stato["errori"] + len(rimasti)
+    for c in rimasti:
+        print(f"{c['slug']}: rimandato (portale non raggiungibile): girone invariato, si riprende al prossimo giro")
     applica_comuni(data)  # comune delle squadre senza id (config/squadre_comune.json)
     from collections import Counter
     pv = [p for g in data if g.get("sport") == "pallavolo" for p in g.get("partite") or []]
@@ -430,7 +441,10 @@ def main():
         print("prova: data/risultati.json non modificato, risultato in", PROVA)
     print(f"gironi con problemi: {errori} su {len(cfgs)}")
     # il workflow fallisce solo se non è stato letto quasi nulla (probabile cambio del portale)
-    sys.exit(2 if cfgs and errori > 0.5 * len(cfgs) else 0)
+    # (i gironi rimandati perché il portale non risponde non contano: la sentinella rilancia l'aggiornamento più tardi)
+    if rimasti:
+        print(f"RIMANDATI {len(rimasti)} gironi: portali non raggiungibili")
+    sys.exit(2 if cfgs and stato["errori"] > 0.5 * len(cfgs) else 0)
 
 
 if __name__ == "__main__":

@@ -39,7 +39,7 @@ env:
 jobs:
   giro:
     runs-on: ubuntu-latest
-    timeout-minutes: 14
+    timeout-minutes: 20   # i passi di lettura hanno un tempo proprio (SPORTFVG_SCADENZA): il giro arriva sempre al salvataggio
     steps:
       - name: Fascia di gara?
         id: fascia
@@ -60,8 +60,7 @@ jobs:
           else
             echo "fuori fascia: nessuna lettura"; echo "via=false" >> "$GITHUB_OUTPUT"
           fi
-      - uses: actions/checkout@v4
-        if: steps.fascia.outputs.via == 'true' || steps.fascia.outputs.cu == 'true'
+      - uses: actions/checkout@v4   # sempre: serve anche alla sentinella (ultimo passo), fuori fascia compresa
       # una sola richiesta all'archivio LND (PDF degli ultimi 4 giorni): se c'è un Comunicato non ancora letto e pubblicato
       # dopo l'avvio dell'ultima "Aggiorna calcio", la avvia subito (invece di aspettare i cron 13:23/18:23 UTC, che GitHub
       # ritarda anche di ore). Mai più di un avvio per CU: dopo l'avvio quel CU è "prima" dell'ultima esecuzione.
@@ -98,11 +97,17 @@ jobs:
       # in prova gli script lavorano sulla copia del runner (nessun commit): così i tre sport si sommano come nel giro vero
       - name: Pallavolo (FIPAV, settimana corrente)
         if: steps.fascia.outputs.via == 'true' && (env.SOLO == '' || env.SOLO == 'pallavolo')
-        run: python scripts/volley.py --rapido
+        # motore di recupero (scripts/rete.py): un portale che non risponde va in pausa e i suoi gironi si riprovano
+        # dopo gli altri finché c'è tempo (4 minuti); quelli rimasti si riprendono al giro successivo
+        run: SPORTFVG_SCADENZA=$(( $(date +%s) + 240 )) python scripts/volley.py --rapido
+        timeout-minutes: 5
         continue-on-error: true
       - name: Basket (portale FIP, da omologare)
         if: steps.fascia.outputs.via == 'true' && (env.SOLO == '' || env.SOLO == 'basket')
-        run: python scripts/basket.py --rapido
+        # 14/12/2026: fip.it non rispondeva e ogni pagina aspettava 60 s, il giro è stato fermato dopo 14 minuti senza
+        # salvare nulla. Ora: connessione in 10 s, host in pausa dopo 3 errori, giornate rimesse in coda, al massimo 7 minuti
+        run: SPORTFVG_SCADENZA=$(( $(date +%s) + 420 )) python scripts/basket.py --rapido
+        timeout-minutes: 8
         continue-on-error: true
       - name: Calcio (Quadro gare LND, prima del Comunicato)
         # SOSPESO dal 29/11/2026 (calcio LND): togliere "false &&" per riattivare
@@ -135,7 +140,21 @@ jobs:
           cp data/risultati.json /tmp/risultati_prova.json
           python scripts/tempo_reale.py stato pallavolo basket calcio
           cat data/stato.json; git status --short | head -20
+      - name: Partite giocate ancora senza risultato (data/recupero.json)
+        if: steps.fascia.outputs.via == 'true' && env.PROVA != 'true'
+        run: python scripts/recupero.py mancanti
+        continue-on-error: true
       - name: Salva i dati aggiornati
         if: steps.fascia.outputs.via == 'true' && env.PROVA != 'true'
         run: |
           bash scripts/salva_dati.sh "Giro rapido: risultati $(date -u +'%Y-%m-%d %H:%M') UTC" "pallavolo basket calcio" data/ config/
+      # motore di recupero: rilancia i workflow saltati o in ritardo (cron di GitHub) e quelli falliti (attese
+      # crescenti), e avvia le vie alternative se una fonte veloce non ha risposto. Regole: config/recupero.json
+      - name: Sentinella (workflow in ritardo o falliti, vie alternative)
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          PR=""; case " $OPZIONI " in *" --prova "*) PR="--prova";; esac
+          python3 scripts/recupero.py sentinella $PR

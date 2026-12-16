@@ -1,0 +1,15 @@
+{
+  "_nota": "Regole della sentinella (scripts/recupero.py sentinella, ogni 15 minuti nel giro rapido). Per ogni workflow: ogni_ore = ore massime tra due esecuzioni (ore UTC; 'gara' vale nei giorni della settimana indicati, 0 = lunedì, tra da_ora e a_ora UTC); riprova_min = attesa dopo un fallimento, raddoppiata a ogni fallimento di fila (al massimo 8 ore). Intervalli un po' più larghi dei cron, così la sentinella interviene solo quando GitHub salta o ritarda un lancio. 'alternative': se nel giro rapido un host non ha mai risposto, avvia il workflow che legge la fonte alternativa (non più spesso di non_prima_di_ore).",
+  "workflow": {
+    "aggiorna-pallavolo.yml": {"ogni_ore": 15, "riprova_min": 60},
+    "aggiorna-basket.yml": {"ogni_ore": 19, "riprova_min": 60},
+    "aggiorna-nazionali.yml": {"ogni_ore": 26, "riprova_min": 60, "gara": {"giorni": [4, 5, 6, 0], "da_ora": 12, "a_ora": 23, "ogni_ore": 3}},
+    "aggiorna-calcio-libero.yml": {"ogni_ore": 26, "riprova_min": 120},
+    "aggiorna-agenda.yml": {"ogni_ore": 26, "riprova_min": 120},
+    "aggiorna-calcio.yml": {"ogni_ore": 12, "riprova_min": 60, "sospeso": true, "_nota": "calcio LND sospeso dal 29/11/2026"}
+  },
+  "alternative": [
+    {"se_giu": ["fip.it"], "avvia": "aggiorna-basket.yml", "non_prima_di_ore": 3,
+     "perche": "risultati omologati dai PDF del Comitato FIP FVG (friuliveneziagiulia.fip.it)"}
+  ]
+}

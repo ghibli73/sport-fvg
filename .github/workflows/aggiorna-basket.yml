@@ -54,7 +54,8 @@ jobs:
       - name: Calendari, variazioni (portale FIP) e omologazioni FIP
         run: |
           EXTRA=""; if [ "$NOTTE" = "true" ]; then EXTRA="--completo"; fi
-          python scripts/basket.py $OPZIONI $EXTRA
+          # motore di recupero (scripts/rete.py): portali che non rispondono in pausa e gironi riprovati fino alla scadenza
+          SPORTFVG_SCADENZA=$(( $(date +%s) + 2520 )) python scripts/basket.py $OPZIONI $EXTRA
       - name: Partite spostate (campo "variata") e rapporto
         run: python scripts/variazioni.py /tmp/risultati_prima.json "$OUT"
       - name: Controlli prima di pubblicare
@@ -76,3 +77,6 @@ jobs:
         if: env.PROVA != 'true'
         run: |
           bash scripts/salva_dati.sh "Basket: aggiornamento automatico $(date -u +'%Y-%m-%d %H:%M') UTC" "basket" data/ config/
+      - name: Fonti non raggiungibili? (se sì l'esecuzione risulta fallita e la sentinella la rilancia più tardi)
+        if: env.PROVA != 'true'
+        run: python scripts/recupero.py esito
