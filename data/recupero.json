@@ -1,11 +1,11 @@
 {
  "_nota": "Scritto da scripts/recupero.py mancanti: partite già giocate senza risultato e provvisori da verificare, con le fonti consentite da cui recuperarle (config/fonti.json).",
  "aggiornato": "2026-12-16",
- "totale": 541,
+ "totale": 537,
  "per_sport": {
   "basket": {
    "gironi": 38,
-   "partite": 146
+   "partite": 142
   },
   "bocce": {
    "gironi": 1,
@@ -287,7 +287,7 @@
    "sport": "basket",
    "girone": "Under 13 Maschile — girone PN A",
    "auto": "script",
-   "senza_risultato": 13,
+   "senza_risultato": 9,
    "dal": "2026-11-08",
    "partite": [
     {
@@ -295,24 +295,6 @@
      "casa": "Sistema BK Pordenone",
      "ospite": "Roraigrande Basket",
      "gara": 4531
-    },
-    {
-     "data": "2026-11-21",
-     "casa": "Roraigrande Basket",
-     "ospite": "Humus Basket",
-     "gara": 4538
-    },
-    {
-     "data": "2026-11-22",
-     "casa": "Basket Pasiano",
-     "ospite": "3 S Basket Cordenons",
-     "gara": 4539
-    },
-    {
-     "data": "2026-11-22",
-     "casa": "Sistema BK Pordenone",
-     "ospite": "Aviano Basket",
-     "gara": 4540
     },
     {
      "data": "2026-11-24",
@@ -343,12 +325,6 @@
      "casa": "Basket Pasiano",
      "ospite": "Nuovo Basket 2000",
      "gara": 4546
-    },
-    {
-     "data": "2026-12-10",
-     "casa": "Roraigrande Basket",
-     "ospite": "Basket Maniago",
-     "gara": 4549
     },
     {
      "data": "2026-12-12",
