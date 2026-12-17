@@ -1,7 +1,7 @@
 {
  "_nota": "Scritto da scripts/recupero.py mancanti: partite già giocate senza risultato e provvisori da verificare, con le fonti consentite da cui recuperarle (config/fonti.json).",
  "aggiornato": "2026-12-17",
- "totale": 545,
+ "totale": 544,
  "per_sport": {
   "basket": {
    "gironi": 38,
@@ -16,8 +16,8 @@
    "partite": 382
   },
   "pallamano": {
-   "gironi": 4,
-   "partite": 8
+   "gironi": 3,
+   "partite": 7
   }
  },
  "gironi": [
@@ -3832,23 +3832,6 @@
     }
    ],
    "fonte": "https://www.federhandball.it/campionati-territoriali/area-3/girone/under-18-maschile-area-3/calendario-e-risultati",
-   "alternative": []
-  },
-  {
-   "gid": "pallamano-serie-a-gold-maschile",
-   "sport": "pallamano",
-   "girone": "Serie A Gold maschile — girone unico",
-   "auto": "agente",
-   "senza_risultato": 1,
-   "dal": "2026-12-16",
-   "partite": [
-    {
-     "data": "2026-12-16",
-     "casa": "JUNIOR FASANO",
-     "ospite": "RAIMOND SASSARI"
-    }
-   ],
-   "fonte": "https://www.federhandball.it/campionati-nazionali/serie-a-gold/calendario-e-risultati",
    "alternative": []
   }
  ]
