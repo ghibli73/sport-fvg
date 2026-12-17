@@ -1,11 +1,11 @@
 {
  "_nota": "Scritto da scripts/recupero.py mancanti: partite già giocate senza risultato e provvisori da verificare, con le fonti consentite da cui recuperarle (config/fonti.json).",
- "aggiornato": "2026-12-16",
- "totale": 537,
+ "aggiornato": "2026-12-17",
+ "totale": 545,
  "per_sport": {
   "basket": {
    "gironi": 38,
-   "partite": 142
+   "partite": 147
   },
   "bocce": {
    "gironi": 1,
@@ -13,11 +13,11 @@
   },
   "calcio": {
    "gironi": 26,
-   "partite": 380
+   "partite": 382
   },
   "pallamano": {
-   "gironi": 3,
-   "partite": 7
+   "gironi": 4,
+   "partite": 8
   }
  },
  "gironi": [
@@ -48,7 +48,7 @@
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
    ],
-   "fermo_da_giorni": 12
+   "fermo_da_giorni": 13
   },
   {
    "gid": "basket-u19-gold-b",
@@ -71,7 +71,7 @@
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
    ],
-   "fermo_da_giorni": 12
+   "fermo_da_giorni": 13
   },
   {
    "gid": "basket-serie-c-femminile",
@@ -128,7 +128,7 @@
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
    ],
-   "fermo_da_giorni": 26
+   "fermo_da_giorni": 27
   },
   {
    "gid": "basket-u19-regionale-pn-b",
@@ -223,7 +223,7 @@
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
    ],
-   "fermo_da_giorni": 26
+   "fermo_da_giorni": 27
   },
   {
    "gid": "basket-dr3-go-ts",
@@ -280,7 +280,7 @@
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
    ],
-   "fermo_da_giorni": 26
+   "fermo_da_giorni": 27
   },
   {
    "gid": "basket-u13-pn-a",
@@ -351,7 +351,7 @@
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
    ],
-   "fermo_da_giorni": 26
+   "fermo_da_giorni": 27
   },
   {
    "gid": "basket-u13-go-ts-a",
@@ -380,7 +380,7 @@
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
    ],
-   "fermo_da_giorni": 26
+   "fermo_da_giorni": 27
   },
   {
    "gid": "basket-u15-femminile",
@@ -409,14 +409,14 @@
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
    ],
-   "fermo_da_giorni": 26
+   "fermo_da_giorni": 27
   },
   {
    "gid": "basket-u13-ud-a",
    "sport": "basket",
    "girone": "Under 13 Maschile — girone UD A",
    "auto": "script",
-   "senza_risultato": 10,
+   "senza_risultato": 11,
    "dal": "2026-11-12",
    "partite": [
     {
@@ -478,6 +478,12 @@
      "casa": "PALLACANESTRO FELETTO",
      "ospite": "SPORT SYSTEM",
      "gara": 4684
+    },
+    {
+     "data": "2026-12-16",
+     "casa": "PALL. CODROIPESE 'A'",
+     "ospite": "PALL. CODROIPESE '2015'",
+     "gara": 4686
     }
    ],
    "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-168-GIUDICE-063-Omologazione-gare-U13M-N.2.pdf",
@@ -486,7 +492,7 @@
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
    ],
-   "fermo_da_giorni": 26
+   "fermo_da_giorni": 27
   },
   {
    "gid": "basket-esordienti-ud-b",
@@ -575,7 +581,7 @@
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
    ],
-   "fermo_da_giorni": 14
+   "fermo_da_giorni": 15
   },
   {
    "gid": "basket-u17-regionale-go-ts",
@@ -619,7 +625,7 @@
      "data_provvisorio": "2026-12-09"
     }
    ],
-   "fermo_da_giorni": 26
+   "fermo_da_giorni": 27
   },
   {
    "gid": "basket-u13-femminile-go-ts",
@@ -654,14 +660,14 @@
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
    ],
-   "fermo_da_giorni": 26
+   "fermo_da_giorni": 27
   },
   {
    "gid": "basket-esordienti-go",
    "sport": "basket",
    "girone": "Trofeo Esordienti Under 12 — girone GO",
    "auto": "script",
-   "senza_risultato": 11,
+   "senza_risultato": 12,
    "dal": "2026-11-17",
    "partite": [
     {
@@ -729,6 +735,12 @@
      "casa": "PALLACANESTRO GRADO",
      "ospite": "LEONCINO M",
      "gara": 5324
+    },
+    {
+     "data": "2026-12-16",
+     "casa": "Ronchi Basket Club",
+     "ospite": "BABY FALCONS A.S.D.",
+     "gara": 5322
     }
    ],
    "fonte": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=RFR&comitato_codice=RFR&sesso=M&codice_campionato=ES&codice_fase=2&codice_girone=87023",
@@ -759,14 +771,14 @@
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
    ],
-   "fermo_da_giorni": 12
+   "fermo_da_giorni": 13
   },
   {
    "gid": "basket-u13-pn-b",
    "sport": "basket",
    "girone": "Under 13 Maschile — girone PN B",
    "auto": "script",
-   "senza_risultato": 3,
+   "senza_risultato": 4,
    "dal": "2026-11-18",
    "partite": [
     {
@@ -786,6 +798,12 @@
      "casa": "Balonsesto",
      "ospite": "Pol. Casarsa",
      "gara": 4614
+    },
+    {
+     "data": "2026-12-16",
+     "casa": "Libertas Fiume Veneto",
+     "ospite": "Polisportiva Concordia",
+     "gara": 4621
     }
    ],
    "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-168-GIUDICE-063-Omologazione-gare-U13M-N.2.pdf",
@@ -794,7 +812,7 @@
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
    ],
-   "fermo_da_giorni": 26
+   "fermo_da_giorni": 27
   },
   {
    "gid": "basket-esordienti-ud-a",
@@ -847,7 +865,7 @@
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
    ],
-   "fermo_da_giorni": 14
+   "fermo_da_giorni": 15
   },
   {
    "gid": "basket-esordienti-pn-d",
@@ -986,7 +1004,7 @@
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
    ],
-   "fermo_da_giorni": 26
+   "fermo_da_giorni": 27
   },
   {
    "gid": "basket-u15-gold",
@@ -1021,7 +1039,7 @@
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
    ],
-   "fermo_da_giorni": 12
+   "fermo_da_giorni": 13
   },
   {
    "gid": "basket-u19-regionale-pn-a",
@@ -1086,7 +1104,7 @@
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
    ],
-   "fermo_da_giorni": 26
+   "fermo_da_giorni": 27
   },
   {
    "gid": "basket-esordienti-pn-a",
@@ -1253,7 +1271,7 @@
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
    ],
-   "fermo_da_giorni": 26
+   "fermo_da_giorni": 27
   },
   {
    "gid": "basket-u15-regionale-go-ts",
@@ -1276,7 +1294,7 @@
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
    ],
-   "fermo_da_giorni": 26
+   "fermo_da_giorni": 27
   },
   {
    "gid": "basket-dr1-est",
@@ -1305,7 +1323,7 @@
    "sport": "basket",
    "girone": "Under 13 Maschile — girone GO/TS B",
    "auto": "script",
-   "senza_risultato": 1,
+   "senza_risultato": 2,
    "dal": "2026-12-05",
    "partite": [
     {
@@ -1313,6 +1331,12 @@
      "casa": "SERVOLANA",
      "ospite": "BASKETRIESTE",
      "gara": 4491
+    },
+    {
+     "data": "2026-12-16",
+     "casa": "SAN VITO TRIESTE",
+     "ospite": "SERVOLANA",
+     "gara": 4495
     }
    ],
    "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-168-GIUDICE-063-Omologazione-gare-U13M-N.2.pdf",
@@ -1321,7 +1345,7 @@
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
    ],
-   "fermo_da_giorni": 26
+   "fermo_da_giorni": 27
   },
   {
    "gid": "basket-u15-regionale-pn",
@@ -1356,7 +1380,7 @@
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
    ],
-   "fermo_da_giorni": 26
+   "fermo_da_giorni": 27
   },
   {
    "gid": "basket-dr2-pn",
@@ -1467,14 +1491,14 @@
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
    ],
-   "fermo_da_giorni": 12
+   "fermo_da_giorni": 13
   },
   {
    "gid": "basket-esordienti-f-ud",
    "sport": "basket",
    "girone": "Esordienti femminile Under 12 — girone UD",
    "auto": "script",
-   "senza_risultato": 1,
+   "senza_risultato": 2,
    "dal": "2026-12-13",
    "partite": [
     {
@@ -1482,6 +1506,12 @@
      "casa": "ASD POL. LIBERTAS CUSSIGNACCO",
      "ospite": "POL. LIBERTAS ASD ACLI",
      "gara": 5490
+    },
+    {
+     "data": "2026-12-16",
+     "casa": "APU NEXT GEN S.S.D. A R.L.",
+     "ospite": "POL. LIBERTAS ASD ACLI",
+     "gara": 5491
     }
    ],
    "fonte": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=RFR&comitato_codice=RFR&sesso=F&codice_campionato=TFE&codice_fase=1&codice_girone=87027",
@@ -1490,7 +1520,7 @@
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
    ],
-   "fermo_da_giorni": 20
+   "fermo_da_giorni": 21
   },
   {
    "gid": "basket-serie-c-girone-d",
@@ -1565,7 +1595,7 @@
    ],
    "fonte": "https://www.federbocce.it/attivit%C3%A0-sportiva/classifiche/fibcampionato/2027%7C322534%7CVolo%7C1.html ; giornata 2: https://www.federbocce.it/attivit%C3%A0-sportiva/classifiche/fibcampionato/2027%7C322534%7CVolo%7C2.html ; calendario: https://www.federbocce.it/attivit%C3%A0-sportiva/classifiche/fibcalendario.html?id_comp=322534&g=1",
    "alternative": [],
-   "fermo_da_giorni": 24
+   "fermo_da_giorni": 25
   },
   {
    "gid": "calcio-eccellenza-a",
@@ -1730,7 +1760,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 21,
+   "fermo_da_giorni": 22,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -1751,7 +1781,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 20,
+   "fermo_da_giorni": 21,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -1782,7 +1812,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 20,
+   "fermo_da_giorni": 21,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -1948,7 +1978,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 21,
+   "fermo_da_giorni": 22,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -2114,7 +2144,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 19,
+   "fermo_da_giorni": 20,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -2140,7 +2170,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 20,
+   "fermo_da_giorni": 21,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -2171,7 +2201,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 20,
+   "fermo_da_giorni": 21,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -2192,7 +2222,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 20,
+   "fermo_da_giorni": 21,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -2218,7 +2248,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 20,
+   "fermo_da_giorni": 21,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -2384,7 +2414,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 19,
+   "fermo_da_giorni": 20,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -2550,7 +2580,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 21,
+   "fermo_da_giorni": 22,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -2571,7 +2601,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 20,
+   "fermo_da_giorni": 21,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -2602,7 +2632,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 20,
+   "fermo_da_giorni": 21,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -2610,7 +2640,7 @@
    "sport": "calcio",
    "girone": "Prima Categoria — girone A",
    "auto": "lnd",
-   "senza_risultato": 36,
+   "senza_risultato": 38,
    "dal": "2026-11-29",
    "partite": [
     {
@@ -2768,7 +2798,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 21,
+   "fermo_da_giorni": 22,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -2889,7 +2919,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 20,
+   "fermo_da_giorni": 21,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -2980,7 +3010,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 20,
+   "fermo_da_giorni": 21,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -3106,7 +3136,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 20,
+   "fermo_da_giorni": 21,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -3162,7 +3192,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 20,
+   "fermo_da_giorni": 21,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -3183,7 +3213,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 20,
+   "fermo_da_giorni": 21,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -3204,7 +3234,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 20,
+   "fermo_da_giorni": 21,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -3230,7 +3260,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 20,
+   "fermo_da_giorni": 21,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -3251,7 +3281,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 20,
+   "fermo_da_giorni": 21,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -3392,7 +3422,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 19,
+   "fermo_da_giorni": 20,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -3557,7 +3587,7 @@
      "data_provvisorio": "2026-11-25"
     }
    ],
-   "fermo_da_giorni": 19,
+   "fermo_da_giorni": 20,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -3707,7 +3737,7 @@
      "data_provvisorio": "2026-11-25"
     }
    ],
-   "fermo_da_giorni": 19,
+   "fermo_da_giorni": 20,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -3728,7 +3758,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 20,
+   "fermo_da_giorni": 21,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -3757,7 +3787,7 @@
    ],
    "fonte": "https://www.federhandball.it/campionati-territoriali/area-3/girone/under-14-maschile-area-3-girone-c/calendario-e-risultati",
    "alternative": [],
-   "fermo_da_giorni": 24
+   "fermo_da_giorni": 25
   },
   {
    "gid": "pallamano-u16-maschile-area-3-girone-c",
@@ -3785,7 +3815,7 @@
    ],
    "fonte": "https://www.federhandball.it/campionati-territoriali/area-3/girone/under-16-maschile-area-3-girone-c/classifica",
    "alternative": [],
-   "fermo_da_giorni": 24
+   "fermo_da_giorni": 25
   },
   {
    "gid": "pallamano-u18-maschile-area-3",
@@ -3802,6 +3832,23 @@
     }
    ],
    "fonte": "https://www.federhandball.it/campionati-territoriali/area-3/girone/under-18-maschile-area-3/calendario-e-risultati",
+   "alternative": []
+  },
+  {
+   "gid": "pallamano-serie-a-gold-maschile",
+   "sport": "pallamano",
+   "girone": "Serie A Gold maschile — girone unico",
+   "auto": "agente",
+   "senza_risultato": 1,
+   "dal": "2026-12-16",
+   "partite": [
+    {
+     "data": "2026-12-16",
+     "casa": "JUNIOR FASANO",
+     "ospite": "RAIMOND SASSARI"
+    }
+   ],
+   "fonte": "https://www.federhandball.it/campionati-nazionali/serie-a-gold/calendario-e-risultati",
    "alternative": []
   }
  ]
