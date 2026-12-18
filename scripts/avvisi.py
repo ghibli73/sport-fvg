@@ -9,8 +9,9 @@ sull'argomento pubblico di ciascuna delle due società: https://ntfy.sh/zuin-fvg
 
 - titolo "Casa 3-1 Ospite", testo = nome del girone, Click -> pagina del girone, Tags "trophy";
 - al massimo MAX_AVVISI per esecuzione, pausa PAUSA secondi tra un invio e l'altro;
-- solo partite che prima esistevano senza risultato, oppure nuove con data negli ultimi GIORNI_NUOVE
-  giorni (un girone aggiunto per la prima volta non deve mandare decine di avvisi vecchi);
+- solo partite giocate negli ultimi GIORNI_NUOVE giorni, che prima esistevano senza risultato oppure
+  sono nuove (un girone aggiunto per la prima volta o i risultati di giornate passate recuperati in
+  ritardo non devono mandare decine di avvisi vecchi);
 - nessun avviso se la variabile SILENZIOSO è "true" (input del lancio manuale) o con --prova
   (stampa soltanto);
 - partite spostate: se una partita non ancora giocata cambia data o ora e la data (nuova o vecchia) cade
@@ -74,10 +75,13 @@ def nuovi_risultati(prima, dopo, oggi):
             if not x.get("risultato"):
                 continue
             v = vecchie.get(chiave(g, x))
-            if v is not None:
-                if v.get("risultato"):
-                    continue
-            elif not (x.get("data") or "") >= dal:
+            if v is not None and v.get("risultato"):
+                continue
+            # anche per le partite già presenti: un risultato recuperato in ritardo (giornate passate)
+            # non è più una notizia e una raffica di avvisi vecchi fa rispondere 429 a ntfy
+            if x.get("data") and x["data"] < dal:
+                continue
+            if v is None and not x.get("data"):
                 continue
             out.append((g, x))
     return out
