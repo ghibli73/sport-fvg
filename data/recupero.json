@@ -1,7 +1,7 @@
 {
  "_nota": "Scritto da scripts/recupero.py mancanti: partite già giocate senza risultato e provvisori da verificare, con le fonti consentite da cui recuperarle (config/fonti.json).",
  "aggiornato": "2026-12-19",
- "totale": 543,
+ "totale": 541,
  "per_sport": {
   "basket": {
    "gironi": 39,
@@ -12,8 +12,8 @@
    "partite": 8
   },
   "calcio": {
-   "gironi": 27,
-   "partite": 384
+   "gironi": 26,
+   "partite": 382
   },
   "pallamano": {
    "gironi": 3,
@@ -3778,30 +3778,6 @@
    ],
    "fermo_da_giorni": 23,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
-  },
-  {
-   "gid": "calcio-naz-serie-a",
-   "sport": "calcio",
-   "girone": "Serie A — girone unico",
-   "auto": "libero",
-   "senza_risultato": 2,
-   "dal": "2026-12-18",
-   "partite": [
-    {
-     "data": "2026-12-18",
-     "casa": "Frosinone",
-     "ospite": "Lazio"
-    },
-    {
-     "data": "2026-12-18",
-     "casa": "Lecce",
-     "ospite": "Inter"
-    }
-   ],
-   "fonte": "https://it.wikipedia.org/wiki/Serie_A_2026-2027",
-   "alternative": [
-    "Wikipedia in italiano (API MediaWiki)"
-   ]
   },
   {
    "gid": "pallamano-u14-maschile-area-3-girone-c",
