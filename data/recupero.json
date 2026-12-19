@@ -1,11 +1,11 @@
 {
  "_nota": "Scritto da scripts/recupero.py mancanti: partite già giocate senza risultato e provvisori da verificare, con le fonti consentite da cui recuperarle (config/fonti.json).",
  "aggiornato": "2026-12-19",
- "totale": 541,
+ "totale": 540,
  "per_sport": {
   "basket": {
    "gironi": 39,
-   "partite": 144
+   "partite": 143
   },
   "bocce": {
    "gironi": 1,
@@ -1278,7 +1278,7 @@
    "sport": "basket",
    "girone": "Under 13 Maschile — girone GO/TS B",
    "auto": "script",
-   "senza_risultato": 2,
+   "senza_risultato": 1,
    "dal": "2026-12-05",
    "partite": [
     {
@@ -1286,12 +1286,6 @@
      "casa": "SERVOLANA",
      "ospite": "BASKETRIESTE",
      "gara": 4491
-    },
-    {
-     "data": "2026-12-18",
-     "casa": "S.S. SD KONTOVEL",
-     "ospite": "AKK BOR BASKET",
-     "gara": 4486
     }
    ],
    "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-168-GIUDICE-063-Omologazione-gare-U13M-N.2.pdf",
