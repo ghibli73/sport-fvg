@@ -1,11 +1,11 @@
 {
  "_nota": "Scritto da scripts/recupero.py mancanti: partite già giocate senza risultato e provvisori da verificare, con le fonti consentite da cui recuperarle (config/fonti.json).",
  "aggiornato": "2026-12-19",
- "totale": 544,
+ "totale": 543,
  "per_sport": {
   "basket": {
    "gironi": 39,
-   "partite": 145
+   "partite": 144
   },
   "bocce": {
    "gironi": 1,
@@ -406,7 +406,7 @@
    "sport": "basket",
    "girone": "Under 13 Maschile — girone UD A",
    "auto": "script",
-   "senza_risultato": 8,
+   "senza_risultato": 7,
    "dal": "2026-11-12",
    "partite": [
     {
@@ -432,12 +432,6 @@
      "casa": "PALL. CODROIPESE 'A'",
      "ospite": "SPORT SYSTEM",
      "gara": 4678
-    },
-    {
-     "data": "2026-12-05",
-     "casa": "BASKET PERTEOLE",
-     "ospite": "COLLINARE BASKET",
-     "gara": 4683
     },
     {
      "data": "2026-12-05",
