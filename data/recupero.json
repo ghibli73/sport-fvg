@@ -4,7 +4,7 @@
  "totale": 547,
  "per_sport": {
   "basket": {
-   "gironi": 38,
+   "gironi": 39,
    "partite": 150
   },
   "bocce": {
@@ -1565,6 +1565,30 @@
     "FIP - Comitato Veneto (B Interregionale)"
    ],
    "fermo_da_giorni": 14
+  },
+  {
+   "gid": "basket-dr2-go-ts",
+   "sport": "basket",
+   "girone": "Divisione Regionale 2 — girone GO/TS",
+   "auto": "script",
+   "senza_risultato": 0,
+   "dal": "",
+   "partite": [],
+   "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/12/CU-205-GIUDICE-093-Omologazione-gare-DR2-N.7.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ],
+   "da_verificare": [
+    {
+     "data": "2026-12-11",
+     "casa": "Athletismo",
+     "ospite": "Nuova Basket Isonzo",
+     "risultato": "59-65",
+     "data_provvisorio": "2026-12-18"
+    }
+   ]
   },
   {
    "gid": "bocce-volo-serie-b-girone-5-est",

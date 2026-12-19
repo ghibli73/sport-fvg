@@ -25,19 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:basket-dr3-pn-6ebaf1a1@zuin-fvg
-DTSTAMP:20261209T000000Z
-DTSTART;TZID=Europe/Rome:20261118T213000
-DTEND;TZID=Europe/Rome:20261118T233000
-SUMMARY:BASKET PASIANO 'B' 52-55 TORRE BASKET 'B' (Divisione Regionale 3 
- — girone PN)
-LOCATION:Palazzetto "Roberto Marson"\, Pasiano di Pordenone
-DESCRIPTION:Divisione Regionale 3 — girone PN\n4ª giornata\nDati non uff
- iciali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-ba
- sket-dr3-pn
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-dr3-pn
-END:VEVENT
-BEGIN:VEVENT
 UID:basket-dr2-pn-e751c870@zuin-fvg
 DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Rome:20261120T203000
@@ -168,25 +155,12 @@ DESCRIPTION:Divisione Regionale 2 — girone PN\n9ª giornata\nDati non uff
 URL:https://ghibli73.github.io/sport-fvg/#g-basket-dr2-pn
 END:VEVENT
 BEGIN:VEVENT
-UID:basket-dr3-pn-77e2033d@zuin-fvg
-DTSTAMP:20261209T000000Z
-DTSTART;TZID=Europe/Rome:20261218T201500
-DTEND;TZID=Europe/Rome:20261218T221500
-SUMMARY:BVO ANNONE – BASKET PASIANO 'B' (Divisione Regionale 3 — girone
-  PN)
-LOCATION:Palazzetto Dello Sport\, Annone Veneto
-DESCRIPTION:Divisione Regionale 3 — girone PN\n9ª giornata\nDati non uff
- iciali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-ba
- sket-dr3-pn
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-dr3-pn
-END:VEVENT
-BEGIN:VEVENT
 UID:basket-dr2-pn-d409ec04@zuin-fvg
 DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Rome:20261218T211500
 DTEND;TZID=Europe/Rome:20261218T231500
-SUMMARY:Basket Pasiano – Aviano Basket (Divisione Regionale 2 — girone 
- PN)
+SUMMARY:Basket Pasiano 102-94 Aviano Basket (Divisione Regionale 2 — giro
+ ne PN)
 LOCATION:Palazzetto 'Roberto Marson'\, Pasiano Di Pordenone
 DESCRIPTION:Divisione Regionale 2 — girone PN\n10ª giornata\nDati non uf
  ficiali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-b
