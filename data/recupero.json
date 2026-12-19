@@ -1,11 +1,11 @@
 {
  "_nota": "Scritto da scripts/recupero.py mancanti: partite già giocate senza risultato e provvisori da verificare, con le fonti consentite da cui recuperarle (config/fonti.json).",
  "aggiornato": "2026-12-19",
- "totale": 540,
+ "totale": 539,
  "per_sport": {
   "basket": {
    "gironi": 39,
-   "partite": 143
+   "partite": 142
   },
   "bocce": {
    "gironi": 1,
@@ -1364,7 +1364,7 @@
    "sport": "basket",
    "girone": "Divisione Regionale 2 — girone UD",
    "auto": "script",
-   "senza_risultato": 3,
+   "senza_risultato": 2,
    "dal": "2026-12-11",
    "partite": [
     {
@@ -1378,12 +1378,6 @@
      "casa": "Danieli Sporting Club",
      "ospite": "Pall. Laipacco",
      "gara": 2599
-    },
-    {
-     "data": "2026-12-18",
-     "casa": "S.I.L. Pallacanestro Lignano",
-     "ospite": "Olympia Rivignano",
-     "gara": 2601
     }
    ],
    "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/12/CU-205-GIUDICE-093-Omologazione-gare-DR2-N.7.pdf",
