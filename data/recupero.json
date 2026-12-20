@@ -1,7 +1,7 @@
 {
  "_nota": "Scritto da scripts/recupero.py mancanti: partite già giocate senza risultato e provvisori da verificare, con le fonti consentite da cui recuperarle (config/fonti.json).",
  "aggiornato": "2026-12-20",
- "totale": 589,
+ "totale": 578,
  "per_sport": {
   "basket": {
    "gironi": 39,
@@ -16,8 +16,8 @@
    "partite": 410
   },
   "pallamano": {
-   "gironi": 5,
-   "partite": 17
+   "gironi": 2,
+   "partite": 6
   },
   "pallavolo": {
    "gironi": 1,
@@ -3892,97 +3892,6 @@
    "fonte": "https://www.federhandball.it/campionati-territoriali/area-3/girone/under-16-maschile-area-3-girone-c/classifica",
    "alternative": [],
    "fermo_da_giorni": 28
-  },
-  {
-   "gid": "pallamano-u18-maschile-area-3",
-   "sport": "pallamano",
-   "girone": "Under 18 maschile Area 3 — girone unico",
-   "auto": "agente",
-   "senza_risultato": 2,
-   "dal": "2026-12-13",
-   "partite": [
-    {
-     "data": "2026-12-13",
-     "casa": "SAN VITO MARANO",
-     "ospite": "PALLAMANO TRIESTE 1970 SSD"
-    },
-    {
-     "data": "2026-12-19",
-     "casa": "HANDBALL VICENTINA ARANCIONE",
-     "ospite": "HANDBALL VICENTINA NERA"
-    }
-   ],
-   "fonte": "https://www.federhandball.it/campionati-territoriali/area-3/girone/under-18-maschile-area-3/calendario-e-risultati",
-   "alternative": []
-  },
-  {
-   "gid": "pallamano-serie-a-gold-maschile",
-   "sport": "pallamano",
-   "girone": "Serie A Gold maschile — girone unico",
-   "auto": "agente",
-   "senza_risultato": 7,
-   "dal": "2026-12-19",
-   "partite": [
-    {
-     "data": "2026-12-19",
-     "casa": "MACAGI CINGOLI",
-     "ospite": "RAIMOND SASSARI"
-    },
-    {
-     "data": "2026-12-19",
-     "casa": "TEAMNETWORK ALBATRO SIRACUSA",
-     "ospite": "PUBLIESSE CHIARAVALLE"
-    },
-    {
-     "data": "2026-12-19",
-     "casa": "METELLI COLOGNE",
-     "ospite": "ORLANDO HAENNA"
-    },
-    {
-     "data": "2026-12-19",
-     "casa": "SSV BOZEN LOACKER VOLKSBANK",
-     "ospite": "SALUMIFICIO RIVA MOLTENO"
-    },
-    {
-     "data": "2026-12-19",
-     "casa": "PROGER CASSANO MAGNAGO",
-     "ospite": "CONVERSANO"
-    },
-    {
-     "data": "2026-12-19",
-     "casa": "BLACK DEVILS MERAN ALPERIA",
-     "ospite": "TRIESTE"
-    },
-    {
-     "data": "2026-12-19",
-     "casa": "JUNIOR FASANO",
-     "ospite": "PRESSANO"
-    }
-   ],
-   "fonte": "https://www.federhandball.it/campionati-nazionali/serie-a-gold/calendario-e-risultati",
-   "alternative": []
-  },
-  {
-   "gid": "pallamano-serie-b-maschile-area-3",
-   "sport": "pallamano",
-   "girone": "Serie B maschile Area 3 (Veneto–FVG)",
-   "auto": "agente",
-   "senza_risultato": 2,
-   "dal": "2026-12-19",
-   "partite": [
-    {
-     "data": "2026-12-19",
-     "casa": "Jolly Campoformido",
-     "ospite": "Pallamano B. Cellini"
-    },
-    {
-     "data": "2026-12-19",
-     "casa": "UISP Arcobaleno",
-     "ospite": "Handball Malo"
-    }
-   ],
-   "fonte": "https://www.federhandball.it/campionati-territoriali/area-3/girone/serie-b-maschile-area-3/calendario-e-risultati",
-   "alternative": []
   },
   {
    "gid": "pallavolo-prima-divisione-maschile-ud",
