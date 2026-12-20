@@ -25,32 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:basket-u13-femminile-pn-ud-0e2fd2fd@zuin-fvg
-DTSTAMP:20261120T000000Z
-DTSTART;TZID=Europe/Rome:20261119T183000
-DTEND;TZID=Europe/Rome:20261119T203000
-SUMMARY:APU NEXT GEN 64-50 POL. LIBERTAS ACLI (Under 13 Femminile — giron
- e PN/UD (prima fase))
-LOCATION:Palestra Sc. 'Marconi'\, Udine
-DESCRIPTION:Under 13 Femminile — girone PN/UD (prima fase)\n5ª giornata\
- nDati non ufficiali: fa fede la federazione. https://ghibli73.github.io/sp
- ort-fvg/#g-basket-u13-femminile-pn-ud
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-u13-femminile-pn-ud
-END:VEVENT
-BEGIN:VEVENT
-UID:basket-u15-eccellenza-d1e4f495@zuin-fvg
-DTSTAMP:20261112T000000Z
-DTSTART;TZID=Europe/Rome:20261119T194500
-DTEND;TZID=Europe/Rome:20261119T214500
-SUMMARY:APU Next Gen 127-56 Dinamo Gorizia (Under 15 Maschile Eccellenza 
- — girone unico)
-LOCATION:Palasport 'Primo Carnera'\, Udine
-DESCRIPTION:Under 15 Maschile Eccellenza — girone unico\n8ª giornata\nDa
- ti non ufficiali: fa fede la federazione. https://ghibli73.github.io/sport
- -fvg/#g-basket-u15-eccellenza
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-u15-eccellenza
-END:VEVENT
-BEGIN:VEVENT
 UID:basket-u17-regionale-ud-1626d192@zuin-fvg
 DTSTAMP:20261120T000000Z
 DTSTART;TZID=Europe/Rome:20261120T183000
@@ -660,19 +634,6 @@ DESCRIPTION:Under 14 Maschile Regionale — girone GO/TS/UD\n8ª giornata\n
 URL:https://ghibli73.github.io/sport-fvg/#g-basket-u14-regionale-go-ts-ud
 END:VEVENT
 BEGIN:VEVENT
-UID:basket-u15-femminile-baffd4cb@zuin-fvg
-DTSTAMP:20261120T000000Z
-DTSTART;TZID=Europe/Rome:20261219T170000
-DTEND;TZID=Europe/Rome:20261219T190000
-SUMMARY:APU Next Gen – Polisportiva Concordia (Under 15 Femminile — gir
- one unico)
-LOCATION:Palazzetto 'M. Benedetti'\, Udine
-DESCRIPTION:Under 15 Femminile — girone unico\n7ª giornata\nDati non uff
- iciali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-ba
- sket-u15-femminile
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-u15-femminile
-END:VEVENT
-BEGIN:VEVENT
 UID:basket-u15-regionale-ud-6eaae2c7@zuin-fvg
 DTSTAMP:20261120T000000Z
 DTSTART;TZID=Europe/Rome:20261219T180000
@@ -684,19 +645,6 @@ DESCRIPTION:Under 15 Maschile Regionale — girone UD\n9ª giornata\nDati n
  on ufficiali: fa fede la federazione. https://ghibli73.github.io/sport-fvg
  /#g-basket-u15-regionale-ud
 URL:https://ghibli73.github.io/sport-fvg/#g-basket-u15-regionale-ud
-END:VEVENT
-BEGIN:VEVENT
-UID:basket-serie-c-femminile-15dc4b40@zuin-fvg
-DTSTAMP:20261209T000000Z
-DTSTART;TZID=Europe/Rome:20261219T183000
-DTEND;TZID=Europe/Rome:20261219T203000
-SUMMARY:WIS 1963 Woman Spilimbergo – APU Next Gen (Serie C femminile — 
- girone unico (prima fase))
-LOCATION:Palazzeto Dello Sport\, Spilimbergo
-DESCRIPTION:Serie C femminile — girone unico (prima fase)\n9ª giornata\n
- Dati non ufficiali: fa fede la federazione. https://ghibli73.github.io/spo
- rt-fvg/#g-basket-serie-c-femminile
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-serie-c-femminile
 END:VEVENT
 BEGIN:VEVENT
 UID:basket-u13-ud-b-b640576b@zuin-fvg
