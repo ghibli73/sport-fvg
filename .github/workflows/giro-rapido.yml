@@ -126,6 +126,7 @@ jobs:
           if [ "$PROVA" = "true" ]; then python scripts/avvisi.py /tmp/risultati_prima.json data/risultati.json --prova
           else python scripts/avvisi.py /tmp/risultati_prima.json data/risultati.json; fi
         continue-on-error: true
+        timeout-minutes: 5   # 19/12: due giri fermi qui oltre 14 min e annullati senza salvare; così si arriva sempre al salvataggio
         env:
           SILENZIOSO: ${{ github.event.inputs.silenzioso }}
       - name: Calendari e widget (solo se i dati sono cambiati)

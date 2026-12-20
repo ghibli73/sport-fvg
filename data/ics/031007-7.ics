@@ -25,19 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:basket-u15-eccellenza-d1e4f495@zuin-fvg
-DTSTAMP:20261112T000000Z
-DTSTART;TZID=Europe/Rome:20261119T194500
-DTEND;TZID=Europe/Rome:20261119T214500
-SUMMARY:APU Next Gen 127-56 Dinamo Gorizia (Under 15 Maschile Eccellenza 
- — girone unico)
-LOCATION:Palasport 'Primo Carnera'\, Udine
-DESCRIPTION:Under 15 Maschile Eccellenza — girone unico\n8ª giornata\nDa
- ti non ufficiali: fa fede la federazione. https://ghibli73.github.io/sport
- -fvg/#g-basket-u15-eccellenza
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-u15-eccellenza
-END:VEVENT
-BEGIN:VEVENT
 UID:basket-esordienti-go-6b24b0c7@zuin-fvg
 DTSTAMP:20261210T000000Z
 DTSTART;TZID=Europe/Rome:20261121T120000
@@ -402,25 +389,12 @@ DESCRIPTION:Under 14 Maschile Gold — girone B (prima fase)\n9ª giornata\
 URL:https://ghibli73.github.io/sport-fvg/#g-basket-u14-gold-b
 END:VEVENT
 BEGIN:VEVENT
-UID:basket-esordienti-go-2b400733@zuin-fvg
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=Europe/Rome:20261219T110000
-DTEND;TZID=Europe/Rome:20261219T130000
-SUMMARY:DINAMO GORIZIA – ASD NUOVA BASKET ISONZO (Trofeo Esordienti Under
-  12 — girone GO)
-LOCATION:Centro 'Stella Matutina'\, Gorizia
-DESCRIPTION:Trofeo Esordienti Under 12 — girone GO\n5ª giornata\nDati no
- n ufficiali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/
- #g-basket-esordienti-go
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-esordienti-go
-END:VEVENT
-BEGIN:VEVENT
 UID:basket-u17-regionale-go-ts-7b2ded52@zuin-fvg
 DTSTAMP:20261120T000000Z
 DTSTART;TZID=Europe/Rome:20261219T160000
 DTEND;TZID=Europe/Rome:20261219T180000
-SUMMARY:DINAMO GORIZIA – US ALBA PALLACANESTRO (Under 17 Maschile Regiona
- le — girone GO/TS (prima fase))
+SUMMARY:DINAMO GORIZIA 54-53 US ALBA PALLACANESTRO (Under 17 Maschile Regio
+ nale — girone GO/TS (prima fase))
 LOCATION:Palabigot\, Gorizia
 DESCRIPTION:Under 17 Maschile Regionale — girone GO/TS (prima fase)\n9ª 
  giornata\nDati non ufficiali: fa fede la federazione. https://ghibli73.git
@@ -432,8 +406,8 @@ UID:basket-u15-femminile-b8d17612@zuin-fvg
 DTSTAMP:20261120T000000Z
 DTSTART;TZID=Europe/Rome:20261219T163000
 DTEND;TZID=Europe/Rome:20261219T183000
-SUMMARY:Dinamo Gorizia – Pol. Libertas Acli (Under 15 Femminile — giron
- e unico)
+SUMMARY:Dinamo Gorizia 35-64 Pol. Libertas Acli (Under 15 Femminile — gir
+ one unico)
 LOCATION:Centro "Stella Matutina"\, Gorizia
 DESCRIPTION:Under 15 Femminile — girone unico\n7ª giornata\nDati non uff
  iciali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-ba

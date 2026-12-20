@@ -131,7 +131,8 @@ def invia(topic, titolo, testo, click, tags="trophy"):
                 return r.status
         except urllib.error.HTTPError as e:
             if e.code == 429 and tentativo < 2:  # troppe richieste: ntfy chiede di rallentare
-                time.sleep(float(e.headers.get("Retry-After") or 6))
+                # Retry-After al massimo 30 s: il 19/12 due giri rapidi sono rimasti fermi qui oltre 14 minuti
+                time.sleep(min(30.0, float(e.headers.get("Retry-After") or 6)))
                 continue
             return e.code
         except Exception as e:
