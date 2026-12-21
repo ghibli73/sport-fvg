@@ -72,6 +72,9 @@ jobs:
       - name: Salva i dati aggiornati
         if: env.PROVA != 'true'
         run: |
+          # data/stato.json e data/gironi/ (aggiornamenti parziali dell'app): senza questo passo le novità dei
+          # nazionali restavano fuori da data/gironi/ fino al giro rapido successivo (20-21/12: SuperLega)
+          python scripts/tempo_reale.py stato
           if [ -z "$(git status --porcelain data/ config/)" ]; then echo "Nessuna novità"; exit 0; fi
           git config user.name "sport-fvg-bot"
           git config user.email "sport-fvg-bot@users.noreply.github.com"
