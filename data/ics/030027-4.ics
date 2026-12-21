@@ -25,19 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:basket-dr3-ud-dbe2280a@zuin-fvg
-DTSTAMP:20261209T000000Z
-DTSTART;TZID=Europe/Rome:20261120T210000
-DTEND;TZID=Europe/Rome:20261120T230000
-SUMMARY:MONTGOMERY HAMBURGER HOUSE 'B' 76-55 CSI TARCENTO (Divisione Region
- ale 3 — girone UD)
-LOCATION:Palazzetto dello Sport\, Codroipo
-DESCRIPTION:Divisione Regionale 3 — girone UD\n6ª giornata\nDati non uff
- iciali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-ba
- sket-dr3-ud
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-dr3-ud
-END:VEVENT
-BEGIN:VEVENT
 UID:basket-u17-regionale-ud-422be1a0@zuin-fvg
 DTSTAMP:20261120T000000Z
 DTSTART;TZID=Europe/Rome:20261121T180000
@@ -453,25 +440,12 @@ DESCRIPTION:Under 17 Maschile Gold — girone UD (prima fase)\n10ª giornat
 URL:https://ghibli73.github.io/sport-fvg/#g-basket-u17-gold-ud
 END:VEVENT
 BEGIN:VEVENT
-UID:basket-u13-ud-a-1217f3cd@zuin-fvg
-DTSTAMP:20261120T000000Z
-DTSTART;TZID=Europe/Rome:20261220T093000
-DTEND;TZID=Europe/Rome:20261220T113000
-SUMMARY:Scuola Basket Miky Mian – PALL. CODROIPESE 'A' (Under 13 Maschile
-  — girone UD A)
-LOCATION:Palestra Ist. ' F. Tomadini '\, Udine
-DESCRIPTION:Under 13 Maschile — girone UD A\n8ª giornata\nDati non uffic
- iali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-bask
- et-u13-ud-a
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-u13-ud-a
-END:VEVENT
-BEGIN:VEVENT
 UID:basket-u13-ud-a-5bb07e14@zuin-fvg
 DTSTAMP:20261120T000000Z
 DTSTART;TZID=Europe/Rome:20261220T093000
 DTEND;TZID=Europe/Rome:20261220T113000
-SUMMARY:PALL. CODROIPESE '2015' – COLLINARE BASKET (Under 13 Maschile —
-  girone UD A)
+SUMMARY:PALL. CODROIPESE '2015' 82-62 COLLINARE BASKET (Under 13 Maschile 
+ — girone UD A)
 LOCATION:Palazzetto Dello Sport\, Codroipo
 DESCRIPTION:Under 13 Maschile — girone UD A\n8ª giornata\nDati non uffic
  iali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-bask
@@ -483,8 +457,8 @@ UID:basket-u15-eccellenza-29a58bf0@zuin-fvg
 DTSTAMP:20261112T000000Z
 DTSTART;TZID=Europe/Rome:20261220T113000
 DTEND;TZID=Europe/Rome:20261220T133000
-SUMMARY:Gas Più Energie srl – BCC Pordenonese Monsile (Under 15 Maschile
-  Eccellenza — girone unico)
+SUMMARY:Gas Più Energie srl 111-95 BCC Pordenonese Monsile (Under 15 Masch
+ ile Eccellenza — girone unico)
 LOCATION:Palazzetto Dello Sport\, Codroipo
 DESCRIPTION:Under 15 Maschile Eccellenza — girone unico\n12ª giornata\nD
  ati non ufficiali: fa fede la federazione. https://ghibli73.github.io/spor
@@ -496,7 +470,7 @@ UID:basket-dr1-ovest-663547b1@zuin-fvg
 DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Rome:20261220T180000
 DTEND;TZID=Europe/Rome:20261220T200000
-SUMMARY:Pol. Casarsa – C.T.S. (Divisione Regionale 1 — girone Ovest)
+SUMMARY:Pol. Casarsa 93-63 C.T.S. (Divisione Regionale 1 — girone Ovest)
 LOCATION:Palasport - 'Palarosa'\, Casarsa Della Delizia
 DESCRIPTION:Divisione Regionale 1 — girone Ovest\n12ª giornata\nDati non
   ufficiali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#
