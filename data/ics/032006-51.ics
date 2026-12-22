@@ -25,32 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:basket-dr1-est-2dd12148@zuin-fvg
-DTSTAMP:20261215T000000Z
-DTSTART;TZID=Europe/Rome:20261121T180000
-DTEND;TZID=Europe/Rome:20261121T200000
-SUMMARY:Servolana 71-75 Geatti Idraulica ed Edilizia (Divisione Regionale 1
-  — girone Est)
-LOCATION:Pal. Don Milani\, Trieste
-DESCRIPTION:Divisione Regionale 1 — girone Est\n8ª giornata\nDati non uf
- ficiali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-b
- asket-dr1-est
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-dr1-est
-END:VEVENT
-BEGIN:VEVENT
-UID:basket-u17-regionale-go-ts-00d8fc92@zuin-fvg
-DTSTAMP:20261120T000000Z
-DTSTART;TZID=Europe/Rome:20261121T180000
-DTEND;TZID=Europe/Rome:20261121T200000
-SUMMARY:BASKET CERVIGNANESE 41-127 SERVOLANA (Under 17 Maschile Regionale 
- — girone GO/TS (prima fase))
-LOCATION:Pal. Scuole Elementari\, Cervignano Del Friuli
-DESCRIPTION:Under 17 Maschile Regionale — girone GO/TS (prima fase)\n5ª 
- giornata\nDati non ufficiali: fa fede la federazione. https://ghibli73.git
- hub.io/sport-fvg/#g-basket-u17-regionale-go-ts
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-u17-regionale-go-ts
-END:VEVENT
-BEGIN:VEVENT
 UID:basket-u17-gold-go-ts-ddfcfa3c@zuin-fvg
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Rome:20261122T110000
@@ -306,6 +280,19 @@ DESCRIPTION:Under 15 Maschile Regionale — girone GO/TS\n9ª giornata\nDat
  i non ufficiali: fa fede la federazione. https://ghibli73.github.io/sport-
  fvg/#g-basket-u15-regionale-go-ts
 URL:https://ghibli73.github.io/sport-fvg/#g-basket-u15-regionale-go-ts
+END:VEVENT
+BEGIN:VEVENT
+UID:basket-u13-go-ts-b-cb40884b@zuin-fvg
+DTSTAMP:20261120T000000Z
+DTSTART;TZID=Europe/Rome:20261220T171500
+DTEND;TZID=Europe/Rome:20261220T191500
+SUMMARY:BARCOLANA BASKET TRIESTE 82-34 SERVOLANA (Under 13 Maschile — gir
+ one GO/TS B)
+LOCATION:Pal. Comunale 'Luca Vascott\, Trieste
+DESCRIPTION:Under 13 Maschile — girone GO/TS B\n8ª giornata\nDati non uf
+ ficiali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-b
+ asket-u13-go-ts-b
+URL:https://ghibli73.github.io/sport-fvg/#g-basket-u13-go-ts-b
 END:VEVENT
 BEGIN:VEVENT
 UID:basket-u13-go-ts-b-5ea88398@zuin-fvg
