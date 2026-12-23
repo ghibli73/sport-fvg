@@ -1,11 +1,11 @@
 {
  "_nota": "Scritto da scripts/recupero.py mancanti: partite già giocate senza risultato e provvisori da verificare, con le fonti consentite da cui recuperarle (config/fonti.json).",
  "aggiornato": "2026-12-23",
- "totale": 680,
+ "totale": 679,
  "per_sport": {
   "basket": {
    "gironi": 41,
-   "partite": 174
+   "partite": 173
   },
   "bocce": {
    "gironi": 1,
@@ -793,7 +793,7 @@
    "sport": "basket",
    "girone": "Under 13 Maschile — girone PN B",
    "auto": "script",
-   "senza_risultato": 5,
+   "senza_risultato": 4,
    "dal": "2026-11-18",
    "partite": [
     {
@@ -807,12 +807,6 @@
      "casa": "Libertas Fiume Veneto",
      "ospite": "Polisportiva Concordia",
      "gara": 4621
-    },
-    {
-     "data": "2026-12-17",
-     "casa": "Pall. Portogruaro",
-     "ospite": "Balonsesto",
-     "gara": 4618
     },
     {
      "data": "2026-12-18",
