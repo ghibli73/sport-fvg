@@ -25,45 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:basket-u13-pn-b-07021008@zuin-fvg
-DTSTAMP:20261120T000000Z
-DTSTART;TZID=Europe/Rome:20261122T090000
-DTEND;TZID=Europe/Rome:20261122T110000
-SUMMARY:Libertas Fiume Veneto 112-30 Pol. Casarsa (Under 13 Maschile — gi
- rone PN B)
-LOCATION:Palasport\, Fiume Veneto
-DESCRIPTION:Under 13 Maschile — girone PN B\n3ª giornata\nDati non uffic
- iali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-bask
- et-u13-pn-b
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-u13-pn-b
-END:VEVENT
-BEGIN:VEVENT
-UID:basket-u13-femminile-pn-ud-e0b809d9@zuin-fvg
-DTSTAMP:20261120T000000Z
-DTSTART;TZID=Europe/Rome:20261122T150000
-DTEND;TZID=Europe/Rome:20261122T170000
-SUMMARY:WIS 1963 WOMAN SPILIMBERGO 42-70 POL. CASARSA (Under 13 Femminile 
- — girone PN/UD (prima fase))
-LOCATION:Palazzeto Dello Sport\, Spilimbergo
-DESCRIPTION:Under 13 Femminile — girone PN/UD (prima fase)\n5ª giornata\
- nDati non ufficiali: fa fede la federazione. https://ghibli73.github.io/sp
- ort-fvg/#g-basket-u13-femminile-pn-ud
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-u13-femminile-pn-ud
-END:VEVENT
-BEGIN:VEVENT
-UID:basket-dr3-pn-2cb74c85@zuin-fvg
-DTSTAMP:20261209T000000Z
-DTSTART;TZID=Europe/Rome:20261122T203000
-DTEND;TZID=Europe/Rome:20261122T223000
-SUMMARY:POL. CASARSA 'B' 61-54 BASKET PASIANO 'B' (Divisione Regionale 3 
- — girone PN)
-LOCATION:Palasport "Palarosa"\, Casarsa della Delizia
-DESCRIPTION:Divisione Regionale 3 — girone PN\n5ª giornata\nDati non uff
- iciali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-ba
- sket-dr3-pn
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-dr3-pn
-END:VEVENT
-BEGIN:VEVENT
 UID:basket-u17-femminile-ddf103a0@zuin-fvg
 DTSTAMP:20261120T000000Z
 DTSTART;TZID=Europe/Rome:20261124T173000
@@ -404,8 +365,8 @@ UID:basket-u14-regionale-pn-ud-ffb1d873@zuin-fvg
 DTSTAMP:20261120T000000Z
 DTSTART;TZID=Europe/Rome:20261222T183000
 DTEND;TZID=Europe/Rome:20261222T203000
-SUMMARY:Pol. Casarsa – BVO Annone (Under 14 Maschile Regionale — girone
-  PN/UD)
+SUMMARY:Pol. Casarsa 74-37 BVO Annone (Under 14 Maschile Regionale — giro
+ ne PN/UD)
 LOCATION:Palasport - 'Palarosa'\, Casarsa Della Delizia
 DESCRIPTION:Under 14 Maschile Regionale — girone PN/UD\n7ª giornata\nDat
  i non ufficiali: fa fede la federazione. https://ghibli73.github.io/sport-
@@ -540,6 +501,19 @@ DESCRIPTION:Serie C femminile — girone unico (prima fase)\n16ª giornata\
  nDati non ufficiali: fa fede la federazione. https://ghibli73.github.io/sp
  ort-fvg/#g-basket-serie-c-femminile
 URL:https://ghibli73.github.io/sport-fvg/#g-basket-serie-c-femminile
+END:VEVENT
+BEGIN:VEVENT
+UID:basket-u19-gold-b-1c1e9c4c@zuin-fvg
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Rome:20270113T210000
+DTEND;TZID=Europe/Rome:20270113T230000
+SUMMARY:Pol. Casarsa – Libertas Trieste (Under 19 Maschile Gold — giron
+ e B)
+LOCATION:Palasport - 'Palarosa'\, Casarsa Della Delizia
+DESCRIPTION:Under 19 Maschile Gold — girone B\n3ª giornata\nDati non uff
+ iciali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-ba
+ sket-u19-gold-b
+URL:https://ghibli73.github.io/sport-fvg/#g-basket-u19-gold-b
 END:VEVENT
 BEGIN:VEVENT
 UID:basket-u17-femminile-07923314@zuin-fvg

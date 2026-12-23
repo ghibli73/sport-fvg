@@ -25,32 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:basket-u13-go-ts-b-8e2316ef@zuin-fvg
-DTSTAMP:20261120T000000Z
-DTSTART;TZID=Europe/Rome:20261122T093000
-DTEND;TZID=Europe/Rome:20261122T113000
-SUMMARY:BASKETRIESTE 86-39 DINAMO GORIZIA (Under 13 Maschile — girone GO/
- TS B)
-LOCATION:Palarubini - Allianz Dome\, Trieste
-DESCRIPTION:Under 13 Maschile — girone GO/TS B\n4ª giornata\nDati non uf
- ficiali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-b
- asket-u13-go-ts-b
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-u13-go-ts-b
-END:VEVENT
-BEGIN:VEVENT
-UID:basket-u13-femminile-go-ts-a89329df@zuin-fvg
-DTSTAMP:20261120T000000Z
-DTSTART;TZID=Europe/Rome:20261122T103000
-DTEND;TZID=Europe/Rome:20261122T123000
-SUMMARY:Dinamo Gorizia 53-76 BIN Tigrotte (Under 13 Femminile — girone GO
- /TS (prima fase))
-LOCATION:Palestra Comunale\, Romans d'Isonzo
-DESCRIPTION:Under 13 Femminile — girone GO/TS (prima fase)\n3ª giornata\
- nDati non ufficiali: fa fede la federazione. https://ghibli73.github.io/sp
- ort-fvg/#g-basket-u13-femminile-go-ts
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-u13-femminile-go-ts
-END:VEVENT
-BEGIN:VEVENT
 UID:basket-u19-gold-a-1acfb3c2@zuin-fvg
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Rome:20261123T184500
@@ -393,8 +367,8 @@ UID:basket-u15-eccellenza-13ceb2e0@zuin-fvg
 DTSTAMP:20261112T000000Z
 DTSTART;TZID=Europe/Rome:20261222T180000
 DTEND;TZID=Europe/Rome:20261222T200000
-SUMMARY:Gas Più Energie srl – Dinamo Gorizia (Under 15 Maschile Eccellen
- za — girone unico)
+SUMMARY:Gas Più Energie srl 78-55 Dinamo Gorizia (Under 15 Maschile Eccell
+ enza — girone unico)
 LOCATION:Palazzetto Dello Sport\, Codroipo
 DESCRIPTION:Under 15 Maschile Eccellenza — girone unico\n10ª giornata\nD
  ati non ufficiali: fa fede la federazione. https://ghibli73.github.io/spor
@@ -402,17 +376,16 @@ DESCRIPTION:Under 15 Maschile Eccellenza — girone unico\n10ª giornata\nD
 URL:https://ghibli73.github.io/sport-fvg/#g-basket-u15-eccellenza
 END:VEVENT
 BEGIN:VEVENT
-UID:basket-u19-femminile-4300f19f@zuin-fvg
+UID:basket-u19-gold-a-68f8eae8@zuin-fvg
 DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Rome:20261222T180000
-DTEND;TZID=Europe/Rome:20261222T200000
-SUMMARY:DINAMO GORIZIA – SISTEMA ROSA PALL. (Under 19 Femminile Regionale
-  — girone unico)
-LOCATION:Centro "Stella Matutina"\, Gorizia
-DESCRIPTION:Under 19 Femminile Regionale — girone unico\n8ª giornata\nDa
- ti non ufficiali: fa fede la federazione. https://ghibli73.github.io/sport
- -fvg/#g-basket-u19-femminile
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-u19-femminile
+DTSTART;TZID=Europe/Rome:20270105T160000
+DTEND;TZID=Europe/Rome:20270105T180000
+SUMMARY:SERVOLANA – DINAMO GORIZIA (Under 19 Maschile Gold — girone A)
+LOCATION:Pal. 'Don Milani'\, Trieste
+DESCRIPTION:Under 19 Maschile Gold — girone A\n7ª giornata\nDati non uff
+ iciali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-ba
+ sket-u19-gold-a
+URL:https://ghibli73.github.io/sport-fvg/#g-basket-u19-gold-a
 END:VEVENT
 BEGIN:VEVENT
 UID:basket-u13-femminile-go-ts-319db9ae@zuin-fvg

@@ -25,58 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:basket-u14-gold-b-1a948c0d@zuin-fvg
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Rome:20261122T110000
-DTEND;TZID=Europe/Rome:20261122T130000
-SUMMARY:Longobardi 42-94 Humus Basket (Under 14 Maschile Gold — girone B 
- (prima fase))
-LOCATION:Palestra Sc. 'Ipolito Nievo'\, Remanzacco
-DESCRIPTION:Under 14 Maschile Gold — girone B (prima fase)\n5ª giornata\
- nDati non ufficiali: fa fede la federazione. https://ghibli73.github.io/sp
- ort-fvg/#g-basket-u14-gold-b
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-u14-gold-b
-END:VEVENT
-BEGIN:VEVENT
-UID:basket-u15-regionale-pn-dda0fab6@zuin-fvg
-DTSTAMP:20261120T000000Z
-DTSTART;TZID=Europe/Rome:20261122T113000
-DTEND;TZID=Europe/Rome:20261122T133000
-SUMMARY:PALL. PORTOGRUARO 97-57 HUMUS BASKET (Under 15 Maschile Regionale 
- — girone PN)
-LOCATION:Palazzetto Dello Sport\, Portogruaro
-DESCRIPTION:Under 15 Maschile Regionale — girone PN\n5ª giornata\nDati n
- on ufficiali: fa fede la federazione. https://ghibli73.github.io/sport-fvg
- /#g-basket-u15-regionale-pn
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-u15-regionale-pn
-END:VEVENT
-BEGIN:VEVENT
-UID:basket-u14-femminile-b-2cfedbfd@zuin-fvg
-DTSTAMP:20261120T000000Z
-DTSTART;TZID=Europe/Rome:20261122T153000
-DTEND;TZID=Europe/Rome:20261122T173000
-SUMMARY:HUMUS BASKET 38-62 AKK BOR BASKET (Under 14 Femminile — girone B 
- (prima fase))
-LOCATION:Palamicheletto\, Sacile
-DESCRIPTION:Under 14 Femminile — girone B (prima fase)\n5ª giornata\nDat
- i non ufficiali: fa fede la federazione. https://ghibli73.github.io/sport-
- fvg/#g-basket-u14-femminile-b
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-u14-femminile-b
-END:VEVENT
-BEGIN:VEVENT
-UID:basket-dr2-pn-8dbf198b@zuin-fvg
-DTSTAMP:20261215T000000Z
-DTSTART;TZID=Europe/Rome:20261122T190000
-DTEND;TZID=Europe/Rome:20261122T210000
-SUMMARY:Humus Basket Sacile 47-77 BVO Annone (Divisione Regionale 2 — gir
- one PN)
-LOCATION:Palazzetto dello Sport\, Fontanafredda
-DESCRIPTION:Divisione Regionale 2 — girone PN\n6ª giornata\nDati non uff
- iciali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-ba
- sket-dr2-pn
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-dr2-pn
-END:VEVENT
-BEGIN:VEVENT
 UID:basket-u14-regionale-pn-ud-676f05bb@zuin-fvg
 DTSTAMP:20261120T000000Z
 DTSTART;TZID=Europe/Rome:20261123T190000
@@ -575,26 +523,13 @@ UID:basket-u14-regionale-pn-ud-bcd20e05@zuin-fvg
 DTSTAMP:20261120T000000Z
 DTSTART;TZID=Europe/Rome:20261222T190000
 DTEND;TZID=Europe/Rome:20261222T210000
-SUMMARY:Libertas Fiume Veneto – Humus Basket (Under 14 Maschile Regionale
-  — girone PN/UD)
+SUMMARY:Libertas Fiume Veneto 97-26 Humus Basket (Under 14 Maschile Regiona
+ le — girone PN/UD)
 LOCATION:Palasport\, Fiume Veneto
 DESCRIPTION:Under 14 Maschile Regionale — girone PN/UD\n8ª giornata\nDat
  i non ufficiali: fa fede la federazione. https://ghibli73.github.io/sport-
  fvg/#g-basket-u14-regionale-pn-ud
 URL:https://ghibli73.github.io/sport-fvg/#g-basket-u14-regionale-pn-ud
-END:VEVENT
-BEGIN:VEVENT
-UID:basket-u19-regionale-pn-b-0252f9e2@zuin-fvg
-DTSTAMP:20261120T000000Z
-DTSTART;TZID=Europe/Rome:20261222T210000
-DTEND;TZID=Europe/Rome:20261222T230000
-SUMMARY:Humus Basket – Scuola Pallacanestro Porcia 2021 (Under 19 Maschil
- e Regionale — girone PN B (prima fase))
-LOCATION:Palamicheletto\, Sacile
-DESCRIPTION:Under 19 Maschile Regionale — girone PN B (prima fase)\n8ª g
- iornata\nDati non ufficiali: fa fede la federazione. https://ghibli73.gith
- ub.io/sport-fvg/#g-basket-u19-regionale-pn-b
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-u19-regionale-pn-b
 END:VEVENT
 BEGIN:VEVENT
 UID:basket-esordienti-pn-d-a00dac21@zuin-fvg
@@ -1518,6 +1453,19 @@ DESCRIPTION:Under 15 Maschile Regionale — girone PN\n18ª giornata\nDati
 URL:https://ghibli73.github.io/sport-fvg/#g-basket-u15-regionale-pn
 END:VEVENT
 BEGIN:VEVENT
+UID:basket-u15-regionale-pn-2e69369a@zuin-fvg
+DTSTAMP:20261120T000000Z
+DTSTART;TZID=Europe/Rome:20270311T191500
+DTEND;TZID=Europe/Rome:20270311T211500
+SUMMARY:AZZANO BASKET – HUMUS BASKET (Under 15 Maschile Regionale — gir
+ one PN)
+LOCATION:Palazzetto 'Matteo Molent'\, Azzano Decimo
+DESCRIPTION:Under 15 Maschile Regionale — girone PN\n9ª giornata\nDati n
+ on ufficiali: fa fede la federazione. https://ghibli73.github.io/sport-fvg
+ /#g-basket-u15-regionale-pn
+URL:https://ghibli73.github.io/sport-fvg/#g-basket-u15-regionale-pn
+END:VEVENT
+BEGIN:VEVENT
 UID:basket-dr2-pn-6534fc1b@zuin-fvg
 DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Rome:20270311T210000
@@ -1645,6 +1593,19 @@ DESCRIPTION:Under 14 Maschile Regionale — girone PN/UD\n19ª giornata\nDa
  ti non ufficiali: fa fede la federazione. https://ghibli73.github.io/sport
  -fvg/#g-basket-u14-regionale-pn-ud
 URL:https://ghibli73.github.io/sport-fvg/#g-basket-u14-regionale-pn-ud
+END:VEVENT
+BEGIN:VEVENT
+UID:basket-u15-regionale-pn-aa359217@zuin-fvg
+DTSTAMP:20261120T000000Z
+DTSTART;TZID=Europe/Rome:20270324T190000
+DTEND;TZID=Europe/Rome:20270324T210000
+SUMMARY:BVO ANNONE – HUMUS BASKET BLU (Under 15 Maschile Regionale — gi
+ rone PN)
+LOCATION:Palazzetto Dello Sport\, Annone Veneto
+DESCRIPTION:Under 15 Maschile Regionale — girone PN\n7ª giornata\nDati n
+ on ufficiali: fa fede la federazione. https://ghibli73.github.io/sport-fvg
+ /#g-basket-u15-regionale-pn
+URL:https://ghibli73.github.io/sport-fvg/#g-basket-u15-regionale-pn
 END:VEVENT
 BEGIN:VEVENT
 UID:basket-serie-c-girone-d-ab43089a@zuin-fvg
