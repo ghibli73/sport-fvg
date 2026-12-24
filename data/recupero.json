@@ -1,7 +1,7 @@
 {
  "_nota": "Scritto da scripts/recupero.py mancanti: partite già giocate senza risultato e provvisori da verificare, con le fonti consentite da cui recuperarle (config/fonti.json).",
  "aggiornato": "2026-12-24",
- "totale": 677,
+ "totale": 676,
  "per_sport": {
   "basket": {
    "gironi": 40,
@@ -18,10 +18,6 @@
   "pallamano": {
    "gironi": 3,
    "partite": 7
-  },
-  "pallavolo": {
-   "gironi": 1,
-   "partite": 1
   }
  },
  "gironi": [
@@ -4154,26 +4150,6 @@
    ],
    "fonte": "https://www.federhandball.it/campionati-territoriali/area-3/girone/under-18-maschile-area-3/calendario-e-risultati",
    "alternative": []
-  },
-  {
-   "gid": "pallavolo-prima-divisione-maschile-ud",
-   "sport": "pallavolo",
-   "girone": "Prima Divisione maschile CT Udine — girone unico",
-   "auto": "script",
-   "senza_risultato": 1,
-   "dal": "2026-12-19",
-   "partite": [
-    {
-     "data": "2026-12-19",
-     "casa": "IL POZZO",
-     "ospite": "APD SAN LEONARDO",
-     "gara": "518"
-    }
-   ],
-   "fonte": "https://udine.federvolley.it/classifica.aspx?CId=92402",
-   "alternative": [
-    "FIPAV - portali dei comitati"
-   ]
   }
  ]
 }
