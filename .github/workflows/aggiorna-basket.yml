@@ -65,6 +65,7 @@ jobs:
           if [ "$PROVA" = "true" ]; then python scripts/avvisi.py /tmp/risultati_prima.json "$OUT" --prova
           else python scripts/avvisi.py /tmp/risultati_prima.json "$OUT"; fi
         continue-on-error: true
+        timeout-minutes: 10   # avvisi.py smette dopo 8 min; se ntfy non risponde il workflow arriva comunque al salvataggio
         env:
           SILENZIOSO: ${{ github.event.inputs.silenzioso }}
       - name: Calendari delle società (data/ics) e widget (data/widget), solo se i dati sono cambiati
