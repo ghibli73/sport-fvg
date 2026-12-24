@@ -25,19 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:basket-esordienti-pn-a-eaa18b2b@zuin-fvg
-DTSTAMP:20261215T000000Z
-DTSTART;TZID=Europe/Rome:20261123T174500
-DTEND;TZID=Europe/Rome:20261123T194500
-SUMMARY:A.S.D. CELLINA BASKET 9-7 A.S.D. BASKET MANIAGO (Trofeo Esordienti 
- Under 12 — girone PN A)
-LOCATION:Palestra Comunale\, Montereale Valcellina
-DESCRIPTION:Trofeo Esordienti Under 12 — girone PN A\n1ª giornata\nDati 
- non ufficiali: fa fede la federazione. https://ghibli73.github.io/sport-fv
- g/#g-basket-esordienti-pn-a
-URL:https://ghibli73.github.io/sport-fvg/#g-basket-esordienti-pn-a
-END:VEVENT
-BEGIN:VEVENT
 UID:basket-u17-regionale-pn-50581ab4@zuin-fvg
 DTSTAMP:20261120T000000Z
 DTSTART;TZID=Europe/Rome:20261129T113000
@@ -52,7 +39,7 @@ URL:https://ghibli73.github.io/sport-fvg/#g-basket-u17-regionale-pn
 END:VEVENT
 BEGIN:VEVENT
 UID:basket-dr2-pn-7f967970@zuin-fvg
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Rome:20261129T190000
 DTEND;TZID=Europe/Rome:20261129T210000
 SUMMARY:Humus Basket Sacile 54-77 Basket Maniago (Divisione Regionale 2 —
@@ -65,7 +52,7 @@ URL:https://ghibli73.github.io/sport-fvg/#g-basket-dr2-pn
 END:VEVENT
 BEGIN:VEVENT
 UID:basket-dr2-pn-5e4dc4f3@zuin-fvg
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Rome:20261205T193000
 DTEND;TZID=Europe/Rome:20261205T213000
 SUMMARY:Basket Maniago 68-67 Nuova Pallacanestro Sanvitese (Divisione Regio
@@ -104,7 +91,7 @@ URL:https://ghibli73.github.io/sport-fvg/#g-basket-u13-pn-a
 END:VEVENT
 BEGIN:VEVENT
 UID:basket-dr2-pn-ab777014@zuin-fvg
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Rome:20261212T193000
 DTEND;TZID=Europe/Rome:20261212T213000
 SUMMARY:Basket Maniago 73-82 Aviano Basket (Divisione Regionale 2 — giron
@@ -143,7 +130,7 @@ URL:https://ghibli73.github.io/sport-fvg/#g-basket-u17-regionale-pn
 END:VEVENT
 BEGIN:VEVENT
 UID:basket-dr2-pn-05de8a77@zuin-fvg
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Rome:20261215T210000
 DTEND;TZID=Europe/Rome:20261215T230000
 SUMMARY:Nordcaravan 70-51 Basket Maniago (Divisione Regionale 2 — girone 
@@ -168,6 +155,19 @@ DESCRIPTION:Under 17 Maschile Regionale — girone PN (prima fase)\n9ª gio
 URL:https://ghibli73.github.io/sport-fvg/#g-basket-u17-regionale-pn
 END:VEVENT
 BEGIN:VEVENT
+UID:basket-u13-pn-a-1e97ac3a@zuin-fvg
+DTSTAMP:20261120T000000Z
+DTSTART;TZID=Europe/Rome:20261220T150000
+DTEND;TZID=Europe/Rome:20261220T170000
+SUMMARY:3 S Basket Cordenons 60-58 Basket Maniago (Under 13 Maschile — gi
+ rone PN A)
+LOCATION:Palazzetto Dello Sport\, Cordenons
+DESCRIPTION:Under 13 Maschile — girone PN A\n8ª giornata\nDati non uffic
+ iali: fa fede la federazione. https://ghibli73.github.io/sport-fvg/#g-bask
+ et-u13-pn-a
+URL:https://ghibli73.github.io/sport-fvg/#g-basket-u13-pn-a
+END:VEVENT
+BEGIN:VEVENT
 UID:basket-esordienti-pn-a-525980cd@zuin-fvg
 DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Rome:20270107T190000
@@ -182,7 +182,7 @@ URL:https://ghibli73.github.io/sport-fvg/#g-basket-esordienti-pn-a
 END:VEVENT
 BEGIN:VEVENT
 UID:basket-dr2-pn-76b1e271@zuin-fvg
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Rome:20270109T193000
 DTEND;TZID=Europe/Rome:20270109T213000
 SUMMARY:Basket Maniago – Pallacanestro Fossaltese (Divisione Regionale 2 
@@ -247,7 +247,7 @@ URL:https://ghibli73.github.io/sport-fvg/#g-basket-u13-pn-a
 END:VEVENT
 BEGIN:VEVENT
 UID:basket-dr2-pn-89c20829@zuin-fvg
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Rome:20270117T180000
 DTEND;TZID=Europe/Rome:20270117T200000
 SUMMARY:Basket Maniago – Spilibasket (Divisione Regionale 2 — girone PN
@@ -273,7 +273,7 @@ URL:https://ghibli73.github.io/sport-fvg/#g-basket-esordienti-pn-a
 END:VEVENT
 BEGIN:VEVENT
 UID:basket-dr2-pn-d1989c7b@zuin-fvg
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Rome:20270122T210000
 DTEND;TZID=Europe/Rome:20270122T230000
 SUMMARY:BVO Annone – Basket Maniago (Divisione Regionale 2 — girone PN)
@@ -311,7 +311,7 @@ URL:https://ghibli73.github.io/sport-fvg/#g-basket-u17-regionale-pn
 END:VEVENT
 BEGIN:VEVENT
 UID:basket-dr2-pn-0127e12c@zuin-fvg
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Rome:20270129T211500
 DTEND;TZID=Europe/Rome:20270129T231500
 SUMMARY:Basket Pasiano – Basket Maniago (Divisione Regionale 2 — girone
@@ -363,7 +363,7 @@ URL:https://ghibli73.github.io/sport-fvg/#g-basket-u17-regionale-pn
 END:VEVENT
 BEGIN:VEVENT
 UID:basket-dr2-pn-05d3ce87@zuin-fvg
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Rome:20270204T210000
 DTEND;TZID=Europe/Rome:20270204T230000
 SUMMARY:A.P.C. Chions – Basket Maniago (Divisione Regionale 2 — girone 
@@ -402,7 +402,7 @@ URL:https://ghibli73.github.io/sport-fvg/#g-basket-u13-pn-a
 END:VEVENT
 BEGIN:VEVENT
 UID:basket-dr2-pn-5165e508@zuin-fvg
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Rome:20270218T210000
 DTEND;TZID=Europe/Rome:20270218T230000
 SUMMARY:Virtus PN – Basket Maniago (Divisione Regionale 2 — girone PN)
@@ -440,7 +440,7 @@ URL:https://ghibli73.github.io/sport-fvg/#g-basket-u17-regionale-pn
 END:VEVENT
 BEGIN:VEVENT
 UID:basket-dr2-pn-170a829b@zuin-fvg
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Rome:20270226T210000
 DTEND;TZID=Europe/Rome:20270226T230000
 SUMMARY:Basket Maniago – Humus Basket Sacile (Divisione Regionale 2 — g
@@ -466,7 +466,7 @@ URL:https://ghibli73.github.io/sport-fvg/#g-basket-u13-pn-a
 END:VEVENT
 BEGIN:VEVENT
 UID:basket-dr2-pn-86940f54@zuin-fvg
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Rome:20270305T203000
 DTEND;TZID=Europe/Rome:20270305T223000
 SUMMARY:Nuova Pallacanestro Sanvitese – Basket Maniago (Divisione Regiona
@@ -505,7 +505,7 @@ URL:https://ghibli73.github.io/sport-fvg/#g-basket-u17-regionale-pn
 END:VEVENT
 BEGIN:VEVENT
 UID:basket-dr2-pn-ef607095@zuin-fvg
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Rome:20270313T183000
 DTEND;TZID=Europe/Rome:20270313T203000
 SUMMARY:Aviano Basket – Basket Maniago (Divisione Regionale 2 — girone 
@@ -530,7 +530,7 @@ URL:https://ghibli73.github.io/sport-fvg/#g-basket-u13-pn-a
 END:VEVENT
 BEGIN:VEVENT
 UID:basket-dr2-pn-725d1d05@zuin-fvg
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Rome:20270321T183000
 DTEND;TZID=Europe/Rome:20270321T203000
 SUMMARY:Basket Maniago – Nordcaravan (Divisione Regionale 2 — girone PN
@@ -543,7 +543,7 @@ URL:https://ghibli73.github.io/sport-fvg/#g-basket-dr2-pn
 END:VEVENT
 BEGIN:VEVENT
 UID:basket-dr2-pn-64d21f52@zuin-fvg
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Rome:20270402T211500
 DTEND;TZID=Europe/Rome:20270402T231500
 SUMMARY:Pallacanestro Fossaltese – Basket Maniago (Divisione Regionale 2 
