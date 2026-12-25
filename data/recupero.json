@@ -1,11 +1,11 @@
 {
  "_nota": "Scritto da scripts/recupero.py mancanti: partite già giocate senza risultato e provvisori da verificare, con le fonti consentite da cui recuperarle (config/fonti.json).",
  "aggiornato": "2026-12-25",
- "totale": 672,
+ "totale": 671,
  "per_sport": {
   "basket": {
    "gironi": 40,
-   "partite": 165
+   "partite": 164
   },
   "bocce": {
    "gironi": 1,
@@ -300,7 +300,7 @@
    "sport": "basket",
    "girone": "Under 13 Maschile — girone PN A",
    "auto": "script",
-   "senza_risultato": 8,
+   "senza_risultato": 7,
    "dal": "2026-11-08",
    "partite": [
     {
@@ -344,12 +344,6 @@
      "casa": "Scuola Pallacanestro Porcia 2021",
      "ospite": "Basket Pasiano",
      "gara": 4552
-    },
-    {
-     "data": "2026-12-20",
-     "casa": "Basket Pasiano",
-     "ospite": "Sistema BK Pordenone",
-     "gara": 4555
     }
    ],
    "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/11/CU-168-GIUDICE-063-Omologazione-gare-U13M-N.2.pdf",
