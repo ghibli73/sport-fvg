@@ -1,11 +1,11 @@
 {
  "_nota": "Scritto da scripts/recupero.py mancanti: partite già giocate senza risultato e provvisori da verificare, con le fonti consentite da cui recuperarle (config/fonti.json).",
- "aggiornato": "2026-12-30",
- "totale": 644,
+ "aggiornato": "2026-12-31",
+ "totale": 608,
  "per_sport": {
   "basket": {
    "gironi": 39,
-   "partite": 137
+   "partite": 101
   },
   "bocce": {
    "gironi": 1,
@@ -366,7 +366,7 @@
    "sport": "basket",
    "girone": "Trofeo Esordienti Under 12 — girone UD B",
    "auto": "script",
-   "senza_risultato": 13,
+   "senza_risultato": 9,
    "dal": "2026-11-14",
    "partite": [
     {
@@ -380,12 +380,6 @@
      "casa": "ASD POL LIB. PASIAN DI PRATO",
      "ospite": "POL. LIBERTAS ASD ACLI",
      "gara": 5434
-    },
-    {
-     "data": "2026-11-23",
-     "casa": "UDINE BASKET CLUB ASD",
-     "ospite": "ASD POL LIB. PASIAN DI PRATO",
-     "gara": 5441
     },
     {
      "data": "2026-11-24",
@@ -406,12 +400,6 @@
      "gara": 5445
     },
     {
-     "data": "2026-12-01",
-     "casa": "FELETTO",
-     "ospite": "UDINE BASKET CLUB ASD",
-     "gara": 5443
-    },
-    {
      "data": "2026-12-04",
      "casa": "A.S.DIL. LIGNANO BASKET",
      "ospite": "APD PRINCIPE",
@@ -425,21 +413,9 @@
     },
     {
      "data": "2026-12-14",
-     "casa": "UDINE BASKET CLUB ASD",
-     "ospite": "POL. LIBERTAS ASD ACLI",
-     "gara": 5447
-    },
-    {
-     "data": "2026-12-14",
      "casa": "POL. DIL. TRICESIMO",
      "ospite": "A.S.DIL. LIGNANO BASKET",
      "gara": 5449
-    },
-    {
-     "data": "2026-12-15",
-     "casa": "APD PRINCIPE",
-     "ospite": "ASD POL LIB. PASIAN DI PRATO",
-     "gara": 5446
     },
     {
      "data": "2026-12-19",
@@ -453,8 +429,7 @@
     "FIP - portale risultati",
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
-   ],
-   "fermo_da_giorni": 28
+   ]
   },
   {
    "gid": "basket-u17-regionale-go-ts",
@@ -538,7 +513,7 @@
    "sport": "basket",
    "girone": "Trofeo Esordienti Under 12 — girone GO",
    "auto": "script",
-   "senza_risultato": 13,
+   "senza_risultato": 9,
    "dal": "2026-11-17",
    "partite": [
     {
@@ -578,28 +553,10 @@
      "gara": 5316
     },
     {
-     "data": "2026-12-09",
-     "casa": "DINAMO GORIZIA 2016",
-     "ospite": "Ronchi Basket Club",
-     "gara": 5319
-    },
-    {
-     "data": "2026-12-10",
-     "casa": "DINAMO GORIZIA",
-     "ospite": "LEONCINO M",
-     "gara": 5321
-    },
-    {
      "data": "2026-12-11",
      "casa": "ALBA CORMONS",
      "ospite": "LEONCINO F",
      "gara": 5320
-    },
-    {
-     "data": "2026-12-14",
-     "casa": "BABY FALCONS A.S.D.",
-     "ospite": "PALLACANESTRO GRADO",
-     "gara": 5318
     },
     {
      "data": "2026-12-15",
@@ -612,12 +569,6 @@
      "casa": "Ronchi Basket Club",
      "ospite": "BABY FALCONS A.S.D.",
      "gara": 5322
-    },
-    {
-     "data": "2026-12-19",
-     "casa": "DINAMO GORIZIA",
-     "ospite": "ASD NUOVA BASKET ISONZO",
-     "gara": 5323
     }
    ],
    "fonte": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=RFR&comitato_codice=RFR&sesso=M&codice_campionato=ES&codice_fase=2&codice_girone=87023",
@@ -625,8 +576,7 @@
     "FIP - portale risultati",
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
-   ],
-   "fermo_da_giorni": 20
+   ]
   },
   {
    "gid": "basket-u13-pn-b",
@@ -661,7 +611,7 @@
    "sport": "basket",
    "girone": "Trofeo Esordienti Under 12 — girone UD A",
    "auto": "script",
-   "senza_risultato": 7,
+   "senza_risultato": 3,
    "dal": "2026-11-19",
    "partite": [
     {
@@ -677,30 +627,6 @@
      "gara": 5384
     },
     {
-     "data": "2026-11-29",
-     "casa": "LIBERTAS GONARS",
-     "ospite": "APU NEXT GEN S.S.D. A R.L.",
-     "gara": 5385
-    },
-    {
-     "data": "2026-12-12",
-     "casa": "A.S.D. P.A.F.",
-     "ospite": "A.S.D.LONGOBARDI",
-     "gara": 5389
-    },
-    {
-     "data": "2026-12-13",
-     "casa": "A.S.D MAJANESE",
-     "ospite": "LAIPACCO",
-     "gara": 5387
-    },
-    {
-     "data": "2026-12-15",
-     "casa": "GEMONA BASKET a.s.d.",
-     "ospite": "LIBERTAS GONARS",
-     "gara": 5388
-    },
-    {
      "data": "2026-12-17",
      "casa": "APU NEXT GEN S.S.D. A R.L.",
      "ospite": "A.S.DIL. OLYMPIA RIVIGNANO",
@@ -712,92 +638,14 @@
     "FIP - portale risultati",
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
-   ],
-   "fermo_da_giorni": 28
-  },
-  {
-   "gid": "basket-esordienti-pn-d",
-   "sport": "basket",
-   "girone": "Trofeo Esordienti Under 12 — girone PN D",
-   "auto": "script",
-   "senza_risultato": 10,
-   "dal": "2026-11-20",
-   "partite": [
-    {
-     "data": "2026-11-20",
-     "casa": "NEW BRUGNERA BASKET A.S.D.",
-     "ospite": "FIUME VENETO BIANCO",
-     "gara": 5304
-    },
-    {
-     "data": "2026-12-01",
-     "casa": "SCUOLA PALL PORCIA",
-     "ospite": "ASD GAIA BASKET SCHOOL",
-     "gara": 5285
-    },
-    {
-     "data": "2026-12-03",
-     "casa": "A.S.D. HUMUS FONTANAFREDDA BLU",
-     "ospite": "A.S.D. HUMUS SACILE ARANCIO",
-     "gara": 5291
-    },
-    {
-     "data": "2026-12-04",
-     "casa": "FIUME VENETO BIANCO",
-     "ospite": "NEW BRUGNERA BASKET A.S.D.",
-     "gara": 5288
-    },
-    {
-     "data": "2026-12-05",
-     "casa": "ASD GAIA BASKET SCHOOL",
-     "ospite": "A.S.D. HUMUS SACILE ARANCIO",
-     "gara": 5290
-    },
-    {
-     "data": "2026-12-10",
-     "casa": "A.S.D. HUMUS FONTANAFREDDA BLU",
-     "ospite": "NEW BRUGNERA BASKET A.S.D.",
-     "gara": 5298
-    },
-    {
-     "data": "2026-12-15",
-     "casa": "FIUME VENETO BIANCO",
-     "ospite": "SCUOLA PALL PORCIA",
-     "gara": 5293
-    },
-    {
-     "data": "2026-12-18",
-     "casa": "NEW BRUGNERA BASKET A.S.D.",
-     "ospite": "SCUOLA PALL PORCIA",
-     "gara": 5281
-    },
-    {
-     "data": "2026-12-18",
-     "casa": "A.S.D. HUMUS SACILE ARANCIO",
-     "ospite": "FIUME VENETO BIANCO",
-     "gara": 5294
-    },
-    {
-     "data": "2026-12-20",
-     "casa": "ASD GAIA BASKET SCHOOL",
-     "ospite": "A.S.D. HUMUS FONTANAFREDDA BLU",
-     "gara": 5295
-    }
-   ],
-   "fonte": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=RFR&comitato_codice=RFR&sesso=M&codice_campionato=ES&codice_fase=2&codice_girone=87022",
-   "alternative": [
-    "FIP - portale risultati",
-    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
-    "FIP - Comitato Veneto (B Interregionale)"
-   ],
-   "fermo_da_giorni": 15
+   ]
   },
   {
    "gid": "basket-esordienti-pn-b",
    "sport": "basket",
    "girone": "Trofeo Esordienti Under 12 — girone PN B",
    "auto": "script",
-   "senza_risultato": 5,
+   "senza_risultato": 2,
    "dal": "2026-11-21",
    "partite": [
     {
@@ -807,28 +655,10 @@
      "gara": 5228
     },
     {
-     "data": "2026-11-27",
-     "casa": "A.S.D. 3 S BASKET CORDENONS",
-     "ospite": "A.S.D. SISTEMA BK RP",
-     "gara": 5233
-    },
-    {
-     "data": "2026-12-01",
-     "casa": "A.S.DIL. TORRE BASKET",
-     "ospite": "A.DIL. NUOVO BASKET 2000",
-     "gara": 5232
-    },
-    {
      "data": "2026-12-21",
      "casa": "A.S.DIL. TORRE BASKET",
      "ospite": "A.S.D. 3 S BASKET CORDENONS",
      "gara": 5238
-    },
-    {
-     "data": "2026-12-22",
-     "casa": "A.D. BASKET VILLANOVA H.R.V",
-     "ospite": "A.S.D. SISTEMA BK RP",
-     "gara": 5239
     }
    ],
    "fonte": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=RFR&comitato_codice=RFR&sesso=M&codice_campionato=ES&codice_fase=2&codice_girone=87020",
@@ -836,8 +666,7 @@
     "FIP - portale risultati",
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
-   ],
-   "fermo_da_giorni": 15
+   ]
   },
   {
    "gid": "basket-u15-gold",
@@ -872,124 +701,6 @@
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
    ]
-  },
-  {
-   "gid": "basket-esordienti-pn-a",
-   "sport": "basket",
-   "girone": "Trofeo Esordienti Under 12 — girone PN A",
-   "auto": "script",
-   "senza_risultato": 4,
-   "dal": "2026-11-30",
-   "partite": [
-    {
-     "data": "2026-11-30",
-     "casa": "A.S.D. CELLINA BASKET",
-     "ospite": "VIS SPILIMBERGO",
-     "gara": 5212
-    },
-    {
-     "data": "2026-12-18",
-     "casa": "ROVEREDO IN PIANO",
-     "ospite": "A.S.D. CELLINA BASKET",
-     "gara": 5210
-    },
-    {
-     "data": "2026-12-20",
-     "casa": "POLISIGMA",
-     "ospite": "VIS SPILIMBERGO",
-     "gara": 5209
-    },
-    {
-     "data": "2026-12-22",
-     "casa": "A.S.D. BASKET MANIAGO",
-     "ospite": "ROVEREDO IN PIANO",
-     "gara": 5218
-    }
-   ],
-   "fonte": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=RFR&comitato_codice=RFR&sesso=M&codice_campionato=ES&codice_fase=2&codice_girone=87019",
-   "alternative": [
-    "FIP - portale risultati",
-    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
-    "FIP - Comitato Veneto (B Interregionale)"
-   ],
-   "fermo_da_giorni": 15
-  },
-  {
-   "gid": "basket-esordienti-pn-c",
-   "sport": "basket",
-   "girone": "Trofeo Esordienti Under 12 — girone PN C",
-   "auto": "script",
-   "senza_risultato": 10,
-   "dal": "2026-11-30",
-   "partite": [
-    {
-     "data": "2026-11-30",
-     "casa": "PORTOGRUARO ROSSO",
-     "ospite": "PORTOGRUARO BIANCO",
-     "gara": 5257
-    },
-    {
-     "data": "2026-12-04",
-     "casa": "A. DIL. BASKET CORDOVADO",
-     "ospite": "BVO ANNONE",
-     "gara": 5259
-    },
-    {
-     "data": "2026-12-06",
-     "casa": "A.s.d. POLISPORTIVA CONCORDIA",
-     "ospite": "A. DIL. BASKET CORDOVADO",
-     "gara": 5255
-    },
-    {
-     "data": "2026-12-09",
-     "casa": "FIUME VENETO BLU",
-     "ospite": "PORTOGRUARO ROSSO",
-     "gara": 5260
-    },
-    {
-     "data": "2026-12-14",
-     "casa": "PORTOGRUARO BIANCO",
-     "ospite": "A.s.d. POLISPORTIVA CONCORDIA",
-     "gara": 5258
-    },
-    {
-     "data": "2026-12-14",
-     "casa": "PORTOGRUARO ROSSO",
-     "ospite": "BVO ANNONE",
-     "gara": 5262
-    },
-    {
-     "data": "2026-12-15",
-     "casa": "FIUME VENETO BLU",
-     "ospite": "PORTOGRUARO BIANCO",
-     "gara": 5268
-    },
-    {
-     "data": "2026-12-21",
-     "casa": "PORTOGRUARO BIANCO",
-     "ospite": "BVO ANNONE",
-     "gara": 5266
-    },
-    {
-     "data": "2026-12-22",
-     "casa": "A.s.d. POLISPORTIVA CONCORDIA",
-     "ospite": "PORTOGRUARO ROSSO",
-     "gara": 5264
-    },
-    {
-     "data": "2026-12-22",
-     "casa": "FIUME VENETO BLU",
-     "ospite": "A. DIL. BASKET CORDOVADO",
-     "gara": 5265
-    }
-   ],
-   "fonte": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=RFR&comitato_codice=RFR&sesso=M&codice_campionato=ES&codice_fase=2&codice_girone=87021",
-   "alternative": [
-    "FIP - portale risultati",
-    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
-    "FIP - Comitato Veneto (B Interregionale)"
-   ],
-   "fermo_da_giorni": 15
   },
   {
    "gid": "basket-u13-ud-b",
@@ -1031,6 +742,34 @@
     }
    ],
    "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/12/CU-225-GIUDICE-110-Omologazione-gare-U13M-N.3.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ]
+  },
+  {
+   "gid": "basket-esordienti-pn-d",
+   "sport": "basket",
+   "girone": "Trofeo Esordienti Under 12 — girone PN D",
+   "auto": "script",
+   "senza_risultato": 2,
+   "dal": "2026-12-01",
+   "partite": [
+    {
+     "data": "2026-12-01",
+     "casa": "SCUOLA PALL PORCIA",
+     "ospite": "ASD GAIA BASKET SCHOOL",
+     "gara": 5285
+    },
+    {
+     "data": "2026-12-10",
+     "casa": "A.S.D. HUMUS FONTANAFREDDA BLU",
+     "ospite": "NEW BRUGNERA BASKET A.S.D.",
+     "gara": 5298
+    }
+   ],
+   "fonte": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=RFR&comitato_codice=RFR&sesso=M&codice_campionato=ES&codice_fase=2&codice_girone=87022",
    "alternative": [
     "FIP - portale risultati",
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
@@ -1082,7 +821,7 @@
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
    ],
-   "fermo_da_giorni": 12
+   "fermo_da_giorni": 13
   },
   {
    "gid": "basket-u13-femminile-pn-ud",
@@ -1273,7 +1012,7 @@
    "sport": "basket",
    "girone": "Esordienti femminile Under 12 — girone UD",
    "auto": "script",
-   "senza_risultato": 3,
+   "senza_risultato": 2,
    "dal": "2026-12-13",
    "partite": [
     {
@@ -1281,12 +1020,6 @@
      "casa": "ASD POL. LIBERTAS CUSSIGNACCO",
      "ospite": "POL. LIBERTAS ASD ACLI",
      "gara": 5490
-    },
-    {
-     "data": "2026-12-16",
-     "casa": "APU NEXT GEN S.S.D. A R.L.",
-     "ospite": "POL. LIBERTAS ASD ACLI",
-     "gara": 5491
     },
     {
      "data": "2026-12-20",
@@ -1300,8 +1033,29 @@
     "FIP - portale risultati",
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
     "FIP - Comitato Veneto (B Interregionale)"
+   ]
+  },
+  {
+   "gid": "basket-esordienti-pn-c",
+   "sport": "basket",
+   "girone": "Trofeo Esordienti Under 12 — girone PN C",
+   "auto": "script",
+   "senza_risultato": 1,
+   "dal": "2026-12-15",
+   "partite": [
+    {
+     "data": "2026-12-15",
+     "casa": "FIUME VENETO BLU",
+     "ospite": "PORTOGRUARO BIANCO",
+     "gara": 5268
+    }
    ],
-   "fermo_da_giorni": 34
+   "fonte": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=RFR&comitato_codice=RFR&sesso=M&codice_campionato=ES&codice_fase=2&codice_girone=87021",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ]
   },
   {
    "gid": "basket-serie-c-girone-d",
@@ -1397,6 +1151,28 @@
     }
    ],
    "fonte": "https://friuliveneziagiulia.fip.it/wp-content/uploads/2026/12/CU-218-GIUDICE-103-Omologazione-gare-U17GM-N.6.pdf",
+   "alternative": [
+    "FIP - portale risultati",
+    "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
+    "FIP - Comitato Veneto (B Interregionale)"
+   ]
+  },
+  {
+   "gid": "basket-esordienti-pn-a",
+   "sport": "basket",
+   "girone": "Trofeo Esordienti Under 12 — girone PN A",
+   "auto": "script",
+   "senza_risultato": 1,
+   "dal": "2026-12-22",
+   "partite": [
+    {
+     "data": "2026-12-22",
+     "casa": "A.S.D. BASKET MANIAGO",
+     "ospite": "ROVEREDO IN PIANO",
+     "gara": 5218
+    }
+   ],
+   "fonte": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=RFR&comitato_codice=RFR&sesso=M&codice_campionato=ES&codice_fase=2&codice_girone=87019",
    "alternative": [
     "FIP - portale risultati",
     "FIP - Comitato FVG (archivio PDF: omologazioni, calendari)",
@@ -1544,7 +1320,7 @@
    ],
    "fonte": "https://www.federbocce.it/attivit%C3%A0-sportiva/classifiche/fibcampionato/2027%7C322534%7CVolo%7C1.html ; giornata 2: https://www.federbocce.it/attivit%C3%A0-sportiva/classifiche/fibcampionato/2027%7C322534%7CVolo%7C2.html ; calendario: https://www.federbocce.it/attivit%C3%A0-sportiva/classifiche/fibcalendario.html?id_comp=322534&g=1",
    "alternative": [],
-   "fermo_da_giorni": 38
+   "fermo_da_giorni": 39
   },
   {
    "gid": "calcio-eccellenza-a",
@@ -1709,7 +1485,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 35,
+   "fermo_da_giorni": 36,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -1730,7 +1506,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 34,
+   "fermo_da_giorni": 35,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -1761,7 +1537,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 34,
+   "fermo_da_giorni": 35,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -1927,7 +1703,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 35,
+   "fermo_da_giorni": 36,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -2093,7 +1869,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 33,
+   "fermo_da_giorni": 34,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -2119,7 +1895,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 34,
+   "fermo_da_giorni": 35,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -2150,7 +1926,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 34,
+   "fermo_da_giorni": 35,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -2171,7 +1947,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 34,
+   "fermo_da_giorni": 35,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -2197,7 +1973,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 34,
+   "fermo_da_giorni": 35,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -2363,7 +2139,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 33,
+   "fermo_da_giorni": 34,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -2529,7 +2305,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 35,
+   "fermo_da_giorni": 36,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -2550,7 +2326,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 34,
+   "fermo_da_giorni": 35,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -2581,7 +2357,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 34,
+   "fermo_da_giorni": 35,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -2747,7 +2523,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 35,
+   "fermo_da_giorni": 36,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -2903,7 +2679,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 34,
+   "fermo_da_giorni": 35,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -3019,7 +2795,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 34,
+   "fermo_da_giorni": 35,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -3180,7 +2956,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 34,
+   "fermo_da_giorni": 35,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -3236,7 +3012,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 34,
+   "fermo_da_giorni": 35,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -3257,7 +3033,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 34,
+   "fermo_da_giorni": 35,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -3278,7 +3054,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 34,
+   "fermo_da_giorni": 35,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -3304,7 +3080,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 34,
+   "fermo_da_giorni": 35,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -3325,7 +3101,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 34,
+   "fermo_da_giorni": 35,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -3491,7 +3267,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 33,
+   "fermo_da_giorni": 34,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -3657,7 +3433,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 33,
+   "fermo_da_giorni": 34,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -3823,7 +3599,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 33,
+   "fermo_da_giorni": 34,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -3844,7 +3620,7 @@
    "alternative": [
     "Wikipedia in italiano (API MediaWiki)"
    ],
-   "fermo_da_giorni": 34,
+   "fermo_da_giorni": 35,
    "nota": "sospeso (calcio LND): si aspettano fonti consentite (vedi config/fonti.json)"
   },
   {
@@ -3873,7 +3649,7 @@
    ],
    "fonte": "https://www.federhandball.it/campionati-territoriali/area-3/girone/under-14-maschile-area-3-girone-c/calendario-e-risultati",
    "alternative": [],
-   "fermo_da_giorni": 38
+   "fermo_da_giorni": 39
   },
   {
    "gid": "pallamano-u16-maschile-area-3-girone-c",
@@ -3901,7 +3677,7 @@
    ],
    "fonte": "https://www.federhandball.it/campionati-territoriali/area-3/girone/under-16-maschile-area-3-girone-c/classifica",
    "alternative": [],
-   "fermo_da_giorni": 38
+   "fermo_da_giorni": 39
   },
   {
    "gid": "pallamano-u18-maschile-area-3",
@@ -3919,7 +3695,7 @@
    ],
    "fonte": "https://www.federhandball.it/campionati-territoriali/area-3/girone/under-18-maschile-area-3/calendario-e-risultati",
    "alternative": [],
-   "fermo_da_giorni": 11
+   "fermo_da_giorni": 12
   }
  ]
 }
